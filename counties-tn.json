@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T02:05:11Z",
+ "updatedAt": "2026-12-02T02:09:32Z",
  "source": "NBC News live results",
  "races": {
   "G-TN": {
@@ -245,7 +245,7 @@
     {
      "fips": "47029",
      "name": "Cocke",
-     "reporting": 94.8,
+     "reporting": 99,
      "totalVote": 9705,
      "D": {
       "name": "Jerri Green",
@@ -853,7 +853,7 @@
     {
      "fips": "47105",
      "name": "Loudon",
-     "reporting": 96.1,
+     "reporting": 99,
      "totalVote": 24065,
      "D": {
       "name": "Jerri Green",
@@ -917,7 +917,7 @@
     {
      "fips": "47117",
      "name": "Marshall",
-     "reporting": 88.1,
+     "reporting": 99,
      "totalVote": 10454,
      "D": {
       "name": "Jerri Green",
@@ -1639,7 +1639,7 @@
     {
      "fips": "47011",
      "name": "Bradley",
-     "reporting": 98.3,
+     "reporting": 99,
      "totalVote": 28676,
      "D": {
       "name": "Marquita Bradshaw",
