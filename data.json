@@ -4,7 +4,7 @@
    "baseD": 214,
    "baseR": 219,
    "vacant": 2,
-   "wonD": 259,
+   "wonD": 260,
    "wonR": 173,
    "projected": "D",
    "projectedBy": "CBS News, NBC News"
@@ -16,7 +16,7 @@
    "holdD": 34,
    "holdR": 31
   },
-  "updatedAt": "2026-12-02T02:11:59Z"
+  "updatedAt": "2026-12-05T02:11:56Z"
  },
  "races": [
   {
@@ -8244,14 +8244,16 @@
     {
      "name": "Brad Finstad",
      "party": "R",
-     "pct": 49.9,
+     "pct": 50,
      "inc": true
     }
    ],
-   "status": "Counting",
+   "status": "Called",
    "addedReason": "all races",
    "district": 1,
-   "reporting": 99
+   "reporting": 99,
+   "winner": "D",
+   "flip": true
   },
   {
    "id": "H-MN-02",

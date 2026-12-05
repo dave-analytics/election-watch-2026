@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T02:09:32Z",
+ "updatedAt": "2026-12-05T02:09:44Z",
  "source": "NBC News live results",
  "races": {
   "G-TN": {
@@ -1541,17 +1541,17 @@
    ]
   },
   "S-TN": {
-   "reporting": 99,
+   "reporting": 100,
    "callStatus": "Projected winner",
    "statewide": {
     "D": {
      "name": "Marquita Bradshaw",
-     "votes": 886974,
+     "votes": 887622,
      "pct": 42.9
     },
     "R": {
      "name": "Bill Hagerty",
-     "votes": 1138457,
+     "votes": 1138901,
      "pct": 55.1
     }
    },
@@ -1559,7 +1559,7 @@
     {
      "fips": "47001",
      "name": "Anderson",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 23688,
      "D": {
       "name": "Marquita Bradshaw",
@@ -1575,39 +1575,39 @@
     {
      "fips": "47003",
      "name": "Bedford",
-     "reporting": 99,
-     "totalVote": 12739,
+     "reporting": 100,
+     "totalVote": 12746,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 3726,
+      "votes": 3728,
       "pct": 29.2
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 8745,
+      "votes": 8749,
       "pct": 68.6
      }
     },
     {
      "fips": "47005",
      "name": "Benton",
-     "reporting": 99,
-     "totalVote": 4675,
+     "reporting": 100,
+     "totalVote": 4683,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 1065,
+      "votes": 1068,
       "pct": 22.8
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 3509,
-      "pct": 75.1
+      "votes": 3514,
+      "pct": 75
      }
     },
     {
      "fips": "47007",
      "name": "Bledsoe",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 3816,
      "D": {
       "name": "Marquita Bradshaw",
@@ -1623,24 +1623,24 @@
     {
      "fips": "47009",
      "name": "Blount",
-     "reporting": 99,
-     "totalVote": 45087,
+     "reporting": 100,
+     "totalVote": 45116,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 14475,
+      "votes": 14485,
       "pct": 32.1
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 29702,
+      "votes": 29720,
       "pct": 65.9
      }
     },
     {
      "fips": "47011",
      "name": "Bradley",
-     "reporting": 99,
-     "totalVote": 28676,
+     "reporting": 100,
+     "totalVote": 28684,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 7926,
@@ -1648,30 +1648,30 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 20127,
+      "votes": 20134,
       "pct": 70.2
      }
     },
     {
      "fips": "47013",
      "name": "Campbell",
-     "reporting": 99,
-     "totalVote": 8369,
+     "reporting": 100,
+     "totalVote": 8373,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 1813,
+      "votes": 1815,
       "pct": 21.7
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 6351,
+      "votes": 6353,
       "pct": 75.9
      }
     },
     {
      "fips": "47015",
      "name": "Cannon",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 4198,
      "D": {
       "name": "Marquita Bradshaw",
@@ -1687,8 +1687,8 @@
     {
      "fips": "47017",
      "name": "Carroll",
-     "reporting": 99,
-     "totalVote": 7049,
+     "reporting": 100,
+     "totalVote": 7050,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 1662,
@@ -1696,14 +1696,14 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 5236,
+      "votes": 5237,
       "pct": 74.3
      }
     },
     {
      "fips": "47019",
      "name": "Carter",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 14988,
      "D": {
       "name": "Marquita Bradshaw",
@@ -1719,24 +1719,24 @@
     {
      "fips": "47021",
      "name": "Cheatham",
-     "reporting": 99,
-     "totalVote": 13949,
+     "reporting": 100,
+     "totalVote": 13952,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 4929,
+      "votes": 4930,
       "pct": 35.3
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 8724,
+      "votes": 8725,
       "pct": 62.5
      }
     },
     {
      "fips": "47023",
      "name": "Chester",
-     "reporting": 99,
-     "totalVote": 4541,
+     "reporting": 100,
+     "totalVote": 4542,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 1014,
@@ -1744,14 +1744,14 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 3433,
+      "votes": 3434,
       "pct": 75.6
      }
     },
     {
      "fips": "47025",
      "name": "Claiborne",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 8777,
      "D": {
       "name": "Marquita Bradshaw",
@@ -1767,8 +1767,8 @@
     {
      "fips": "47027",
      "name": "Clay",
-     "reporting": 99,
-     "totalVote": 2039,
+     "reporting": 100,
+     "totalVote": 2040,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 444,
@@ -1776,46 +1776,46 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 1544,
+      "votes": 1545,
       "pct": 75.7
      }
     },
     {
      "fips": "47029",
      "name": "Cocke",
-     "reporting": 99,
-     "totalVote": 9279,
+     "reporting": 100,
+     "totalVote": 9282,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 1940,
+      "votes": 1941,
       "pct": 20.9
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 7111,
+      "votes": 7113,
       "pct": 76.6
      }
     },
     {
      "fips": "47031",
      "name": "Coffee",
-     "reporting": 99,
-     "totalVote": 15487,
+     "reporting": 100,
+     "totalVote": 15490,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 4569,
+      "votes": 4570,
       "pct": 29.5
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 10544,
+      "votes": 10546,
       "pct": 68.1
      }
     },
     {
      "fips": "47033",
      "name": "Crockett",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 3552,
      "D": {
       "name": "Marquita Bradshaw",
@@ -1831,40 +1831,40 @@
     {
      "fips": "47035",
      "name": "Cumberland",
-     "reporting": 99,
-     "totalVote": 23639,
+     "reporting": 100,
+     "totalVote": 23641,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 5314,
+      "votes": 5315,
       "pct": 22.5
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 17907,
-      "pct": 75.8
+      "votes": 17908,
+      "pct": 75.7
      }
     },
     {
      "fips": "47037",
      "name": "Davidson",
-     "reporting": 99,
-     "totalVote": 221227,
+     "reporting": 100,
+     "totalVote": 221699,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 158305,
+      "votes": 158629,
       "pct": 71.6
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 59248,
+      "votes": 59382,
       "pct": 26.8
      }
     },
     {
      "fips": "47041",
      "name": "DeKalb",
-     "reporting": 99,
-     "totalVote": 5247,
+     "reporting": 100,
+     "totalVote": 5250,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 1286,
@@ -1872,14 +1872,14 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 3859,
+      "votes": 3861,
       "pct": 73.5
      }
     },
     {
      "fips": "47039",
      "name": "Decatur",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 3316,
      "D": {
       "name": "Marquita Bradshaw",
@@ -1895,23 +1895,23 @@
     {
      "fips": "47043",
      "name": "Dickson",
-     "reporting": 99,
-     "totalVote": 15744,
+     "reporting": 100,
+     "totalVote": 15751,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 4960,
+      "votes": 4963,
       "pct": 31.5
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 10410,
+      "votes": 10414,
       "pct": 66.1
      }
     },
     {
      "fips": "47045",
      "name": "Dyer",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 8601,
      "D": {
       "name": "Marquita Bradshaw",
@@ -1927,55 +1927,55 @@
     {
      "fips": "47047",
      "name": "Fayette",
-     "reporting": 99,
-     "totalVote": 16941,
+     "reporting": 100,
+     "totalVote": 16943,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 5529,
+      "votes": 5531,
       "pct": 32.6
      },
      "R": {
       "name": "Bill Hagerty",
       "votes": 11122,
-      "pct": 65.7
+      "pct": 65.6
      }
     },
     {
      "fips": "47049",
      "name": "Fentress",
-     "reporting": 99,
-     "totalVote": 5669,
+     "reporting": 100,
+     "totalVote": 5673,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 916,
-      "pct": 16.2
+      "pct": 16.1
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 4646,
-      "pct": 82
+      "votes": 4649,
+      "pct": 81.9
      }
     },
     {
      "fips": "47051",
      "name": "Franklin",
-     "reporting": 99,
-     "totalVote": 12317,
+     "reporting": 100,
+     "totalVote": 12328,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 3550,
+      "votes": 3555,
       "pct": 28.8
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 8485,
+      "votes": 8491,
       "pct": 68.9
      }
     },
     {
      "fips": "47053",
      "name": "Gibson",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 12657,
      "D": {
       "name": "Marquita Bradshaw",
@@ -1991,7 +1991,7 @@
     {
      "fips": "47055",
      "name": "Giles",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 8401,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2007,8 +2007,8 @@
     {
      "fips": "47057",
      "name": "Grainger",
-     "reporting": 99,
-     "totalVote": 6525,
+     "reporting": 100,
+     "totalVote": 6528,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 1228,
@@ -2016,78 +2016,78 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 5172,
+      "votes": 5175,
       "pct": 79.3
      }
     },
     {
      "fips": "47059",
      "name": "Greene",
-     "reporting": 99,
-     "totalVote": 19366,
+     "reporting": 100,
+     "totalVote": 19384,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 4275,
+      "votes": 4282,
       "pct": 22.1
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 14597,
+      "votes": 14607,
       "pct": 75.4
      }
     },
     {
      "fips": "47061",
      "name": "Grundy",
-     "reporting": 99,
-     "totalVote": 3492,
+     "reporting": 100,
+     "totalVote": 3495,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 780,
+      "votes": 781,
       "pct": 22.3
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 2610,
+      "votes": 2612,
       "pct": 74.7
      }
     },
     {
      "fips": "47063",
      "name": "Hamblen",
-     "reporting": 99,
-     "totalVote": 15330,
+     "reporting": 100,
+     "totalVote": 15337,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 4478,
+      "votes": 4480,
       "pct": 29.2
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 10563,
+      "votes": 10568,
       "pct": 68.9
      }
     },
     {
      "fips": "47065",
      "name": "Hamilton",
-     "reporting": 99,
-     "totalVote": 124252,
+     "reporting": 100,
+     "totalVote": 124342,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 62609,
+      "votes": 62658,
       "pct": 50.4
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 59388,
+      "votes": 59426,
       "pct": 47.8
      }
     },
     {
      "fips": "47067",
      "name": "Hancock",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 1523,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2103,7 +2103,7 @@
     {
      "fips": "47069",
      "name": "Hardeman",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 6665,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2119,8 +2119,8 @@
     {
      "fips": "47071",
      "name": "Hardin",
-     "reporting": 99,
-     "totalVote": 7426,
+     "reporting": 100,
+     "totalVote": 7427,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 1299,
@@ -2128,14 +2128,14 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 5968,
+      "votes": 5969,
       "pct": 80.4
      }
     },
     {
      "fips": "47073",
      "name": "Hawkins",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 14858,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2151,23 +2151,23 @@
     {
      "fips": "47075",
      "name": "Haywood",
-     "reporting": 99,
-     "totalVote": 4755,
+     "reporting": 100,
+     "totalVote": 4757,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 2741,
-      "pct": 57.6
+      "votes": 2743,
+      "pct": 57.7
      },
      "R": {
       "name": "Bill Hagerty",
       "votes": 1924,
-      "pct": 40.5
+      "pct": 40.4
      }
     },
     {
      "fips": "47077",
      "name": "Henderson",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 7003,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2183,24 +2183,24 @@
     {
      "fips": "47079",
      "name": "Henry",
-     "reporting": 99,
-     "totalVote": 9343,
+     "reporting": 100,
+     "totalVote": 9346,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 2428,
+      "votes": 2429,
       "pct": 26
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 6689,
+      "votes": 6691,
       "pct": 71.6
      }
     },
     {
      "fips": "47081",
      "name": "Hickman",
-     "reporting": 99,
-     "totalVote": 6485,
+     "reporting": 100,
+     "totalVote": 6486,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 1599,
@@ -2208,79 +2208,79 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 4718,
+      "votes": 4719,
       "pct": 72.8
      }
     },
     {
      "fips": "47083",
      "name": "Houston",
-     "reporting": 99,
-     "totalVote": 2339,
+     "reporting": 100,
+     "totalVote": 2343,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 610,
-      "pct": 26.1
+      "pct": 26
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 1667,
+      "votes": 1670,
       "pct": 71.3
      }
     },
     {
      "fips": "47085",
      "name": "Humphreys",
-     "reporting": 99,
-     "totalVote": 5212,
+     "reporting": 100,
+     "totalVote": 5220,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 1467,
+      "votes": 1468,
       "pct": 28.1
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 3625,
+      "votes": 3631,
       "pct": 69.6
      }
     },
     {
      "fips": "47087",
      "name": "Jackson",
-     "reporting": 99,
-     "totalVote": 3331,
+     "reporting": 100,
+     "totalVote": 3337,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 792,
+      "votes": 794,
       "pct": 23.8
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 2457,
-      "pct": 73.8
+      "votes": 2461,
+      "pct": 73.7
      }
     },
     {
      "fips": "47089",
      "name": "Jefferson",
-     "reporting": 99,
-     "totalVote": 15497,
+     "reporting": 100,
+     "totalVote": 15507,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 3657,
+      "votes": 3659,
       "pct": 23.6
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 11475,
-      "pct": 74
+      "votes": 11483,
+      "pct": 74.1
      }
     },
     {
      "fips": "47091",
      "name": "Johnson",
-     "reporting": 99,
-     "totalVote": 4998,
+     "reporting": 100,
+     "totalVote": 5000,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 961,
@@ -2288,30 +2288,30 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 3934,
+      "votes": 3936,
       "pct": 78.7
      }
     },
     {
      "fips": "47093",
      "name": "Knox",
-     "reporting": 99,
-     "totalVote": 156270,
+     "reporting": 100,
+     "totalVote": 156320,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 75557,
+      "votes": 75584,
       "pct": 48.4
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 78503,
+      "votes": 78524,
       "pct": 50.2
      }
     },
     {
      "fips": "47095",
      "name": "Lake",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 1115,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2327,7 +2327,7 @@
     {
      "fips": "47097",
      "name": "Lauderdale",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 5293,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2343,7 +2343,7 @@
     {
      "fips": "47099",
      "name": "Lawrence",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 11808,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2359,55 +2359,55 @@
     {
      "fips": "47101",
      "name": "Lewis",
-     "reporting": 99,
-     "totalVote": 3757,
+     "reporting": 100,
+     "totalVote": 3759,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 866,
+      "votes": 867,
       "pct": 23.1
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 2814,
+      "votes": 2815,
       "pct": 74.9
      }
     },
     {
      "fips": "47103",
      "name": "Lincoln",
-     "reporting": 99,
-     "totalVote": 9959,
+     "reporting": 100,
+     "totalVote": 9964,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 2273,
+      "votes": 2275,
       "pct": 22.8
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 7511,
+      "votes": 7514,
       "pct": 75.4
      }
     },
     {
      "fips": "47105",
      "name": "Loudon",
-     "reporting": 99,
-     "totalVote": 23843,
+     "reporting": 100,
+     "totalVote": 23849,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 6459,
+      "votes": 6460,
       "pct": 27.1
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 17014,
+      "votes": 17019,
       "pct": 71.4
      }
     },
     {
      "fips": "47111",
      "name": "Macon",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 5403,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2423,11 +2423,11 @@
     {
      "fips": "47113",
      "name": "Madison",
-     "reporting": 99,
-     "totalVote": 27195,
+     "reporting": 100,
+     "totalVote": 27197,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 12708,
+      "votes": 12710,
       "pct": 46.7
      },
      "R": {
@@ -2439,24 +2439,24 @@
     {
      "fips": "47115",
      "name": "Marion",
-     "reporting": 99,
-     "totalVote": 8465,
+     "reporting": 100,
+     "totalVote": 8474,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 2453,
+      "votes": 2457,
       "pct": 29
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 5801,
+      "votes": 5806,
       "pct": 68.5
      }
     },
     {
      "fips": "47117",
      "name": "Marshall",
-     "reporting": 99,
-     "totalVote": 10098,
+     "reporting": 100,
+     "totalVote": 10099,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 2796,
@@ -2464,46 +2464,46 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 7071,
+      "votes": 7072,
       "pct": 70
      }
     },
     {
      "fips": "47119",
      "name": "Maury",
-     "reporting": 99,
-     "totalVote": 35725,
+     "reporting": 100,
+     "totalVote": 35737,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 12059,
+      "votes": 12064,
       "pct": 33.8
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 23036,
+      "votes": 23043,
       "pct": 64.5
      }
     },
     {
      "fips": "47107",
      "name": "McMinn",
-     "reporting": 99,
-     "totalVote": 14035,
+     "reporting": 100,
+     "totalVote": 14040,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 3384,
+      "votes": 3385,
       "pct": 24.1
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 10286,
+      "votes": 10290,
       "pct": 73.3
      }
     },
     {
      "fips": "47109",
      "name": "McNairy",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 7178,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2519,7 +2519,7 @@
     {
      "fips": "47121",
      "name": "Meigs",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 3651,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2535,8 +2535,8 @@
     {
      "fips": "47123",
      "name": "Monroe",
-     "reporting": 99,
-     "totalVote": 13502,
+     "reporting": 100,
+     "totalVote": 13506,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 2945,
@@ -2544,30 +2544,30 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 10225,
+      "votes": 10229,
       "pct": 75.7
      }
     },
     {
      "fips": "47125",
      "name": "Montgomery",
-     "reporting": 99,
-     "totalVote": 55954,
+     "reporting": 100,
+     "totalVote": 55965,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 27373,
+      "votes": 27378,
       "pct": 48.9
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 27311,
+      "votes": 27316,
       "pct": 48.8
      }
     },
     {
      "fips": "47127",
      "name": "Moore",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 2305,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2583,8 +2583,8 @@
     {
      "fips": "47129",
      "name": "Morgan",
-     "reporting": 99,
-     "totalVote": 4956,
+     "reporting": 100,
+     "totalVote": 4963,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 923,
@@ -2592,15 +2592,15 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 3920,
+      "votes": 3927,
       "pct": 79.1
      }
     },
     {
      "fips": "47131",
      "name": "Obion",
-     "reporting": 99,
-     "totalVote": 8015,
+     "reporting": 100,
+     "totalVote": 8016,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 1796,
@@ -2608,15 +2608,15 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 6093,
+      "votes": 6094,
       "pct": 76
      }
     },
     {
      "fips": "47133",
      "name": "Overton",
-     "reporting": 99,
-     "totalVote": 6462,
+     "reporting": 100,
+     "totalVote": 6463,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 1565,
@@ -2624,14 +2624,14 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 4758,
+      "votes": 4759,
       "pct": 73.6
      }
     },
     {
      "fips": "47135",
      "name": "Perry",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 2137,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2647,8 +2647,8 @@
     {
      "fips": "47137",
      "name": "Pickett",
-     "reporting": 99,
-     "totalVote": 1883,
+     "reporting": 100,
+     "totalVote": 1884,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 401,
@@ -2656,14 +2656,14 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 1443,
+      "votes": 1444,
       "pct": 76.6
      }
     },
     {
      "fips": "47139",
      "name": "Polk",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 5134,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2679,43 +2679,43 @@
     {
      "fips": "47141",
      "name": "Putnam",
-     "reporting": 99,
-     "totalVote": 23114,
+     "reporting": 100,
+     "totalVote": 23126,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 7721,
+      "votes": 7728,
       "pct": 33.4
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 14961,
+      "votes": 14966,
       "pct": 64.7
      }
     },
     {
      "fips": "47143",
      "name": "Rhea",
-     "reporting": 99,
-     "totalVote": 8517,
+     "reporting": 100,
+     "totalVote": 8523,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 1922,
+      "votes": 1924,
       "pct": 22.6
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 6412,
+      "votes": 6416,
       "pct": 75.3
      }
     },
     {
      "fips": "47145",
      "name": "Roane",
-     "reporting": 99,
-     "totalVote": 17475,
+     "reporting": 100,
+     "totalVote": 17476,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 5018,
+      "votes": 5019,
       "pct": 28.7
      },
      "R": {
@@ -2727,7 +2727,7 @@
     {
      "fips": "47147",
      "name": "Robertson",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 22708,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2743,23 +2743,23 @@
     {
      "fips": "47149",
      "name": "Rutherford",
-     "reporting": 99,
-     "totalVote": 100344,
+     "reporting": 100,
+     "totalVote": 100350,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 49225,
+      "votes": 49241,
       "pct": 49.1
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 48997,
+      "votes": 48987,
       "pct": 48.8
      }
     },
     {
      "fips": "47151",
      "name": "Scott",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 4303,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2775,8 +2775,8 @@
     {
      "fips": "47153",
      "name": "Sequatchie",
-     "reporting": 99,
-     "totalVote": 4809,
+     "reporting": 100,
+     "totalVote": 4811,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 1015,
@@ -2784,47 +2784,47 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 3688,
+      "votes": 3690,
       "pct": 76.7
      }
     },
     {
      "fips": "47155",
      "name": "Sevier",
-     "reporting": 99,
-     "totalVote": 26026,
+     "reporting": 100,
+     "totalVote": 26045,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 6924,
+      "votes": 6933,
       "pct": 26.6
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 18601,
+      "votes": 18610,
       "pct": 71.5
      }
     },
     {
      "fips": "47157",
      "name": "Shelby",
-     "reporting": 99,
-     "totalVote": 248486,
+     "reporting": 100,
+     "totalVote": 248581,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 167623,
+      "votes": 167695,
       "pct": 67.5
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 75272,
+      "votes": 75292,
       "pct": 30.3
      }
     },
     {
      "fips": "47159",
      "name": "Smith",
-     "reporting": 99,
-     "totalVote": 5603,
+     "reporting": 100,
+     "totalVote": 5608,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 1213,
@@ -2832,14 +2832,14 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 4254,
+      "votes": 4259,
       "pct": 75.9
      }
     },
     {
      "fips": "47161",
      "name": "Stewart",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 4374,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2855,55 +2855,55 @@
     {
      "fips": "47163",
      "name": "Sullivan",
-     "reporting": 99,
-     "totalVote": 45922,
+     "reporting": 100,
+     "totalVote": 45939,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 13111,
+      "votes": 13122,
       "pct": 28.6
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 31817,
+      "votes": 31822,
       "pct": 69.3
      }
     },
     {
      "fips": "47165",
      "name": "Sumner",
-     "reporting": 99,
-     "totalVote": 64555,
+     "reporting": 100,
+     "totalVote": 64575,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 23655,
-      "pct": 36.6
+      "votes": 23667,
+      "pct": 36.7
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 39673,
-      "pct": 61.5
+      "votes": 39680,
+      "pct": 61.4
      }
     },
     {
      "fips": "47167",
      "name": "Tipton",
-     "reporting": 99,
-     "totalVote": 16212,
+     "reporting": 100,
+     "totalVote": 16215,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 4770,
+      "votes": 4772,
       "pct": 29.4
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 11069,
+      "votes": 11070,
       "pct": 68.3
      }
     },
     {
      "fips": "47169",
      "name": "Trousdale",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 2648,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2919,7 +2919,7 @@
     {
      "fips": "47171",
      "name": "Unicoi",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 5329,
      "D": {
       "name": "Marquita Bradshaw",
@@ -2935,8 +2935,8 @@
     {
      "fips": "47173",
      "name": "Union",
-     "reporting": 99,
-     "totalVote": 4629,
+     "reporting": 100,
+     "totalVote": 4630,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 950,
@@ -2944,15 +2944,15 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 3592,
+      "votes": 3593,
       "pct": 77.6
      }
     },
     {
      "fips": "47175",
      "name": "Van Buren",
-     "reporting": 99,
-     "totalVote": 2105,
+     "reporting": 100,
+     "totalVote": 2107,
      "D": {
       "name": "Marquita Bradshaw",
       "votes": 465,
@@ -2960,18 +2960,18 @@
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 1565,
-      "pct": 74.3
+      "votes": 1567,
+      "pct": 74.4
      }
     },
     {
      "fips": "47177",
      "name": "Warren",
-     "reporting": 99,
-     "totalVote": 9932,
+     "reporting": 100,
+     "totalVote": 9931,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 3004,
+      "votes": 3003,
       "pct": 30.2
      },
      "R": {
@@ -2983,23 +2983,23 @@
     {
      "fips": "47179",
      "name": "Washington",
-     "reporting": 99,
-     "totalVote": 41681,
+     "reporting": 100,
+     "totalVote": 41692,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 15329,
+      "votes": 15334,
       "pct": 36.8
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 25201,
+      "votes": 25207,
       "pct": 60.5
      }
     },
     {
      "fips": "47181",
      "name": "Wayne",
-     "reporting": 99,
+     "reporting": 100,
      "totalVote": 3857,
      "D": {
       "name": "Marquita Bradshaw",
@@ -3015,64 +3015,64 @@
     {
      "fips": "47183",
      "name": "Weakley",
-     "reporting": 99,
-     "totalVote": 8743,
+     "reporting": 100,
+     "totalVote": 8747,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 2141,
+      "votes": 2143,
       "pct": 24.5
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 6431,
-      "pct": 73.6
+      "votes": 6433,
+      "pct": 73.5
      }
     },
     {
      "fips": "47185",
      "name": "White",
-     "reporting": 99,
-     "totalVote": 7996,
+     "reporting": 100,
+     "totalVote": 8012,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 1734,
+      "votes": 1738,
       "pct": 21.7
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 6085,
+      "votes": 6097,
       "pct": 76.1
      }
     },
     {
      "fips": "47187",
      "name": "Williamson",
-     "reporting": 99,
-     "totalVote": 103659,
+     "reporting": 100,
+     "totalVote": 103679,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 38783,
+      "votes": 38798,
       "pct": 37.4
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 63349,
+      "votes": 63354,
       "pct": 61.1
      }
     },
     {
      "fips": "47189",
      "name": "Wilson",
-     "reporting": 99,
-     "totalVote": 56652,
+     "reporting": 100,
+     "totalVote": 56701,
      "D": {
       "name": "Marquita Bradshaw",
-      "votes": 21224,
+      "votes": 21245,
       "pct": 37.5
      },
      "R": {
       "name": "Bill Hagerty",
-      "votes": 34356,
+      "votes": 34379,
       "pct": 60.6
      }
     }
