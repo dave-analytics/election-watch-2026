@@ -5,7 +5,7 @@
    "baseR": 219,
    "vacant": 2,
    "wonD": 260,
-   "wonR": 173,
+   "wonR": 175,
    "projected": "D",
    "projectedBy": "CBS News, NBC News"
   },
@@ -16,7 +16,8 @@
    "holdD": 34,
    "holdR": 31
   },
-  "updatedAt": "2026-12-17T02:11:30Z"
+  "updatedAt": "2026-12-19T17:59:40Z",
+  "final": true
  },
  "races": [
   {
@@ -7481,18 +7482,21 @@
     {
      "name": "Patricia Moore",
      "party": "D",
-     "pct": 17.9
+     "pct": 57.9
     },
     {
      "name": "Gabe Firment",
      "party": "R",
-     "pct": 17.2
+     "pct": 42.1
     }
    ],
-   "status": "Counting",
+   "status": "Called",
    "addedReason": "all races",
    "district": 5,
-   "reporting": 100
+   "reporting": 100,
+   "winner": "R",
+   "flip": false,
+   "note": "Dec 12 runoff"
   },
   {
    "id": "H-LA-06",
@@ -7505,18 +7509,21 @@
     {
      "name": "Chauna Banks",
      "party": "D",
-     "pct": 19.4
+     "pct": 43.7
     },
     {
      "name": "Blake Miguez",
      "party": "R",
-     "pct": 19.2
+     "pct": 56.3
     }
    ],
-   "status": "Counting",
+   "status": "Called",
    "addedReason": "all races",
    "district": 6,
-   "reporting": 100
+   "reporting": 100,
+   "winner": "R",
+   "flip": true,
+   "note": "Dec 12 runoff"
   },
   {
    "id": "H-MA-01",
