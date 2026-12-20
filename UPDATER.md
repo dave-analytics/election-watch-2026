@@ -10,7 +10,12 @@ The 2026 tracker is archived at `/2026` (its old instructions are in `2026/UPDAT
 
 ## Daily rotating check
 
-A scheduled task runs once a day. Run `python3 scripts/batch_2028.py`: it prints that day's batch, about 16 of the 482 races (the national presidential race, 35 Senate, 435 House, 11 governor). Every race falls in exactly one of 30 batches, so each race is checked once every 30 days and every day has about the same workload. Check only those races (step 1 below), then steps 2-4. Commit only if something changed.
+A scheduled task runs once a day. Run `python3 scripts/batch_2028.py`: it prints that day's batch, about 16 of the 482 races (the national presidential race, 35 Senate, 435 House, 11 governor). Every race falls in exactly one of 30 batches, so each race is checked once every 30 days and every day has about the same workload. Each daily run has two parts:
+
+1. **News sweep (any race):** search the last day's news for 2028 candidate moves: announcements, exploratory committees, FEC filings, retirements, drop-outs, deaths or resignations. Search for the President, Senate, House and Governor races. Update every race the news touches, whether or not it is in today's batch.
+2. **Rotating batch:** check every race in today's batch (step 1 below), even if nothing made the news.
+
+Then do steps 2-4. Commit only if something changed.
 
 ## Each update
 
