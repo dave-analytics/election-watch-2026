@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-20T17:57:30Z",
+  "updatedAt": "2026-12-20T18:05:16Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -1840,7 +1840,7 @@
     }
    ],
    "class": 3,
-   "note": "Schumer announced retirement Dec 6, 2026; open seat."
+   "note": "Schumer announced retirement Dec 6, 2026; open seat. Unresolved: Ritchie Torres is still listed as a possible Senate candidate, but house.json records him as running for re-election in NY-15 (2026-12-09). No source yet says which."
   },
   {
    "id": "S-NC",
