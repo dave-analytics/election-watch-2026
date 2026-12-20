@@ -27,3 +27,7 @@ Then do steps 2-4. Commit only if something changed.
 ## Election season
 
 The scheduled task "Election Watch 2028 resume" (Nov 7, 2028, 5pm Central) switches the site to live results: set `meta.phase` to `"live"`, add result `pct`/`winner` fields, and follow the calling rules in `2026/UPDATER.md`.
+
+### Runoff rule
+
+If a race shows 100% reporting but still has no winner 7 or more days after election day, search the web for a runoff or a later count. Example: Louisiana's 2026 House races, which NBC never updated after the Dec 12 runoff. If a major desk has called the runoff, record that winner and name the source in `meta.note`. If the runoff hasn't happened yet, set `status` to `"Runoff <date>"`.
