@@ -1,0 +1,3082 @@
+{
+ "updatedAt": "2026-12-17T02:08:59Z",
+ "source": "NBC News live results",
+ "races": {
+  "G-TN": {
+   "reporting": 99,
+   "callStatus": "Projected winner",
+   "statewide": {
+    "D": {
+     "name": "Jerri Green",
+     "votes": 902615,
+     "pct": 43
+    },
+    "R": {
+     "name": "Marsha Blackburn",
+     "votes": 955298,
+     "pct": 45.5
+    }
+   },
+   "counties": [
+    {
+     "fips": "47001",
+     "name": "Anderson",
+     "reporting": 99,
+     "totalVote": 23967,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 9989,
+      "pct": 41.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 11223,
+      "pct": 46.8
+     }
+    },
+    {
+     "fips": "47003",
+     "name": "Bedford",
+     "reporting": 99,
+     "totalVote": 13198,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 4114,
+      "pct": 31.2
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 7347,
+      "pct": 55.7
+     }
+    },
+    {
+     "fips": "47005",
+     "name": "Benton",
+     "reporting": 99,
+     "totalVote": 4765,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1137,
+      "pct": 23.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2897,
+      "pct": 60.8
+     }
+    },
+    {
+     "fips": "47007",
+     "name": "Bledsoe",
+     "reporting": 99,
+     "totalVote": 3876,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 878,
+      "pct": 22.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2468,
+      "pct": 63.7
+     }
+    },
+    {
+     "fips": "47009",
+     "name": "Blount",
+     "reporting": 99,
+     "totalVote": 45497,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 14856,
+      "pct": 32.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 24830,
+      "pct": 54.6
+     }
+    },
+    {
+     "fips": "47011",
+     "name": "Bradley",
+     "reporting": 99,
+     "totalVote": 29384,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 8327,
+      "pct": 28.3
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 17061,
+      "pct": 58.1
+     }
+    },
+    {
+     "fips": "47013",
+     "name": "Campbell",
+     "reporting": 99,
+     "totalVote": 8608,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1978,
+      "pct": 23
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5394,
+      "pct": 62.7
+     }
+    },
+    {
+     "fips": "47015",
+     "name": "Cannon",
+     "reporting": 99,
+     "totalVote": 4343,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1047,
+      "pct": 24.1
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2494,
+      "pct": 57.4
+     }
+    },
+    {
+     "fips": "47017",
+     "name": "Carroll",
+     "reporting": 99,
+     "totalVote": 7131,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1739,
+      "pct": 24.4
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 4179,
+      "pct": 58.6
+     }
+    },
+    {
+     "fips": "47019",
+     "name": "Carter",
+     "reporting": 99,
+     "totalVote": 15807,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 3596,
+      "pct": 22.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 7892,
+      "pct": 49.9
+     }
+    },
+    {
+     "fips": "47021",
+     "name": "Cheatham",
+     "reporting": 99,
+     "totalVote": 14074,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 5087,
+      "pct": 36.1
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 7205,
+      "pct": 51.2
+     }
+    },
+    {
+     "fips": "47023",
+     "name": "Chester",
+     "reporting": 99,
+     "totalVote": 4628,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 961,
+      "pct": 20.8
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2683,
+      "pct": 58
+     }
+    },
+    {
+     "fips": "47025",
+     "name": "Claiborne",
+     "reporting": 99,
+     "totalVote": 8989,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1924,
+      "pct": 21.4
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5753,
+      "pct": 64
+     }
+    },
+    {
+     "fips": "47027",
+     "name": "Clay",
+     "reporting": 99,
+     "totalVote": 2148,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 507,
+      "pct": 23.6
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 1264,
+      "pct": 58.8
+     }
+    },
+    {
+     "fips": "47029",
+     "name": "Cocke",
+     "reporting": 99,
+     "totalVote": 9705,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2120,
+      "pct": 21.8
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5966,
+      "pct": 61.5
+     }
+    },
+    {
+     "fips": "47031",
+     "name": "Coffee",
+     "reporting": 99,
+     "totalVote": 15624,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 4685,
+      "pct": 30
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 8723,
+      "pct": 55.8
+     }
+    },
+    {
+     "fips": "47033",
+     "name": "Crockett",
+     "reporting": 99,
+     "totalVote": 3701,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1022,
+      "pct": 27.6
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 1848,
+      "pct": 49.9
+     }
+    },
+    {
+     "fips": "47035",
+     "name": "Cumberland",
+     "reporting": 99,
+     "totalVote": 24232,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 5576,
+      "pct": 23
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 15880,
+      "pct": 65.5
+     }
+    },
+    {
+     "fips": "47037",
+     "name": "Davidson",
+     "reporting": 99,
+     "totalVote": 224389,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 160749,
+      "pct": 71.6
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 48546,
+      "pct": 21.6
+     }
+    },
+    {
+     "fips": "47041",
+     "name": "DeKalb",
+     "reporting": 99,
+     "totalVote": 5451,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1412,
+      "pct": 25.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3122,
+      "pct": 57.3
+     }
+    },
+    {
+     "fips": "47039",
+     "name": "Decatur",
+     "reporting": 99,
+     "totalVote": 3388,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 701,
+      "pct": 20.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2242,
+      "pct": 66.2
+     }
+    },
+    {
+     "fips": "47043",
+     "name": "Dickson",
+     "reporting": 99,
+     "totalVote": 15922,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 5093,
+      "pct": 32
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 8597,
+      "pct": 54
+     }
+    },
+    {
+     "fips": "47045",
+     "name": "Dyer",
+     "reporting": 99,
+     "totalVote": 8941,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2266,
+      "pct": 25.3
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5367,
+      "pct": 60
+     }
+    },
+    {
+     "fips": "47047",
+     "name": "Fayette",
+     "reporting": 99,
+     "totalVote": 17462,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 5576,
+      "pct": 31.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 10196,
+      "pct": 58.4
+     }
+    },
+    {
+     "fips": "47049",
+     "name": "Fentress",
+     "reporting": 99,
+     "totalVote": 5819,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1013,
+      "pct": 17.4
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3952,
+      "pct": 67.9
+     }
+    },
+    {
+     "fips": "47051",
+     "name": "Franklin",
+     "reporting": 99,
+     "totalVote": 12657,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 3659,
+      "pct": 28.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 7342,
+      "pct": 58
+     }
+    },
+    {
+     "fips": "47053",
+     "name": "Gibson",
+     "reporting": 99,
+     "totalVote": 13201,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 4107,
+      "pct": 31.1
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 6974,
+      "pct": 52.8
+     }
+    },
+    {
+     "fips": "47055",
+     "name": "Giles",
+     "reporting": 99,
+     "totalVote": 8701,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2383,
+      "pct": 27.4
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5278,
+      "pct": 60.7
+     }
+    },
+    {
+     "fips": "47057",
+     "name": "Grainger",
+     "reporting": 99,
+     "totalVote": 6620,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1325,
+      "pct": 20
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 4174,
+      "pct": 63.1
+     }
+    },
+    {
+     "fips": "47059",
+     "name": "Greene",
+     "reporting": 99,
+     "totalVote": 19728,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 4365,
+      "pct": 22.1
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 11738,
+      "pct": 59.5
+     }
+    },
+    {
+     "fips": "47061",
+     "name": "Grundy",
+     "reporting": 99,
+     "totalVote": 3641,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 878,
+      "pct": 24.1
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2292,
+      "pct": 62.9
+     }
+    },
+    {
+     "fips": "47063",
+     "name": "Hamblen",
+     "reporting": 99,
+     "totalVote": 15212,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 4767,
+      "pct": 31.3
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 8291,
+      "pct": 54.5
+     }
+    },
+    {
+     "fips": "47065",
+     "name": "Hamilton",
+     "reporting": 99,
+     "totalVote": 125266,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 63364,
+      "pct": 50.6
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 50673,
+      "pct": 40.5
+     }
+    },
+    {
+     "fips": "47067",
+     "name": "Hancock",
+     "reporting": 99,
+     "totalVote": 1582,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 312,
+      "pct": 19.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 938,
+      "pct": 59.3
+     }
+    },
+    {
+     "fips": "47069",
+     "name": "Hardeman",
+     "reporting": 99,
+     "totalVote": 6815,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2999,
+      "pct": 44
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3098,
+      "pct": 45.5
+     }
+    },
+    {
+     "fips": "47071",
+     "name": "Hardin",
+     "reporting": 99,
+     "totalVote": 7524,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1331,
+      "pct": 17.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5307,
+      "pct": 70.5
+     }
+    },
+    {
+     "fips": "47073",
+     "name": "Hawkins",
+     "reporting": 99,
+     "totalVote": 15494,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 3127,
+      "pct": 20.2
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 9547,
+      "pct": 61.6
+     }
+    },
+    {
+     "fips": "47075",
+     "name": "Haywood",
+     "reporting": 99,
+     "totalVote": 4822,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2718,
+      "pct": 56.4
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 1643,
+      "pct": 34.1
+     }
+    },
+    {
+     "fips": "47077",
+     "name": "Henderson",
+     "reporting": 99,
+     "totalVote": 7095,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1469,
+      "pct": 20.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 4362,
+      "pct": 61.5
+     }
+    },
+    {
+     "fips": "47079",
+     "name": "Henry",
+     "reporting": 99,
+     "totalVote": 9756,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2708,
+      "pct": 27.8
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5600,
+      "pct": 57.4
+     }
+    },
+    {
+     "fips": "47081",
+     "name": "Hickman",
+     "reporting": 99,
+     "totalVote": 6540,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1617,
+      "pct": 24.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3893,
+      "pct": 59.5
+     }
+    },
+    {
+     "fips": "47083",
+     "name": "Houston",
+     "reporting": 99,
+     "totalVote": 2383,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 650,
+      "pct": 27.3
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 1445,
+      "pct": 60.6
+     }
+    },
+    {
+     "fips": "47085",
+     "name": "Humphreys",
+     "reporting": 99,
+     "totalVote": 5303,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1535,
+      "pct": 28.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2924,
+      "pct": 55.1
+     }
+    },
+    {
+     "fips": "47087",
+     "name": "Jackson",
+     "reporting": 99,
+     "totalVote": 3457,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 873,
+      "pct": 25.3
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 1970,
+      "pct": 57
+     }
+    },
+    {
+     "fips": "47089",
+     "name": "Jefferson",
+     "reporting": 99,
+     "totalVote": 15925,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 3883,
+      "pct": 24.4
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 9626,
+      "pct": 60.4
+     }
+    },
+    {
+     "fips": "47091",
+     "name": "Johnson",
+     "reporting": 99,
+     "totalVote": 5221,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 943,
+      "pct": 18.1
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3264,
+      "pct": 62.5
+     }
+    },
+    {
+     "fips": "47093",
+     "name": "Knox",
+     "reporting": 99,
+     "totalVote": 157007,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 76116,
+      "pct": 48.5
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 66600,
+      "pct": 42.4
+     }
+    },
+    {
+     "fips": "47095",
+     "name": "Lake",
+     "reporting": 99,
+     "totalVote": 1148,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 356,
+      "pct": 31
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 681,
+      "pct": 59.3
+     }
+    },
+    {
+     "fips": "47097",
+     "name": "Lauderdale",
+     "reporting": 99,
+     "totalVote": 5606,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2060,
+      "pct": 36.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2695,
+      "pct": 48.1
+     }
+    },
+    {
+     "fips": "47099",
+     "name": "Lawrence",
+     "reporting": 99,
+     "totalVote": 12296,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2682,
+      "pct": 21.8
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 7350,
+      "pct": 59.8
+     }
+    },
+    {
+     "fips": "47101",
+     "name": "Lewis",
+     "reporting": 99,
+     "totalVote": 3783,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 891,
+      "pct": 23.6
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2251,
+      "pct": 59.5
+     }
+    },
+    {
+     "fips": "47103",
+     "name": "Lincoln",
+     "reporting": 99,
+     "totalVote": 10070,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2362,
+      "pct": 23.5
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 6924,
+      "pct": 68.8
+     }
+    },
+    {
+     "fips": "47105",
+     "name": "Loudon",
+     "reporting": 99,
+     "totalVote": 24065,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 6674,
+      "pct": 27.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 14678,
+      "pct": 61
+     }
+    },
+    {
+     "fips": "47111",
+     "name": "Macon",
+     "reporting": 99,
+     "totalVote": 5588,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1126,
+      "pct": 20.2
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3374,
+      "pct": 60.4
+     }
+    },
+    {
+     "fips": "47113",
+     "name": "Madison",
+     "reporting": 99,
+     "totalVote": 27337,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 12560,
+      "pct": 45.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 11652,
+      "pct": 42.6
+     }
+    },
+    {
+     "fips": "47115",
+     "name": "Marion",
+     "reporting": 99,
+     "totalVote": 8607,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2713,
+      "pct": 31.5
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 4945,
+      "pct": 57.5
+     }
+    },
+    {
+     "fips": "47117",
+     "name": "Marshall",
+     "reporting": 99,
+     "totalVote": 10454,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 3046,
+      "pct": 29.1
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5810,
+      "pct": 55.6
+     }
+    },
+    {
+     "fips": "47119",
+     "name": "Maury",
+     "reporting": 99,
+     "totalVote": 36581,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 12162,
+      "pct": 33.2
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 19783,
+      "pct": 54.1
+     }
+    },
+    {
+     "fips": "47107",
+     "name": "McMinn",
+     "reporting": 99,
+     "totalVote": 14204,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 3667,
+      "pct": 25.8
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 8480,
+      "pct": 59.7
+     }
+    },
+    {
+     "fips": "47109",
+     "name": "McNairy",
+     "reporting": 99,
+     "totalVote": 7357,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1265,
+      "pct": 17.2
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 4406,
+      "pct": 59.9
+     }
+    },
+    {
+     "fips": "47121",
+     "name": "Meigs",
+     "reporting": 99,
+     "totalVote": 3777,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 870,
+      "pct": 23
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2321,
+      "pct": 61.5
+     }
+    },
+    {
+     "fips": "47123",
+     "name": "Monroe",
+     "reporting": 99,
+     "totalVote": 13634,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 3142,
+      "pct": 23
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 8374,
+      "pct": 61.4
+     }
+    },
+    {
+     "fips": "47125",
+     "name": "Montgomery",
+     "reporting": 99,
+     "totalVote": 57144,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 27759,
+      "pct": 48.6
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 24018,
+      "pct": 42
+     }
+    },
+    {
+     "fips": "47127",
+     "name": "Moore",
+     "reporting": 99,
+     "totalVote": 2320,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 508,
+      "pct": 21.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 1490,
+      "pct": 64.2
+     }
+    },
+    {
+     "fips": "47129",
+     "name": "Morgan",
+     "reporting": 99,
+     "totalVote": 4999,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1020,
+      "pct": 20.4
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3139,
+      "pct": 62.8
+     }
+    },
+    {
+     "fips": "47131",
+     "name": "Obion",
+     "reporting": 99,
+     "totalVote": 8072,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1934,
+      "pct": 24
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5305,
+      "pct": 65.7
+     }
+    },
+    {
+     "fips": "47133",
+     "name": "Overton",
+     "reporting": 99,
+     "totalVote": 4872,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1319,
+      "pct": 27.1
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2724,
+      "pct": 55.9
+     }
+    },
+    {
+     "fips": "47135",
+     "name": "Perry",
+     "reporting": 99,
+     "totalVote": 2235,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 497,
+      "pct": 22.2
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 1380,
+      "pct": 61.7
+     }
+    },
+    {
+     "fips": "47137",
+     "name": "Pickett",
+     "reporting": 99,
+     "totalVote": 1956,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 431,
+      "pct": 22
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 1102,
+      "pct": 56.3
+     }
+    },
+    {
+     "fips": "47139",
+     "name": "Polk",
+     "reporting": 99,
+     "totalVote": 5168,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1213,
+      "pct": 23.5
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3256,
+      "pct": 63
+     }
+    },
+    {
+     "fips": "47141",
+     "name": "Putnam",
+     "reporting": 99,
+     "totalVote": 23628,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 8333,
+      "pct": 35.3
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 12276,
+      "pct": 52
+     }
+    },
+    {
+     "fips": "47143",
+     "name": "Rhea",
+     "reporting": 99,
+     "totalVote": 8554,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2060,
+      "pct": 24.1
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5371,
+      "pct": 62.8
+     }
+    },
+    {
+     "fips": "47145",
+     "name": "Roane",
+     "reporting": 99,
+     "totalVote": 17651,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 5364,
+      "pct": 30.4
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 9954,
+      "pct": 56.4
+     }
+    },
+    {
+     "fips": "47147",
+     "name": "Robertson",
+     "reporting": 99,
+     "totalVote": 23371,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 7674,
+      "pct": 32.8
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 12582,
+      "pct": 53.8
+     }
+    },
+    {
+     "fips": "47149",
+     "name": "Rutherford",
+     "reporting": 99,
+     "totalVote": 102041,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 50530,
+      "pct": 49.5
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 41699,
+      "pct": 40.9
+     }
+    },
+    {
+     "fips": "47151",
+     "name": "Scott",
+     "reporting": 99,
+     "totalVote": 4526,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 879,
+      "pct": 19.4
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2902,
+      "pct": 64.1
+     }
+    },
+    {
+     "fips": "47153",
+     "name": "Sequatchie",
+     "reporting": 99,
+     "totalVote": 4945,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1080,
+      "pct": 21.8
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3165,
+      "pct": 64
+     }
+    },
+    {
+     "fips": "47155",
+     "name": "Sevier",
+     "reporting": 99,
+     "totalVote": 26319,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 7163,
+      "pct": 27.2
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 16018,
+      "pct": 60.9
+     }
+    },
+    {
+     "fips": "47157",
+     "name": "Shelby",
+     "reporting": 99,
+     "totalVote": 254107,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 164812,
+      "pct": 64.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 66529,
+      "pct": 26.2
+     }
+    },
+    {
+     "fips": "47159",
+     "name": "Smith",
+     "reporting": 99,
+     "totalVote": 5771,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1321,
+      "pct": 22.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3321,
+      "pct": 57.5
+     }
+    },
+    {
+     "fips": "47161",
+     "name": "Stewart",
+     "reporting": 99,
+     "totalVote": 4459,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1029,
+      "pct": 23.1
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2908,
+      "pct": 65.2
+     }
+    },
+    {
+     "fips": "47163",
+     "name": "Sullivan",
+     "reporting": 99,
+     "totalVote": 46277,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 12890,
+      "pct": 27.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 25660,
+      "pct": 55.4
+     }
+    },
+    {
+     "fips": "47165",
+     "name": "Sumner",
+     "reporting": 99,
+     "totalVote": 65538,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 24433,
+      "pct": 37.3
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 33424,
+      "pct": 51
+     }
+    },
+    {
+     "fips": "47167",
+     "name": "Tipton",
+     "reporting": 99,
+     "totalVote": 16690,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 4986,
+      "pct": 29.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 9813,
+      "pct": 58.8
+     }
+    },
+    {
+     "fips": "47169",
+     "name": "Trousdale",
+     "reporting": 99,
+     "totalVote": 2751,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 787,
+      "pct": 28.6
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 1496,
+      "pct": 54.4
+     }
+    },
+    {
+     "fips": "47171",
+     "name": "Unicoi",
+     "reporting": 99,
+     "totalVote": 5586,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1279,
+      "pct": 22.9
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3123,
+      "pct": 55.9
+     }
+    },
+    {
+     "fips": "47173",
+     "name": "Union",
+     "reporting": 99,
+     "totalVote": 4935,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1044,
+      "pct": 21.2
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 3145,
+      "pct": 63.7
+     }
+    },
+    {
+     "fips": "47175",
+     "name": "Van Buren",
+     "reporting": 99,
+     "totalVote": 2183,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 523,
+      "pct": 24
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 1198,
+      "pct": 54.9
+     }
+    },
+    {
+     "fips": "47177",
+     "name": "Warren",
+     "reporting": 99,
+     "totalVote": 10403,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 3094,
+      "pct": 29.7
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5039,
+      "pct": 48.4
+     }
+    },
+    {
+     "fips": "47179",
+     "name": "Washington",
+     "reporting": 99,
+     "totalVote": 42887,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 15092,
+      "pct": 35.2
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 19430,
+      "pct": 45.3
+     }
+    },
+    {
+     "fips": "47181",
+     "name": "Wayne",
+     "reporting": 99,
+     "totalVote": 3971,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 668,
+      "pct": 16.8
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 2812,
+      "pct": 70.8
+     }
+    },
+    {
+     "fips": "47183",
+     "name": "Weakley",
+     "reporting": 99,
+     "totalVote": 8772,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 2389,
+      "pct": 27.2
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 5310,
+      "pct": 60.5
+     }
+    },
+    {
+     "fips": "47185",
+     "name": "White",
+     "reporting": 99,
+     "totalVote": 8065,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 1837,
+      "pct": 22.8
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 4756,
+      "pct": 59
+     }
+    },
+    {
+     "fips": "47187",
+     "name": "Williamson",
+     "reporting": 99,
+     "totalVote": 104114,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 40224,
+      "pct": 38.6
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 54843,
+      "pct": 52.7
+     }
+    },
+    {
+     "fips": "47189",
+     "name": "Wilson",
+     "reporting": 99,
+     "totalVote": 56159,
+     "D": {
+      "name": "Jerri Green",
+      "votes": 21385,
+      "pct": 38.1
+     },
+     "R": {
+      "name": "Marsha Blackburn",
+      "votes": 28278,
+      "pct": 50.4
+     }
+    }
+   ]
+  },
+  "S-TN": {
+   "reporting": 100,
+   "callStatus": "Projected winner",
+   "statewide": {
+    "D": {
+     "name": "Marquita Bradshaw",
+     "votes": 887622,
+     "pct": 42.9
+    },
+    "R": {
+     "name": "Bill Hagerty",
+     "votes": 1138901,
+     "pct": 55.1
+    }
+   },
+   "counties": [
+    {
+     "fips": "47001",
+     "name": "Anderson",
+     "reporting": 100,
+     "totalVote": 23688,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 9521,
+      "pct": 40.2
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 13663,
+      "pct": 57.7
+     }
+    },
+    {
+     "fips": "47003",
+     "name": "Bedford",
+     "reporting": 100,
+     "totalVote": 12746,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 3728,
+      "pct": 29.2
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 8749,
+      "pct": 68.6
+     }
+    },
+    {
+     "fips": "47005",
+     "name": "Benton",
+     "reporting": 100,
+     "totalVote": 4683,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1068,
+      "pct": 22.8
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3514,
+      "pct": 75
+     }
+    },
+    {
+     "fips": "47007",
+     "name": "Bledsoe",
+     "reporting": 100,
+     "totalVote": 3816,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 806,
+      "pct": 21.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 2940,
+      "pct": 77
+     }
+    },
+    {
+     "fips": "47009",
+     "name": "Blount",
+     "reporting": 100,
+     "totalVote": 45116,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 14485,
+      "pct": 32.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 29720,
+      "pct": 65.9
+     }
+    },
+    {
+     "fips": "47011",
+     "name": "Bradley",
+     "reporting": 100,
+     "totalVote": 28684,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 7926,
+      "pct": 27.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 20134,
+      "pct": 70.2
+     }
+    },
+    {
+     "fips": "47013",
+     "name": "Campbell",
+     "reporting": 100,
+     "totalVote": 8373,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1815,
+      "pct": 21.7
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 6353,
+      "pct": 75.9
+     }
+    },
+    {
+     "fips": "47015",
+     "name": "Cannon",
+     "reporting": 100,
+     "totalVote": 4198,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 993,
+      "pct": 23.7
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3098,
+      "pct": 73.8
+     }
+    },
+    {
+     "fips": "47017",
+     "name": "Carroll",
+     "reporting": 100,
+     "totalVote": 7050,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1662,
+      "pct": 23.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 5237,
+      "pct": 74.3
+     }
+    },
+    {
+     "fips": "47019",
+     "name": "Carter",
+     "reporting": 100,
+     "totalVote": 14988,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 3611,
+      "pct": 24.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 10933,
+      "pct": 72.9
+     }
+    },
+    {
+     "fips": "47021",
+     "name": "Cheatham",
+     "reporting": 100,
+     "totalVote": 13952,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 4930,
+      "pct": 35.3
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 8725,
+      "pct": 62.5
+     }
+    },
+    {
+     "fips": "47023",
+     "name": "Chester",
+     "reporting": 100,
+     "totalVote": 4542,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1014,
+      "pct": 22.3
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3434,
+      "pct": 75.6
+     }
+    },
+    {
+     "fips": "47025",
+     "name": "Claiborne",
+     "reporting": 100,
+     "totalVote": 8777,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1646,
+      "pct": 18.8
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 6916,
+      "pct": 78.8
+     }
+    },
+    {
+     "fips": "47027",
+     "name": "Clay",
+     "reporting": 100,
+     "totalVote": 2040,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 444,
+      "pct": 21.8
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 1545,
+      "pct": 75.7
+     }
+    },
+    {
+     "fips": "47029",
+     "name": "Cocke",
+     "reporting": 100,
+     "totalVote": 9282,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1941,
+      "pct": 20.9
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 7113,
+      "pct": 76.6
+     }
+    },
+    {
+     "fips": "47031",
+     "name": "Coffee",
+     "reporting": 100,
+     "totalVote": 15490,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 4570,
+      "pct": 29.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 10546,
+      "pct": 68.1
+     }
+    },
+    {
+     "fips": "47033",
+     "name": "Crockett",
+     "reporting": 100,
+     "totalVote": 3552,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 991,
+      "pct": 27.9
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 2484,
+      "pct": 69.9
+     }
+    },
+    {
+     "fips": "47035",
+     "name": "Cumberland",
+     "reporting": 100,
+     "totalVote": 23641,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 5315,
+      "pct": 22.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 17908,
+      "pct": 75.7
+     }
+    },
+    {
+     "fips": "47037",
+     "name": "Davidson",
+     "reporting": 100,
+     "totalVote": 221699,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 158629,
+      "pct": 71.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 59382,
+      "pct": 26.8
+     }
+    },
+    {
+     "fips": "47041",
+     "name": "DeKalb",
+     "reporting": 100,
+     "totalVote": 5250,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1286,
+      "pct": 24.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3861,
+      "pct": 73.5
+     }
+    },
+    {
+     "fips": "47039",
+     "name": "Decatur",
+     "reporting": 100,
+     "totalVote": 3316,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 645,
+      "pct": 19.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 2612,
+      "pct": 78.8
+     }
+    },
+    {
+     "fips": "47043",
+     "name": "Dickson",
+     "reporting": 100,
+     "totalVote": 15751,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 4963,
+      "pct": 31.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 10414,
+      "pct": 66.1
+     }
+    },
+    {
+     "fips": "47045",
+     "name": "Dyer",
+     "reporting": 100,
+     "totalVote": 8601,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 2012,
+      "pct": 23.4
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 6397,
+      "pct": 74.4
+     }
+    },
+    {
+     "fips": "47047",
+     "name": "Fayette",
+     "reporting": 100,
+     "totalVote": 16943,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 5531,
+      "pct": 32.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 11122,
+      "pct": 65.6
+     }
+    },
+    {
+     "fips": "47049",
+     "name": "Fentress",
+     "reporting": 100,
+     "totalVote": 5673,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 916,
+      "pct": 16.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 4649,
+      "pct": 81.9
+     }
+    },
+    {
+     "fips": "47051",
+     "name": "Franklin",
+     "reporting": 100,
+     "totalVote": 12328,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 3555,
+      "pct": 28.8
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 8491,
+      "pct": 68.9
+     }
+    },
+    {
+     "fips": "47053",
+     "name": "Gibson",
+     "reporting": 100,
+     "totalVote": 12657,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 3754,
+      "pct": 29.7
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 8618,
+      "pct": 68.1
+     }
+    },
+    {
+     "fips": "47055",
+     "name": "Giles",
+     "reporting": 100,
+     "totalVote": 8401,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 2226,
+      "pct": 26.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 5987,
+      "pct": 71.3
+     }
+    },
+    {
+     "fips": "47057",
+     "name": "Grainger",
+     "reporting": 100,
+     "totalVote": 6528,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1228,
+      "pct": 18.8
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 5175,
+      "pct": 79.3
+     }
+    },
+    {
+     "fips": "47059",
+     "name": "Greene",
+     "reporting": 100,
+     "totalVote": 19384,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 4282,
+      "pct": 22.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 14607,
+      "pct": 75.4
+     }
+    },
+    {
+     "fips": "47061",
+     "name": "Grundy",
+     "reporting": 100,
+     "totalVote": 3495,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 781,
+      "pct": 22.3
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 2612,
+      "pct": 74.7
+     }
+    },
+    {
+     "fips": "47063",
+     "name": "Hamblen",
+     "reporting": 100,
+     "totalVote": 15337,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 4480,
+      "pct": 29.2
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 10568,
+      "pct": 68.9
+     }
+    },
+    {
+     "fips": "47065",
+     "name": "Hamilton",
+     "reporting": 100,
+     "totalVote": 124342,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 62658,
+      "pct": 50.4
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 59426,
+      "pct": 47.8
+     }
+    },
+    {
+     "fips": "47067",
+     "name": "Hancock",
+     "reporting": 100,
+     "totalVote": 1523,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 260,
+      "pct": 17.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 1226,
+      "pct": 80.5
+     }
+    },
+    {
+     "fips": "47069",
+     "name": "Hardeman",
+     "reporting": 100,
+     "totalVote": 6665,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 2965,
+      "pct": 44.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3566,
+      "pct": 53.5
+     }
+    },
+    {
+     "fips": "47071",
+     "name": "Hardin",
+     "reporting": 100,
+     "totalVote": 7427,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1299,
+      "pct": 17.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 5969,
+      "pct": 80.4
+     }
+    },
+    {
+     "fips": "47073",
+     "name": "Hawkins",
+     "reporting": 100,
+     "totalVote": 14858,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 3069,
+      "pct": 20.7
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 11428,
+      "pct": 76.9
+     }
+    },
+    {
+     "fips": "47075",
+     "name": "Haywood",
+     "reporting": 100,
+     "totalVote": 4757,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 2743,
+      "pct": 57.7
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 1924,
+      "pct": 40.4
+     }
+    },
+    {
+     "fips": "47077",
+     "name": "Henderson",
+     "reporting": 100,
+     "totalVote": 7003,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1416,
+      "pct": 20.2
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 5455,
+      "pct": 77.9
+     }
+    },
+    {
+     "fips": "47079",
+     "name": "Henry",
+     "reporting": 100,
+     "totalVote": 9346,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 2429,
+      "pct": 26
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 6691,
+      "pct": 71.6
+     }
+    },
+    {
+     "fips": "47081",
+     "name": "Hickman",
+     "reporting": 100,
+     "totalVote": 6486,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1599,
+      "pct": 24.7
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 4719,
+      "pct": 72.8
+     }
+    },
+    {
+     "fips": "47083",
+     "name": "Houston",
+     "reporting": 100,
+     "totalVote": 2343,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 610,
+      "pct": 26
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 1670,
+      "pct": 71.3
+     }
+    },
+    {
+     "fips": "47085",
+     "name": "Humphreys",
+     "reporting": 100,
+     "totalVote": 5220,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1468,
+      "pct": 28.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3631,
+      "pct": 69.6
+     }
+    },
+    {
+     "fips": "47087",
+     "name": "Jackson",
+     "reporting": 100,
+     "totalVote": 3337,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 794,
+      "pct": 23.8
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 2461,
+      "pct": 73.7
+     }
+    },
+    {
+     "fips": "47089",
+     "name": "Jefferson",
+     "reporting": 100,
+     "totalVote": 15507,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 3659,
+      "pct": 23.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 11483,
+      "pct": 74.1
+     }
+    },
+    {
+     "fips": "47091",
+     "name": "Johnson",
+     "reporting": 100,
+     "totalVote": 5000,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 961,
+      "pct": 19.2
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3936,
+      "pct": 78.7
+     }
+    },
+    {
+     "fips": "47093",
+     "name": "Knox",
+     "reporting": 100,
+     "totalVote": 156320,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 75584,
+      "pct": 48.4
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 78524,
+      "pct": 50.2
+     }
+    },
+    {
+     "fips": "47095",
+     "name": "Lake",
+     "reporting": 100,
+     "totalVote": 1115,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 319,
+      "pct": 28.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 757,
+      "pct": 67.9
+     }
+    },
+    {
+     "fips": "47097",
+     "name": "Lauderdale",
+     "reporting": 100,
+     "totalVote": 5293,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1968,
+      "pct": 37.2
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3216,
+      "pct": 60.8
+     }
+    },
+    {
+     "fips": "47099",
+     "name": "Lawrence",
+     "reporting": 100,
+     "totalVote": 11808,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 2371,
+      "pct": 20.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 9041,
+      "pct": 76.6
+     }
+    },
+    {
+     "fips": "47101",
+     "name": "Lewis",
+     "reporting": 100,
+     "totalVote": 3759,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 867,
+      "pct": 23.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 2815,
+      "pct": 74.9
+     }
+    },
+    {
+     "fips": "47103",
+     "name": "Lincoln",
+     "reporting": 100,
+     "totalVote": 9964,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 2275,
+      "pct": 22.8
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 7514,
+      "pct": 75.4
+     }
+    },
+    {
+     "fips": "47105",
+     "name": "Loudon",
+     "reporting": 100,
+     "totalVote": 23849,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 6460,
+      "pct": 27.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 17019,
+      "pct": 71.4
+     }
+    },
+    {
+     "fips": "47111",
+     "name": "Macon",
+     "reporting": 100,
+     "totalVote": 5403,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1023,
+      "pct": 18.9
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 4262,
+      "pct": 78.9
+     }
+    },
+    {
+     "fips": "47113",
+     "name": "Madison",
+     "reporting": 100,
+     "totalVote": 27197,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 12710,
+      "pct": 46.7
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 13954,
+      "pct": 51.3
+     }
+    },
+    {
+     "fips": "47115",
+     "name": "Marion",
+     "reporting": 100,
+     "totalVote": 8474,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 2457,
+      "pct": 29
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 5806,
+      "pct": 68.5
+     }
+    },
+    {
+     "fips": "47117",
+     "name": "Marshall",
+     "reporting": 100,
+     "totalVote": 10099,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 2796,
+      "pct": 27.7
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 7072,
+      "pct": 70
+     }
+    },
+    {
+     "fips": "47119",
+     "name": "Maury",
+     "reporting": 100,
+     "totalVote": 35737,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 12064,
+      "pct": 33.8
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 23043,
+      "pct": 64.5
+     }
+    },
+    {
+     "fips": "47107",
+     "name": "McMinn",
+     "reporting": 100,
+     "totalVote": 14040,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 3385,
+      "pct": 24.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 10290,
+      "pct": 73.3
+     }
+    },
+    {
+     "fips": "47109",
+     "name": "McNairy",
+     "reporting": 100,
+     "totalVote": 7178,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1361,
+      "pct": 19
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 5608,
+      "pct": 78.1
+     }
+    },
+    {
+     "fips": "47121",
+     "name": "Meigs",
+     "reporting": 100,
+     "totalVote": 3651,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 789,
+      "pct": 21.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 2794,
+      "pct": 76.5
+     }
+    },
+    {
+     "fips": "47123",
+     "name": "Monroe",
+     "reporting": 100,
+     "totalVote": 13506,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 2945,
+      "pct": 21.8
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 10229,
+      "pct": 75.7
+     }
+    },
+    {
+     "fips": "47125",
+     "name": "Montgomery",
+     "reporting": 100,
+     "totalVote": 55965,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 27378,
+      "pct": 48.9
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 27316,
+      "pct": 48.8
+     }
+    },
+    {
+     "fips": "47127",
+     "name": "Moore",
+     "reporting": 100,
+     "totalVote": 2305,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 475,
+      "pct": 20.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 1791,
+      "pct": 77.7
+     }
+    },
+    {
+     "fips": "47129",
+     "name": "Morgan",
+     "reporting": 100,
+     "totalVote": 4963,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 923,
+      "pct": 18.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3927,
+      "pct": 79.1
+     }
+    },
+    {
+     "fips": "47131",
+     "name": "Obion",
+     "reporting": 100,
+     "totalVote": 8016,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1796,
+      "pct": 22.4
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 6094,
+      "pct": 76
+     }
+    },
+    {
+     "fips": "47133",
+     "name": "Overton",
+     "reporting": 100,
+     "totalVote": 6463,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1565,
+      "pct": 24.2
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 4759,
+      "pct": 73.6
+     }
+    },
+    {
+     "fips": "47135",
+     "name": "Perry",
+     "reporting": 100,
+     "totalVote": 2137,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 434,
+      "pct": 20.3
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 1656,
+      "pct": 77.5
+     }
+    },
+    {
+     "fips": "47137",
+     "name": "Pickett",
+     "reporting": 100,
+     "totalVote": 1884,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 401,
+      "pct": 21.3
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 1444,
+      "pct": 76.6
+     }
+    },
+    {
+     "fips": "47139",
+     "name": "Polk",
+     "reporting": 100,
+     "totalVote": 5134,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1091,
+      "pct": 21.3
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3943,
+      "pct": 76.8
+     }
+    },
+    {
+     "fips": "47141",
+     "name": "Putnam",
+     "reporting": 100,
+     "totalVote": 23126,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 7728,
+      "pct": 33.4
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 14966,
+      "pct": 64.7
+     }
+    },
+    {
+     "fips": "47143",
+     "name": "Rhea",
+     "reporting": 100,
+     "totalVote": 8523,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1924,
+      "pct": 22.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 6416,
+      "pct": 75.3
+     }
+    },
+    {
+     "fips": "47145",
+     "name": "Roane",
+     "reporting": 100,
+     "totalVote": 17476,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 5019,
+      "pct": 28.7
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 12085,
+      "pct": 69.2
+     }
+    },
+    {
+     "fips": "47147",
+     "name": "Robertson",
+     "reporting": 100,
+     "totalVote": 22708,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 7210,
+      "pct": 31.8
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 15005,
+      "pct": 66.1
+     }
+    },
+    {
+     "fips": "47149",
+     "name": "Rutherford",
+     "reporting": 100,
+     "totalVote": 100350,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 49241,
+      "pct": 49.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 48987,
+      "pct": 48.8
+     }
+    },
+    {
+     "fips": "47151",
+     "name": "Scott",
+     "reporting": 100,
+     "totalVote": 4303,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 735,
+      "pct": 17.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3466,
+      "pct": 80.5
+     }
+    },
+    {
+     "fips": "47153",
+     "name": "Sequatchie",
+     "reporting": 100,
+     "totalVote": 4811,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1015,
+      "pct": 21.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3690,
+      "pct": 76.7
+     }
+    },
+    {
+     "fips": "47155",
+     "name": "Sevier",
+     "reporting": 100,
+     "totalVote": 26045,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 6933,
+      "pct": 26.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 18610,
+      "pct": 71.5
+     }
+    },
+    {
+     "fips": "47157",
+     "name": "Shelby",
+     "reporting": 100,
+     "totalVote": 248581,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 167695,
+      "pct": 67.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 75292,
+      "pct": 30.3
+     }
+    },
+    {
+     "fips": "47159",
+     "name": "Smith",
+     "reporting": 100,
+     "totalVote": 5608,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1213,
+      "pct": 21.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 4259,
+      "pct": 75.9
+     }
+    },
+    {
+     "fips": "47161",
+     "name": "Stewart",
+     "reporting": 100,
+     "totalVote": 4374,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 968,
+      "pct": 22.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3323,
+      "pct": 76
+     }
+    },
+    {
+     "fips": "47163",
+     "name": "Sullivan",
+     "reporting": 100,
+     "totalVote": 45939,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 13122,
+      "pct": 28.6
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 31822,
+      "pct": 69.3
+     }
+    },
+    {
+     "fips": "47165",
+     "name": "Sumner",
+     "reporting": 100,
+     "totalVote": 64575,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 23667,
+      "pct": 36.7
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 39680,
+      "pct": 61.4
+     }
+    },
+    {
+     "fips": "47167",
+     "name": "Tipton",
+     "reporting": 100,
+     "totalVote": 16215,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 4772,
+      "pct": 29.4
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 11070,
+      "pct": 68.3
+     }
+    },
+    {
+     "fips": "47169",
+     "name": "Trousdale",
+     "reporting": 100,
+     "totalVote": 2648,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 723,
+      "pct": 27.3
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 1872,
+      "pct": 70.7
+     }
+    },
+    {
+     "fips": "47171",
+     "name": "Unicoi",
+     "reporting": 100,
+     "totalVote": 5329,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1282,
+      "pct": 24.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3902,
+      "pct": 73.2
+     }
+    },
+    {
+     "fips": "47173",
+     "name": "Union",
+     "reporting": 100,
+     "totalVote": 4630,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 950,
+      "pct": 20.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3593,
+      "pct": 77.6
+     }
+    },
+    {
+     "fips": "47175",
+     "name": "Van Buren",
+     "reporting": 100,
+     "totalVote": 2107,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 465,
+      "pct": 22.1
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 1567,
+      "pct": 74.4
+     }
+    },
+    {
+     "fips": "47177",
+     "name": "Warren",
+     "reporting": 100,
+     "totalVote": 9931,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 3003,
+      "pct": 30.2
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 6646,
+      "pct": 66.9
+     }
+    },
+    {
+     "fips": "47179",
+     "name": "Washington",
+     "reporting": 100,
+     "totalVote": 41692,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 15334,
+      "pct": 36.8
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 25207,
+      "pct": 60.5
+     }
+    },
+    {
+     "fips": "47181",
+     "name": "Wayne",
+     "reporting": 100,
+     "totalVote": 3857,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 578,
+      "pct": 15
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 3214,
+      "pct": 83.3
+     }
+    },
+    {
+     "fips": "47183",
+     "name": "Weakley",
+     "reporting": 100,
+     "totalVote": 8747,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 2143,
+      "pct": 24.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 6433,
+      "pct": 73.5
+     }
+    },
+    {
+     "fips": "47185",
+     "name": "White",
+     "reporting": 100,
+     "totalVote": 8012,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 1738,
+      "pct": 21.7
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 6097,
+      "pct": 76.1
+     }
+    },
+    {
+     "fips": "47187",
+     "name": "Williamson",
+     "reporting": 100,
+     "totalVote": 103679,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 38798,
+      "pct": 37.4
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 63354,
+      "pct": 61.1
+     }
+    },
+    {
+     "fips": "47189",
+     "name": "Wilson",
+     "reporting": 100,
+     "totalVote": 56701,
+     "D": {
+      "name": "Marquita Bradshaw",
+      "votes": 21245,
+      "pct": 37.5
+     },
+     "R": {
+      "name": "Bill Hagerty",
+      "votes": 34379,
+      "pct": 60.6
+     }
+    }
+   ]
+  }
+ }
+}
