@@ -8,9 +8,13 @@ The 2026 tracker is archived at `/2026` (its old instructions are in `2026/UPDAT
 - `scripts/build_2028.py` — rebuilds `data.json` from those files plus the 2026 results (`2026/data.json`, which supplies the current House members). Run: `python3 scripts/build_2028.py research/2028`.
 - The "Candidate Moves" log on the page (`meta.changes`) is generated from every dated entry; never edit `data.json` by hand.
 
+## Daily rotating check
+
+A scheduled task runs once a day. Run `python3 scripts/batch_2028.py`: it prints that day's batch, about 16 of the 482 races (the national presidential race, 35 Senate, 435 House, 11 governor). Every race falls in exactly one of 30 batches, so each race is checked once every 30 days and every day has about the same workload. Check only those races (step 1 below), then steps 2-4. Commit only if something changed.
+
 ## Each update
 
-1. `git pull`. Search for changes since the `asOf` date in each research file (WebSearch `standard`; Wikipedia raw wikitext `https://en.wikipedia.org/w/index.php?title=<page>&action=raw` for the "2028 United States presidential election", "... Senate elections", "... House of Representatives elections", "... gubernatorial elections" pages). Fetch with plain curl only; never spoof a browser.
+1. `git pull`. For each race in today's batch, search for candidate news since the `asOf` date (WebSearch `standard`; Wikipedia raw wikitext `https://en.wikipedia.org/w/index.php?title=<page>&action=raw` for the "2028 United States presidential election", "... Senate elections", "... House of Representatives elections", "... gubernatorial elections" pages). Fetch with plain curl only; never spoof a browser.
 2. Edit the research JSON: move people between `potential` → `declared` / `declined` / `withdrawn` with the announcement `date`; add retirements to `house.json`; set Senate/governor `incStatus` (`running`, `retiring`, `term-limited`, `undeclared`). Bump `asOf`.
 3. Rules: record a candidate as declared only when a named news source or the FEC filing shows it; if sources conflict, keep the safer status and write the conflict in that race's `note` (and `conflicts`/`notes`). Never remove a person — dropping out moves them to `declined`/`withdrawn`.
 4. Run the builder, check `python3 -m json.tool data.json`, commit `Update 2028 candidates <date>` and push.
