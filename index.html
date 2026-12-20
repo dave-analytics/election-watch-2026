@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Chamber Watch 2026</title>
-<meta name="description" content="Live Senate and House seat counts for the 2026 midterms, searchable by state.">
+<title>Election Watch 2028</title>
+<meta name="description" content="2028 U.S. elections: President, Senate, House and Governor candidates, searchable by state.">
 <meta name="theme-color" content="#07080F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -49,6 +49,22 @@ header{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:flex-end;justify-co
 .pill.off .dot{background:var(--rep)}
 @keyframes pulse{50%{opacity:.35}}
 @media (prefers-reduced-motion:reduce){.pill.on .dot{animation:none}}
+.arch{color:var(--chrome);text-decoration:none}.arch:hover{text-decoration:underline}
+.console.pres{grid-column:1/-1}
+.field{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:18px}
+.field h4{margin:0 0 8px;font:600 11px var(--f-mono);letter-spacing:.16em;text-transform:uppercase}
+.field h4.D{color:var(--dem)} .field h4.R{color:var(--rep)} .field h4.I{color:var(--chrome)}
+.plist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.plist li{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.plist li small{color:var(--muted);font-family:var(--f-mono);font-size:11.5px;text-align:right}
+.plist li.pot{color:var(--muted)}
+.plist li.out{color:var(--dim)}.plist li.out>span{text-decoration:line-through}
+.plist li.out small{text-decoration:none}
+.sub{font:11px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:10px 0 4px}
+.st{font:10.5px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.cands li.pot span:nth-child(2){color:var(--muted)}
+.cands li.out span:nth-child(2){color:var(--dim);text-decoration:line-through}
+.mv-in{color:var(--live)} .mv-out{color:var(--rep)}
 .status small{color:var(--muted);font-family:var(--f-mono);font-size:12px}
 
 /* chambers */
@@ -135,6 +151,7 @@ header{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:flex-end;justify-co
 .ct tr.uc-row{cursor:pointer}
 .ct tr.uc-row:hover td{background:var(--panel-2)}
 .uc-lead{font-weight:600}
+#mvTable td,#mvTable th{white-space:normal;vertical-align:top;text-align:left}#mvTable .mv-d{white-space:nowrap;font-family:var(--f-mono)}
 .counties{border:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;min-width:0}
 .ct-head{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)}
 .ct-head h3{font-size:15px}
@@ -166,9 +183,9 @@ footer a{color:var(--muted)}
 <div class="wrap">
   <header>
     <div class="brand">
-      <div class="eyebrow">U.S. Congress · Midterm 2026 · Nov 3</div>
-      <h1>Chamber <span>Watch</span></h1>
-      <p>Who controls the Senate and the House, seat by seat. Counts update on this page as races are called.</p>
+      <div class="eyebrow">General Election 2028 · Nov 7 · <a class="arch" href="2026/">2026 results archive →</a></div>
+      <h1>Election <span>Watch</span> 2028</h1>
+      <p>President, Senate, House and Governor. Until election day this page tracks who is in and who is out; on election night it switches to live results.</p>
     </div>
     <div class="status">
       <span class="pill" id="livePill"><span class="dot"></span><span id="liveTxt">Connecting</span></span>
@@ -177,6 +194,23 @@ footer a{color:var(--muted)}
   </header>
 
   <section class="chambers" aria-label="Chamber control">
+    <article class="console pres" id="president">
+      <div class="c-head"><h2>President</h2><span class="eyebrow">538 electoral votes · <b>270</b> to win</span></div>
+      <svg class="arc" id="presArc" viewBox="0 0 400 214" role="img" aria-label="Electoral vote chart" style="max-width:560px;margin-inline:auto"></svg>
+      <div class="tally">
+        <div class="side d"><span class="big" id="pD">–</span><span class="lbl">Democrat</span></div>
+        <div class="mid"><div class="n" id="pT">–</div><div class="eyebrow">Undecided</div></div>
+        <div class="side r"><span class="big" id="pR">–</span><span class="lbl">Republican</span></div>
+      </div>
+      <div class="bar"><i class="bd" id="pBd"></i><i class="br" id="pBr"></i><span class="maj"></span></div>
+      <dl class="facts">
+        <div><dt>2024 result</dt><dd id="p24">–</dd></div>
+        <div><dt>Incumbent</dt><dd id="pInc">–</dd></div>
+        <div><dt>Declared</dt><dd id="pDecl">–</dd></div>
+      </dl>
+      <div class="field" id="pField"></div>
+    </article>
+
     <article class="console" id="senate">
       <div class="c-head"><h2>Senate</h2><span class="eyebrow">100 seats · <b>51</b> for control*</span></div>
       <svg class="arc" id="senateArc" viewBox="0 0 400 214" role="img" aria-label="Senate seat chart"></svg>
@@ -187,9 +221,9 @@ footer a{color:var(--muted)}
       </div>
       <div class="bar"><i class="bd" id="sBd"></i><i class="br" id="sBr"></i><span class="maj"></span></div>
       <dl class="facts">
-        <div><dt>Before today</dt><dd id="sBase">–</dd></div>
+        <div><dt id="sBaseL">Before today</dt><dd id="sBase">–</dd></div>
         <div><dt>Up this cycle</dt><dd id="sUp">–</dd></div>
-        <div><dt>Net change</dt><dd id="sNet">–</dd></div>
+        <div><dt id="sNetL">Net change</dt><dd id="sNet">–</dd></div>
       </dl>
       <p class="verdict" id="sVerdict"></p>
     </article>
@@ -204,12 +238,17 @@ footer a{color:var(--muted)}
       </div>
       <div class="bar"><i class="bd" id="hBd"></i><i class="br" id="hBr"></i><span class="maj"></span></div>
       <dl class="facts">
-        <div><dt>Before today</dt><dd id="hBase">–</dd></div>
+        <div><dt id="hBaseL">Before today</dt><dd id="hBase">–</dd></div>
         <div><dt>Up this cycle</dt><dd>All 435</dd></div>
-        <div><dt>Net change</dt><dd id="hNet">–</dd></div>
+        <div><dt id="hNetL">Net change</dt><dd id="hNet">–</dd></div>
       </dl>
       <p class="verdict" id="hVerdict"></p>
     </article>
+  </section>
+
+  <section class="uncalled" aria-label="Candidate moves" id="moves" hidden>
+    <div class="l-head"><h2>Candidate Moves</h2><span class="eyebrow" id="mvCount"></span></div>
+    <div class="counties"><div class="ct-wrap" style="max-height:420px"><table class="ct" id="mvTable"></table></div></div>
   </section>
 
   <section class="uncalled" aria-label="Uncalled races" id="uncalled">
@@ -225,15 +264,16 @@ footer a{color:var(--muted)}
     <div class="controls">
       <label class="search" for="q">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="q" type="search" placeholder="Search a state, candidate or district (e.g. Ohio, MI-7, Peltola)" autocomplete="off">
+        <input id="q" type="search" placeholder="Search a state, candidate or district (e.g. Ohio, NY-14, Beshear)" autocomplete="off">
       </label>
       <div class="seg" role="group" aria-label="Filter races">
         <button data-f="all" aria-pressed="true">All</button>
+        <button data-f="president" aria-pressed="false">President</button>
         <button data-f="senate" aria-pressed="false">Senate</button>
         <button data-f="house" aria-pressed="false">House</button>
         <button data-f="governor" aria-pressed="false">Governor</button>
-        <button data-f="close" aria-pressed="false">Toss-ups</button>
-        <button data-f="called" aria-pressed="false">Called</button>
+        <button data-f="open" aria-pressed="false">Open seats</button>
+        <button data-f="called" aria-pressed="false" id="fCalled" hidden>Called</button>
       </div>
     </div>
     <div class="chips" id="chips" aria-label="Jump to a state"></div>
@@ -243,13 +283,14 @@ footer a{color:var(--muted)}
   </section>
 
   <footer>
-    <span>* The Vice President breaks 50–50 ties, so a 50-seat Senate goes to the VP's party (Republican). Independents who caucus with Democrats are counted as Democrats.</span>
+    <span>* The Vice President breaks 50–50 ties; from January 2029 that is the 2028 winner's running mate. Independents who caucus with Democrats are counted as Democrats.</span>
+    <span>Candidate lists: “declared” means formally announced or filed; “considering” means named in reporting as a possible candidate; struck-through names have declined, withdrawn or are retiring.</span>
     <span id="srcLine">Source notes appear once the data feed loads.</span>
   </footer>
 </div>
 
 <script>
-const STATES={AL:["Alabama",7],AK:["Alaska",1],AZ:["Arizona",9],AR:["Arkansas",4],CA:["California",52],CO:["Colorado",8],CT:["Connecticut",5],DE:["Delaware",1],FL:["Florida",28],GA:["Georgia",14],HI:["Hawaii",2],ID:["Idaho",2],IL:["Illinois",17],IN:["Indiana",9],IA:["Iowa",4],KS:["Kansas",4],KY:["Kentucky",6],LA:["Louisiana",6],ME:["Maine",2],MD:["Maryland",8],MA:["Massachusetts",9],MI:["Michigan",13],MN:["Minnesota",8],MS:["Mississippi",4],MO:["Missouri",8],MT:["Montana",2],NE:["Nebraska",3],NV:["Nevada",4],NH:["New Hampshire",2],NJ:["New Jersey",12],NM:["New Mexico",3],NY:["New York",26],NC:["North Carolina",14],ND:["North Dakota",1],OH:["Ohio",15],OK:["Oklahoma",5],OR:["Oregon",6],PA:["Pennsylvania",17],RI:["Rhode Island",2],SC:["South Carolina",7],SD:["South Dakota",1],TN:["Tennessee",9],TX:["Texas",38],UT:["Utah",4],VT:["Vermont",1],VA:["Virginia",11],WA:["Washington",10],WV:["West Virginia",2],WI:["Wisconsin",8],WY:["Wyoming",1]};
+const STATES={DC:["District of Columbia",0],AL:["Alabama",7],AK:["Alaska",1],AZ:["Arizona",9],AR:["Arkansas",4],CA:["California",52],CO:["Colorado",8],CT:["Connecticut",5],DE:["Delaware",1],FL:["Florida",28],GA:["Georgia",14],HI:["Hawaii",2],ID:["Idaho",2],IL:["Illinois",17],IN:["Indiana",9],IA:["Iowa",4],KS:["Kansas",4],KY:["Kentucky",6],LA:["Louisiana",6],ME:["Maine",2],MD:["Maryland",8],MA:["Massachusetts",9],MI:["Michigan",13],MN:["Minnesota",8],MS:["Mississippi",4],MO:["Missouri",8],MT:["Montana",2],NE:["Nebraska",3],NV:["Nevada",4],NH:["New Hampshire",2],NJ:["New Jersey",12],NM:["New Mexico",3],NY:["New York",26],NC:["North Carolina",14],ND:["North Dakota",1],OH:["Ohio",15],OK:["Oklahoma",5],OR:["Oregon",6],PA:["Pennsylvania",17],RI:["Rhode Island",2],SC:["South Carolina",7],SD:["South Dakota",1],TN:["Tennessee",9],TX:["Texas",38],UT:["Utah",4],VT:["Vermont",1],VA:["Virginia",11],WA:["Washington",10],WV:["West Virginia",2],WI:["Wisconsin",8],WY:["Wyoming",1]};
 const RATING={tossup:"Toss-up",leanD:"Lean D",likelyD:"Likely D",solidD:"Solid D",leanR:"Lean R",likelyR:"Likely R",solidR:"Solid R"};
 const CLOSE=new Set(["tossup","leanD","leanR"]);
 let races=[], meta=null, filter="all", stateSel=null, query="";
@@ -274,6 +315,35 @@ function arc(svg,total,d,r){
 function setBar(pre,d,r,total){$(pre+"Bd").style.width=(d/total*100)+"%";$(pre+"Br").style.width=(r/total*100)+"%";}
 const sign=n=>n>0?"+"+n:n<0?"−"+Math.abs(n):"0";
 
+const pre=()=>meta&&meta.phase==="pre";
+const CHN={president:"President",senate:"Senate",house:"House",governor:"Governor"};
+const OUTWHY={declined:"declined",withdrew:"withdrew",retiring:"retiring","term-limited":"term-limited",lost:"lost primary"};
+function renderPresident(){
+  const pr=races.filter(x=>x.chamber==="president"&&x.state!=="US");
+  const nat=races.find(x=>x.id==="P-US")||{};
+  const ev=x=>x.ev||0, D=pr.filter(x=>x.winner==="D").reduce((a,x)=>a+ev(x),0), Rr=pr.filter(x=>x.winner==="R").reduce((a,x)=>a+ev(x),0);
+  $("pD").textContent=D;$("pR").textContent=Rr;$("pT").textContent=538-D-Rr;
+  arc($("presArc"),538,D,Rr); setBar("p",D,Rr,538);
+  const p24=meta.president?.ev2024; $("p24").textContent=p24?`R ${p24.R} · D ${p24.D}`:"–";
+  $("pInc").textContent=nat.incumbent||"–";
+  const cs=nat.cands||[], dc=p=>cs.filter(c=>c.party===p&&c.status==="declared").length;
+  $("pDecl").textContent=`D ${dc("D")} · R ${dc("R")}`;
+  const col=(p,label)=>{const dec=cs.filter(c=>c.party===p&&c.status==="declared"), pot=cs.filter(c=>c.party===p&&c.status!=="declared"), out=(nat.out||[]).filter(c=>c.party===p);
+    if(!dec.length&&!pot.length&&!out.length) return "";
+    const li=(c,cls)=>`<li class="${cls}"><span>${esc(c.name)}</span><small>${cls==="out"?esc(OUTWHY[c.reason]||c.reason||"out")+(c.date?" · "+esc(c.date):""):esc(c.role||"")}</small></li>`;
+    return `<div><h4 class="${p}">${label}</h4>${dec.length?`<div class="sub">Declared</div><ul class="plist">${dec.map(c=>li(c,"")).join("")}</ul>`:`<div class="sub">No major candidate declared yet</div>`}
+      ${pot.length?`<div class="sub">Considering</div><ul class="plist">${pot.map(c=>li(c,"pot")).join("")}</ul>`:""}
+      ${out.length?`<div class="sub">Out</div><ul class="plist">${out.map(c=>li(c,"out")).join("")}</ul>`:""}</div>`;};
+  $("pField").innerHTML=col("D","Democrats")+col("R","Republicans")+col("I","Others");
+}
+function renderMoves(){
+  const mv=(meta.changes||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  $("moves").hidden=!mv.length;
+  $("mvCount").textContent=mv.length?`${mv.length} moves · newest first`:"";
+  $("mvTable").innerHTML=`<thead><tr><th>Date</th><th>Candidate · race</th><th>Move</th></tr></thead><tbody>${mv.map(m=>{const x=races.find(r=>r.id===m.race);
+    return `<tr class="uc-row" data-id="${esc(m.race)}" tabindex="0"><td class="mv-d">${esc(m.date?m.date.slice(5).replace("-","/")+"/"+m.date.slice(2,4):"")}</td><td><div class="uc-race"><span><span class="tag ${esc(m.party)}">${esc(m.party)}</span> ${esc(m.name)}</span><small>${esc(x?raceTitle(x):m.race)}</small></div></td>
+    <td class="${m.action==="in"?"mv-in":"mv-out"}">${esc(m.detail||(m.action==="in"?"Entered":"Out"))}</td></tr>`;}).join("")}</tbody>`;
+}
 function renderTotals(){
   if(!meta) return;
   const s=meta.senate||{}, h=meta.house||{};
@@ -283,18 +353,29 @@ function renderTotals(){
   $("sD").textContent=sD;$("sR").textContent=sR;$("sT").textContent=sT;
   $("sBase").textContent=`${s.baseD} D · ${s.baseR} R`;
   $("sUp").textContent=`${sen.length} seats`;
+  if(pre()){
+    const upD=sen.filter(x=>x.incParty==="D").length, upR=sen.filter(x=>x.incParty==="R").length, open=sen.filter(x=>x.open).length;
+    $("sBaseL").textContent="Senate now";$("sNetL").textContent="Open seats";$("sNet").textContent=open;
+    arc($("senateArc"),100,sD,sR); setBar("s",sD,sR,100);
+    $("sVerdict").innerHTML=`Not up in 2028: <b>${sD} D</b>, <b>${sR} R</b>. Up: ${upD} held by Democrats, ${upR} by Republicans. Republicans need <b>${Math.max(0,51-sR)}</b> of the ${sen.length} for a 51-seat majority; Democrats need <b>${Math.max(0,51-sD)}</b>.`;
+  } else {
   const heldD=sen.filter(x=>x.incParty==="D"), heldR=sen.filter(x=>x.incParty==="R");
   const flipsD=heldR.filter(x=>x.winner==="D").length, flipsR=heldD.filter(x=>x.winner==="R").length;
   $("sNet").textContent=`D ${sign(flipsD-flipsR)}`;
   arc($("senateArc"),100,sD,sR); setBar("s",sD,sR,100);
   $("sVerdict").innerHTML= sD>=51?"<b>Democrats have won control.</b>": sR>=50?"<b>Republicans have kept control.</b>"
     : `Democrats need <b>${Math.max(0,51-sD)}</b> more · Republicans need <b>${Math.max(0,50-sR)}</b> more.`;
+  }
 
   const hD=h.wonD||0, hR=h.wonR||0, hT=435-hD-hR;
   $("hD").textContent=hD;$("hR").textContent=hR;$("hT").textContent=hT;
   $("hBase").textContent=`${h.baseD} D · ${h.baseR} R${h.vacant?` · ${h.vacant} vac.`:""}`;
   $("hNet").textContent=(h.netD!=null&&(hD+hR)>0)?`D ${sign(h.netD)}`:"–";
   arc($("houseArc"),435,hD,hR); setBar("h",hD,hR,435);
+  if(pre()){const hs=races.filter(x=>x.chamber==="house"), open=hs.filter(x=>x.open).length;
+    $("hBaseL").textContent="House now";$("hNetL").textContent="Open seats";$("hNet").textContent=open;
+    $("hVerdict").innerHTML=`All 435 seats are up on Nov 7, 2028. Democrats hold <b>${h.baseD}</b> after 2026; the majority line is 218. <b>${open}</b> members have announced they won't run again so far.`;
+  } else
   $("hVerdict").innerHTML= hD>=218?"<b>Democrats have won control.</b>": hR>=218?"<b>Republicans have kept control.</b>"
     : h.projected? `<b>Projected: ${h.projected==="D"?"Democrats win":"Republicans keep"} control</b> (${esc(h.projectedBy||"networks")}) · ${218-(h.projected==="D"?hD:hR)} more seats to be called for the majority.`
     : `Democrats need <b>${218-hD}</b> more · Republicans need <b>${218-hR}</b> more.`;
@@ -304,7 +385,7 @@ function renderTotals(){
 }
 
 function renderChips(){
-  const by={}; races.forEach(x=>{(by[x.state]=by[x.state]||new Set()).add(x.chamber);});
+  const by={}; races.forEach(x=>{if(x.chamber==="senate"||x.chamber==="governor")(by[x.state]=by[x.state]||new Set()).add(x.chamber);});
   $("chips").innerHTML=`<button class="chip" data-s="" aria-pressed="${!stateSel}">All states</button>`+
     Object.keys(STATES).map(k=>{const c=by[k];const cls=!c?"":c.size>1?"hasb":c.has("senate")?"hasd":"hasr";
       return `<button class="chip ${cls}" data-s="${k}" aria-pressed="${stateSel===k}" title="${STATES[k][0]}">${k}</button>`;}).join("");
@@ -312,13 +393,16 @@ function renderChips(){
 
 function matches(x){
   if(stateSel && x.state!==stateSel) return false;
+  if(filter==="president"&&x.chamber!=="president") return false;
+  if(filter!=="president"&&x.chamber==="president"&&x.state!=="US"&&!stateSel&&!query) return false;
+  if(filter==="open"&&!x.open) return false;
   if(filter==="senate"&&x.chamber!=="senate") return false;
   if(filter==="house"&&x.chamber!=="house") return false;
   if(filter==="governor"&&x.chamber!=="governor") return false;
   if(filter==="close"&&!CLOSE.has(x.rating)) return false;
   if(filter==="called"&&!x.winner) return false;
   if(!query) return true;
-  const hay=[x.state,STATES[x.state]?.[0],x.seat,x.incumbent,...(x.cands||[]).map(c=>c.name),x.chamber==="house"?`${x.state}-${x.district}`:""].join(" ").toLowerCase();
+  const hay=[x.state,STATES[x.state]?.[0],x.seat,x.incumbent,x.chamber,...(x.cands||[]).map(c=>c.name),...(x.out||[]).map(c=>c.name),x.chamber==="house"?`${x.state}-${x.district}`:""].join(" ").toLowerCase();
   return query.split(/\s+/).every(t=>hay.includes(t));
 }
 /* show only the main Democrat and Republican: the incumbent or the leader in each party; a race with no nominee from one party keeps its strongest other candidate */
@@ -331,24 +415,38 @@ function mainCands(list){
   if(out.length<2){const rest=list.filter(c=>!out.includes(c)).sort((a,b)=>score(b)-score(a));out=out.concat(rest.slice(0,2-out.length));}
   return byPct(out);
 }
+function preCands(x){
+  const st={declared:"declared",potential:"considering",incumbent:"incumbent"};
+  const inc=x.incumbent&&!x.open&&!(x.cands||[]).some(c=>c.name===x.incumbent)?[{name:x.incumbent,party:x.incParty,status:x.incStatus==="running"?"declared":"incumbent",inc:true}]:[];
+  const list=inc.concat(x.cands||[]).sort((a,b)=>(a.status==="potential")-(b.status==="potential"));
+  const shown=list.slice(0,6), more=list.length-shown.length;
+  const li=c=>`<li class="${c.status==="potential"?"pot":""}"><span class="tag ${esc(c.party)}">${esc(c.party)}</span><span>${esc(c.name)}${c.inc?" <span class='eyebrow'>(inc.)</span>":""}</span><span class="st">${esc(c.inc&&c.status==="incumbent"?(x.incStatus&&x.incStatus!=="undeclared"?x.incStatus:"undeclared"):st[c.status]||c.status||"")}</span></li>`;
+  const out=(x.out||[]).slice(0,4).map(c=>`<li class="out"><span class="tag ${esc(c.party)}">${esc(c.party)}</span><span>${esc(c.name)}</span><span class="st">${esc(OUTWHY[c.reason]||c.reason||"out")}</span></li>`);
+  return (shown.map(li).join("")||`<li><span class="tag"></span><span class="st">No candidates named yet</span><span></span></li>`)+(more>0?`<li><span></span><span class="st">+${more} more</span><span></span></li>`:"")+out.join("");
+}
 function card(x){
-  const isH=x.chamber==="house", title=isH?`${STATES[x.state]?.[0]||x.state} · ${x.district?"District "+x.district:"At-large"}`:x.chamber==="governor"?`${STATES[x.state]?.[0]||x.state} · Governor`:`${STATES[x.state]?.[0]||x.state}${x.special?" (special)":""}`;
-  const cands=mainCands(x.cands||[]).map(c=>`<li class="${x.winner&&c.party===x.winner?"win":""}"><span class="tag ${esc(c.party)}">${esc(c.party)}</span><span>${esc(c.name)}${c.inc?" <span class='eyebrow'>(inc.)</span>":""}</span><span class="pct ${esc(c.party)}">${c.pct!=null?c.pct.toFixed(1)+"%":"–"}</span></li>`).join("")
+  if(x.chamber==="president"&&x.state!=="US"){const nm=STATES[x.state]?.[0]||x.state;
+    return `<article class="race ${x.winner?"w"+x.winner:""}"><div class="r-top"><h3>${esc(nm)} · President</h3><span class="eyebrow">${x.ev} electoral votes</span></div>
+    <ul class="cands"><li><span class="tag ${esc(x.prev)}">${esc(x.prev)}</span><span>2024: ${x.prev==="R"?"Trump":"Harris"}${x.split?" · "+esc(x.split):""}</span><span></span></li></ul>
+    <div class="r-foot">${x.winner?`<span class="badge call">Called ${x.winner}</span>`:`<span class="badge">${esc(x.status||"Not yet voted")}</span>`}<span>Nominees chosen in 2028 primaries</span></div></article>`;}
+  const isH=x.chamber==="house", title=x.id==="P-US"?"United States · President":isH?`${STATES[x.state]?.[0]||x.state} · ${x.district?"District "+x.district:"At-large"}`:x.chamber==="governor"?`${STATES[x.state]?.[0]||x.state} · Governor`:`${STATES[x.state]?.[0]||x.state}${x.special?" (special)":""}`;
+  const cands=pre()?preCands(x):mainCands(x.cands||[]).map(c=>`<li class="${x.winner&&c.party===x.winner?"win":""}"><span class="tag ${esc(c.party)}">${esc(c.party)}</span><span>${esc(c.name)}${c.inc?" <span class='eyebrow'>(inc.)</span>":""}</span><span class="pct ${esc(c.party)}">${c.pct!=null?c.pct.toFixed(1)+"%":"–"}</span></li>`).join("")
     || `<li><span class="tag ${esc(x.incParty)}">${esc(x.incParty)}</span><span>${esc(x.incumbent||"Seat held")}</span><span class="pct">nominees pending</span></li>`;
   const status=x.winner?`<span class="badge call">Called ${x.winner}${x.flip?" · flip":""}</span>`:`<span class="badge">${esc(x.status||"Too early")}</span>`;
   return `<article class="race ${x.winner?"w"+x.winner:""} ${x.featured?"feat":""}">
-    <div class="r-top"><h3>${esc(title)}</h3><span class="eyebrow">${x.featured?"<b class='pin'>★ Watching</b> · ":""}${isH?"House":x.chamber==="governor"?"Governor":"Senate"}${x.open?" · open":""}</span></div>
+    <div class="r-top"><h3>${esc(title)}</h3><span class="eyebrow">${x.featured?"<b class='pin'>★ Watching</b> · ":""}${CHN[x.chamber]||""}${x.open?" · open":""}</span></div>
     <ul class="cands">${cands}</ul>
-    <div class="r-foot">${x.rating?`<span class="badge ${x.rating}">${RATING[x.rating]||esc(x.rating)}</span>`:""}${status}<span>${x.incParty?"Held by "+esc(x.incParty):"Open seat"}</span>${x.reporting!=null?`<span>${x.reporting}% in</span>`:""}</div>
+    <div class="r-foot">${x.rating?`<span class="badge ${x.rating}">${RATING[x.rating]||esc(x.rating)}</span>`:""}${status}<span>${x.id==="P-US"?"Incumbent term-limited":x.incParty?"Held by "+esc(x.incParty):"Open seat"}</span>${x.note?`<span>${esc(x.note)}</span>`:""}${x.reporting!=null?`<span>${x.reporting}% in</span>`:""}</div>
   </article>`;
 }
-const CH={senate:0,governor:1,house:2};
+const CH={president:-1,senate:0,governor:1,house:2};
 const order={tossup:0,leanD:1,leanR:1,likelyD:2,likelyR:2,solidD:3,solidR:3};
 function renderList(){
   const list=races.filter(matches).sort((a,b)=>((b.featured?1:0)-(a.featured?1:0))||((CH[a.chamber]??3)-(CH[b.chamber]??3))||((order[a.rating]??4)-(order[b.rating]??4))||a.state.localeCompare(b.state)||(a.district||0)-(b.district||0));
   $("countLbl").textContent=`${list.length} of ${races.length} tracked races`;
   if(stateSel){const [n,seats]=STATES[stateSel];const sen=races.filter(x=>x.state===stateSel&&x.chamber==="senate").length;
-    $("statebar").hidden=false;$("statebar").innerHTML=`<h3>${n}</h3><span>${seats} House seat${seats>1?"s":""}</span><span>${sen?sen+" Senate race"+(sen>1?"s":""):"No Senate race this year"}</span><span>${races.filter(x=>x.state===stateSel&&x.chamber==="house").length} House race(s) tracked here</span>${races.some(x=>x.state===stateSel&&x.chamber==="governor")?"<span>Governor's race</span>":""}`;}
+    const pv=races.find(x=>x.id==="P-"+stateSel);
+    $("statebar").hidden=false;$("statebar").innerHTML=`<h3>${n}</h3>${pv?`<span>${pv.ev} electoral votes</span>`:""}<span>${seats?seats+" House seat"+(seats>1?"s":""):"No voting House seat"}</span><span>${sen?sen+" Senate race"+(sen>1?"s":""):"No Senate race this year"}</span>${races.some(x=>x.state===stateSel&&x.chamber==="governor")?"<span>Governor's race</span>":""}`;}
   else $("statebar").hidden=true;
   renderCounties();
   $("grid").innerHTML=list.length?list.map(card).join(""):`<div class="empty">${races.length?"No races match. Try another state or clear the filters.":"Race data appears here once the feed connects."}</div>`;
@@ -361,9 +459,9 @@ document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.clo
   document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderList();});
 $("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;stateSel=b.dataset.s||null;$("q").value="";query="";
   try{localStorage.setItem("cw-state",stateSel||"")}catch{} renderChips();renderList();});
-try{stateSel=localStorage.getItem("cw-state")||null}catch{}
+try{stateSel=localStorage.getItem("cw-state")||null;if(stateSel&&!STATES[stateSel])stateSel=null}catch{}
 
-arc($("senateArc"),100,0,0); arc($("houseArc"),435,0,0); renderChips(); renderList();
+arc($("presArc"),538,0,0); arc($("senateArc"),100,0,0); arc($("houseArc"),435,0,0); renderChips(); renderList();
 
 function setLive(on,txt){$("livePill").className="pill "+(on?"on":"off");$("liveTxt").textContent=txt;}
 
@@ -403,9 +501,11 @@ function raceTitle(x){
   const st=STATES[x.state]?.[0]||x.state;
   if(x.chamber==="house") return `${st} · ${x.district?"District "+x.district:"At-large"}`;
   if(x.chamber==="governor") return `${st} · Governor`;
+  if(x.chamber==="president") return x.state==="US"?"President":`${st} · President`;
   return `${st} Senate${x.special?" (special)":""}`;
 }
 function renderUncalled(){
+  $("uncalled").hidden=pre();$("fCalled").hidden=pre(); if(pre()) return;
   const list=races.filter(x=>!x.winner).map(x=>{
     const c=mainCands(x.cands||[]); const a=c[0], b=c[1];
     const m=(a?.pct!=null&&b?.pct!=null)?Math.abs(a.pct-b.pct):null;
@@ -420,6 +520,10 @@ function renderUncalled(){
       <td>${x.reporting!=null?x.reporting+"%":"–"}</td></tr>`).join("")}</tbody>`
     :`<tbody><tr><td>Every race has been called.</td></tr></tbody>`;
 }
+function jumpTo(e){const tr=e.target.closest("tr.uc-row");if(!tr)return;const x=races.find(r=>r.id===tr.dataset.id);if(!x)return;
+  stateSel=x.state==="US"?null:x.state;query="";$("q").value="";filter=x.chamber==="president"?"president":"all";document.querySelectorAll(".seg button[data-f]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===filter));
+  try{localStorage.setItem("cw-state",stateSel||"")}catch{} renderChips();renderList();document.querySelector(".ledger").scrollIntoView({behavior:"smooth"});}
+$("mvTable").addEventListener("click",jumpTo);$("mvTable").addEventListener("keydown",e=>{if(e.key==="Enter")jumpTo(e);});
 $("ucTable").addEventListener("click",e=>{const tr=e.target.closest("tr.uc-row");if(!tr)return;const x=races.find(r=>r.id===tr.dataset.id);if(!x)return;
   stateSel=x.state;query="";$("q").value="";filter="all";document.querySelectorAll(".seg button[data-f]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f==="all"));
   try{localStorage.setItem("cw-state",stateSel)}catch{} renderChips();renderList();document.querySelector(".ledger").scrollIntoView({behavior:"smooth"});});
@@ -430,10 +534,10 @@ async function load(){
     const r=await fetch("data.json?t="+Date.now(),{cache:"no-store",signal:ac.signal}); clearTimeout(to);
     if(!r.ok) throw new Error(r.status);
     const j=await r.json(); meta=j.meta; races=j.races||[];
-    setLive(true,meta&&meta.final?"Final results":"Live"); renderTotals(); renderChips(); renderList(); renderUncalled();
+    setLive(true,pre()?"Pre-election":meta&&meta.final?"Final results":"Live"); renderTotals(); renderPresident(); renderMoves(); renderChips(); renderList(); renderUncalled();
   }catch(e){ setLive(false,meta?"Reconnecting":"Retrying"); clearTimeout(window._retry); window._retry=setTimeout(load,5000); }
 }
-load(); loadCounties(); setInterval(()=>{load();loadCounties();},60000);
+load(); setInterval(load,pre()?600000:60000);
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")load();});
 </script>
 

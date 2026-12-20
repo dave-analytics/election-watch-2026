@@ -1,0 +1,1353 @@
+{
+ "asOf": "2026-12-20",
+ "senate": [
+  {
+   "state": "AL",
+   "class": 3,
+   "special": false,
+   "incumbent": "Katie Britt",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [
+    {
+     "name": "Dale Deas Jr.",
+     "party": "R",
+     "role": "Cardiac surgeon; 2026 Senate candidate",
+     "date": "2026-06-23"
+    }
+   ],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Deas filed per prose; race table lists TBD."
+  },
+  {
+   "state": "AK",
+   "class": 3,
+   "special": false,
+   "incumbent": "Lisa Murkowski",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Mike Dunleavy",
+     "party": "R",
+     "role": "Former Governor"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Dunleavy seen as potential primary challenger."
+  },
+  {
+   "state": "AZ",
+   "class": 3,
+   "special": false,
+   "incumbent": "Mark Kelly",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [
+    {
+     "name": "Wendy Rogers",
+     "party": "R",
+     "role": "State Senator",
+     "date": "2026-12-12"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Juan Ciscomani",
+     "party": "R",
+     "role": "Outgoing U.S. Rep."
+    },
+    {
+     "name": "Mark Lamb",
+     "party": "R",
+     "role": "U.S. Rep.-elect"
+    },
+    {
+     "name": "Andy Biggs",
+     "party": "R",
+     "role": "Former U.S. Rep."
+    },
+    {
+     "name": "Doug Ducey",
+     "party": "R",
+     "role": "Former Governor"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Kelly weighing 2028 presidential run; AZ allows running for both."
+  },
+  {
+   "state": "AR",
+   "class": 3,
+   "special": false,
+   "incumbent": "John Boozman",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Hallie Shoffner",
+     "party": "D",
+     "role": "Rice farmer; 2026 nominee"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "CA",
+   "class": 3,
+   "special": false,
+   "incumbent": "Alex Padilla",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "class": 3,
+   "special": false,
+   "incumbent": "Michael Bennet",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Bennet lost 2026 gubernatorial primary to Phil Weiser."
+  },
+  {
+   "state": "CT",
+   "class": 3,
+   "special": false,
+   "incumbent": "Richard Blumenthal",
+   "incParty": "D",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Richard Blumenthal",
+     "party": "D",
+     "role": "U.S. Senator",
+     "date": "2026-11-04"
+    }
+   ],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Announced re-election bid after 2026 midterms."
+  },
+  {
+   "state": "FL",
+   "class": 3,
+   "special": false,
+   "incumbent": "Ashley Moody",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Angie Nixon",
+     "party": "D",
+     "role": "State Rep.; 2026 special nominee"
+    },
+    {
+     "name": "Jared Moskowitz",
+     "party": "D",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Kathy Castor",
+     "party": "D",
+     "role": "U.S. Rep."
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Moody won 2026 special; seat up for full term."
+  },
+  {
+   "state": "GA",
+   "class": 3,
+   "special": false,
+   "incumbent": "Raphael Warnock",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Rich McCormick",
+     "party": "R",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Buddy Carter",
+     "party": "R",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Chris Carr",
+     "party": "R",
+     "role": "Outgoing Attorney General"
+    },
+    {
+     "name": "Brian Kemp",
+     "party": "R",
+     "role": "Outgoing Governor"
+    },
+    {
+     "name": "Kelly Loeffler",
+     "party": "R",
+     "role": "SBA Administrator"
+    },
+    {
+     "name": "John F. King",
+     "party": "R",
+     "role": "Outgoing Insurance Commissioner"
+    }
+   ],
+   "declined": [
+    {
+     "name": "Doug Collins",
+     "party": "R",
+     "role": "Secretary of Veterans Affairs"
+    }
+   ],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "HI",
+   "class": 3,
+   "special": false,
+   "incumbent": "Brian Schatz",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "ID",
+   "class": 3,
+   "special": false,
+   "incumbent": "Mike Crapo",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [
+    {
+     "name": "Josh Roy",
+     "party": "R",
+     "role": "Mechanical engineer",
+     "date": "2026-12-10"
+    }
+   ],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Roy launched primary challenge; Crapo undecided."
+  },
+  {
+   "state": "IL",
+   "class": 3,
+   "special": false,
+   "incumbent": "Tammy Duckworth",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "IN",
+   "class": 3,
+   "special": false,
+   "incumbent": "Todd Young",
+   "incParty": "R",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Todd Young",
+     "party": "R",
+     "role": "U.S. Senator",
+     "date": "2026-12-07"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Erin Houchin",
+     "party": "R",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Victoria Spartz",
+     "party": "R",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Carlin Yoder",
+     "party": "R",
+     "role": "Former state Senator"
+    },
+    {
+     "name": "Beau Bayh",
+     "party": "D",
+     "role": "Secretary of State-elect"
+    },
+    {
+     "name": "Jessica Bailey",
+     "party": "D",
+     "role": "Comptroller-elect"
+    },
+    {
+     "name": "Thomas McDermott Jr.",
+     "party": "D",
+     "role": "Hammond Mayor"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "IA",
+   "class": 3,
+   "special": false,
+   "incumbent": "Chuck Grassley",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Pat Grassley",
+     "party": "R",
+     "role": "Iowa House Speaker"
+    },
+    {
+     "name": "Ashley Hinson",
+     "party": "R",
+     "role": "Outgoing U.S. Rep."
+    },
+    {
+     "name": "Kari Lake",
+     "party": "R",
+     "role": "USAGM senior advisor"
+    },
+    {
+     "name": "David Young",
+     "party": "R",
+     "role": "Former U.S. Rep."
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Grassley says decision made, unannounced; FEC paperwork reportedly filed."
+  },
+  {
+   "state": "KS",
+   "class": 3,
+   "special": false,
+   "incumbent": "Jerry Moran",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Sharice Davids",
+     "party": "D",
+     "role": "U.S. Rep."
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "KY",
+   "class": 3,
+   "special": false,
+   "incumbent": "Rand Paul",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Nate Morris",
+     "party": "R",
+     "role": "Businessman; 2026 Senate candidate"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Paul considering presidential run; Trump allies may back challenger."
+  },
+  {
+   "state": "LA",
+   "class": 3,
+   "special": false,
+   "incumbent": "John Kennedy",
+   "incParty": "R",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "John Kennedy",
+     "party": "R",
+     "role": "U.S. Senator"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Jamie Davis",
+     "party": "D",
+     "role": "Farmer; 2026 nominee"
+    }
+   ],
+   "declined": [
+    {
+     "name": "Bill Cassidy",
+     "party": "R",
+     "role": "Outgoing U.S. Senator"
+    }
+   ],
+   "withdrawn": [],
+   "note": "Kennedy focusing on re-election; won't rule out presidential bid."
+  },
+  {
+   "state": "MD",
+   "class": 3,
+   "special": false,
+   "incumbent": "Chris Van Hollen",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Ruled out presidential bid Nov 2026; lost leader race to Schumer."
+  },
+  {
+   "state": "MO",
+   "class": 3,
+   "special": false,
+   "incumbent": "Eric Schmitt",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Quinton Lucas",
+     "party": "D",
+     "role": "Kansas City Mayor"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Lucas formed governor exploratory committee Nov 19, 2026."
+  },
+  {
+   "state": "NV",
+   "class": 3,
+   "special": false,
+   "incumbent": "Catherine Cortez Masto",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Mark Hutchison",
+     "party": "R",
+     "role": "Former Lt. Governor"
+    },
+    {
+     "name": "Caleb Cage",
+     "party": "R",
+     "role": "Former state Homeland Security Advisor"
+    },
+    {
+     "name": "Peter Guzman",
+     "party": "R",
+     "role": "State Chamber of Commerce President"
+    },
+    {
+     "name": "Ben Kieckhefer",
+     "party": "R",
+     "role": "Former state Senator"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Cage/Guzman/Kieckhefer party not stated explicitly in file."
+  },
+  {
+   "state": "NH",
+   "class": 3,
+   "special": false,
+   "incumbent": "Maggie Hassan",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [
+    {
+     "name": "Chris Sununu",
+     "party": "R",
+     "role": "Former Governor"
+    }
+   ],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "NY",
+   "class": 3,
+   "special": false,
+   "incumbent": "Chuck Schumer",
+   "incParty": "D",
+   "incStatus": "retiring",
+   "declared": [
+    {
+     "name": "Alexandria Ocasio-Cortez",
+     "party": "D",
+     "role": "U.S. Rep.",
+     "date": "2026-12-08"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Ritchie Torres",
+     "party": "D",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Jumaane Williams",
+     "party": "D",
+     "role": "NYC Public Advocate"
+    },
+    {
+     "name": "Melinda Katz",
+     "party": "D",
+     "role": "Queens DA"
+    },
+    {
+     "name": "Mike Spano",
+     "party": "D",
+     "role": "Yonkers Mayor"
+    },
+    {
+     "name": "Nicole Malliotakis",
+     "party": "R",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Mike Lawler",
+     "party": "R",
+     "role": "Outgoing U.S. Rep."
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Schumer announced retirement Dec 6, 2026; open seat."
+  },
+  {
+   "state": "NC",
+   "class": 3,
+   "special": false,
+   "incumbent": "Ted Budd",
+   "incParty": "R",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Ted Budd",
+     "party": "R",
+     "role": "U.S. Senator"
+    },
+    {
+     "name": "Mark Walker",
+     "party": "R",
+     "role": "Former U.S. Rep."
+    }
+   ],
+   "potential": [
+    {
+     "name": "Don Davis",
+     "party": "D",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Jeff Jackson",
+     "party": "D",
+     "role": "Attorney General"
+    },
+    {
+     "name": "Wiley Nickel",
+     "party": "D",
+     "role": "Wake County DA-elect"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Walker filed paperwork for primary challenge."
+  },
+  {
+   "state": "ND",
+   "class": 3,
+   "special": false,
+   "incumbent": "John Hoeven",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "OH",
+   "class": 3,
+   "special": false,
+   "incumbent": "Sherrod Brown",
+   "incParty": "D",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Sherrod Brown",
+     "party": "D",
+     "role": "U.S. Senator",
+     "date": "2026-11-23"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Warren Davidson",
+     "party": "R",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Mike Turner",
+     "party": "R",
+     "role": "Outgoing U.S. Rep."
+    },
+    {
+     "name": "Frank LaRose",
+     "party": "R",
+     "role": "Outgoing Secretary of State"
+    },
+    {
+     "name": "Vivek Ramaswamy",
+     "party": "R",
+     "role": "Businessman; former gov. nominee"
+    },
+    {
+     "name": "Kevin Coughlin",
+     "party": "R",
+     "role": "Former state Senator"
+    },
+    {
+     "name": "Andy Wilson",
+     "party": "R",
+     "role": "Former Public Safety Director"
+    }
+   ],
+   "declined": [
+    {
+     "name": "JD Vance",
+     "party": "R",
+     "role": "Vice President"
+    }
+   ],
+   "withdrawn": [],
+   "note": "Brown won 2026 special over Husted; seeking full term."
+  },
+  {
+   "state": "OK",
+   "class": 3,
+   "special": false,
+   "incumbent": "James Lankford",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Trump floated backing a primary challenger."
+  },
+  {
+   "state": "OR",
+   "class": 3,
+   "special": false,
+   "incumbent": "Ron Wyden",
+   "incParty": "D",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Ron Wyden",
+     "party": "D",
+     "role": "U.S. Senator",
+     "date": "2025-04-29"
+    }
+   ],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "PA",
+   "class": 3,
+   "special": false,
+   "incumbent": "John Fetterman",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [
+    {
+     "name": "Ahmed Moor",
+     "party": "D",
+     "role": "Writer, businessman",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Allen Lucia",
+     "party": "R",
+     "role": "—",
+     "date": "2026-12-15"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Conor Lamb",
+     "party": "D",
+     "role": "Former U.S. Rep."
+    },
+    {
+     "name": "Summer Lee",
+     "party": "D",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Malcolm Kenyatta",
+     "party": "D",
+     "role": "State Rep."
+    },
+    {
+     "name": "Larry Krasner",
+     "party": "D",
+     "role": "Philadelphia DA"
+    },
+    {
+     "name": "Chrissy Houlahan",
+     "party": "D",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Madeleine Dean",
+     "party": "D",
+     "role": "U.S. Rep."
+    }
+   ],
+   "declined": [
+    {
+     "name": "Bob Casey",
+     "party": "D",
+     "role": "Former U.S. Senator"
+    },
+    {
+     "name": "Brendan Boyle",
+     "party": "D",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Austin Davis",
+     "party": "D",
+     "role": "Lt. Governor"
+    }
+   ],
+   "withdrawn": [],
+   "note": "Fetterman intent unknown; threatened party switch."
+  },
+  {
+   "state": "SC",
+   "class": 3,
+   "special": false,
+   "incumbent": "Tim Scott",
+   "incParty": "R",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Tim Scott",
+     "party": "R",
+     "role": "U.S. Senator"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Nancy Lacore",
+     "party": "D",
+     "role": "U.S. Rep.-elect"
+    },
+    {
+     "name": "Jermaine Johnson",
+     "party": "D",
+     "role": "Former state Rep.; 2026 gov. nominee"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Reversed earlier retirement pledge."
+  },
+  {
+   "state": "SD",
+   "class": 3,
+   "special": false,
+   "incumbent": "John Thune",
+   "incParty": "R",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "John Thune",
+     "party": "R",
+     "role": "Senate Majority Leader"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Spencer Pratt",
+     "party": "R",
+     "role": "TV personality"
+    },
+    {
+     "name": "Toby Doeden",
+     "party": "R",
+     "role": "Real estate exec; 2026 gov. candidate"
+    }
+   ],
+   "declined": [
+    {
+     "name": "Kristi Noem",
+     "party": "R",
+     "role": "Former DHS Secretary"
+    }
+   ],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "TN",
+   "class": 1,
+   "special": true,
+   "incumbent": "Marsha Blackburn",
+   "incParty": "R",
+   "incStatus": "retiring",
+   "declared": [
+    {
+     "name": "Tim Burchett",
+     "party": "R",
+     "role": "U.S. Rep.",
+     "date": "2026-10-29"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Chuck Fleischmann",
+     "party": "R",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Glenn Jacobs",
+     "party": "R",
+     "role": "Knox County Mayor"
+    },
+    {
+     "name": "Marquita Bradshaw",
+     "party": "D",
+     "role": "Environmental activist; 3x nominee"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Blackburn resigns on becoming governor Jan 2027; appointee TBD."
+  },
+  {
+   "state": "UT",
+   "class": 3,
+   "special": false,
+   "incumbent": "Mike Lee",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Ben McAdams",
+     "party": "D",
+     "role": "U.S. Rep.-elect"
+    },
+    {
+     "name": "Jenny Wilson",
+     "party": "D",
+     "role": "Salt Lake County Mayor"
+    }
+   ],
+   "declined": [
+    {
+     "name": "Josh Romney",
+     "party": "D",
+     "role": "Realtor",
+     "date": "2026-12-02"
+    }
+   ],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "VT",
+   "class": 3,
+   "special": false,
+   "incumbent": "Peter Welch",
+   "incParty": "D",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Peter Welch",
+     "party": "D",
+     "role": "U.S. Senator",
+     "date": "2026-12-16"
+    }
+   ],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "WA",
+   "class": 3,
+   "special": false,
+   "incumbent": "Patty Murray",
+   "incParty": "D",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Patty Murray",
+     "party": "D",
+     "role": "U.S. Senator"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Chris Reykdal",
+     "party": "D",
+     "role": "Supt. of Public Instruction"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "WI",
+   "class": 3,
+   "special": false,
+   "incumbent": "Ron Johnson",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Eric Hovde",
+     "party": "R",
+     "role": "Businessman; 2024 nominee"
+    },
+    {
+     "name": "Bryan Steil",
+     "party": "R",
+     "role": "Outgoing U.S. Rep."
+    },
+    {
+     "name": "Ben Wikler",
+     "party": "D",
+     "role": "Former state party chair"
+    },
+    {
+     "name": "Alex Lasry",
+     "party": "D",
+     "role": "Former Bucks executive"
+    }
+   ],
+   "declined": [
+    {
+     "name": "Scott Walker",
+     "party": "R",
+     "role": "Former Governor"
+    }
+   ],
+   "withdrawn": [],
+   "note": "Johnson officially undecided but signaled no fourth term."
+  }
+ ],
+ "governor": [
+  {
+   "state": "DE",
+   "special": false,
+   "incumbent": "Matt Meyer",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "IN",
+   "special": false,
+   "incumbent": "Mike Braun",
+   "incParty": "R",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Mike Braun",
+     "party": "R",
+     "role": "Governor",
+     "date": "2026-11-16"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Todd Rokita",
+     "party": "R",
+     "role": "Attorney General"
+    },
+    {
+     "name": "Micah Beckwith",
+     "party": "R",
+     "role": "Lt. Governor"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "MO",
+   "special": false,
+   "incumbent": "Mike Kehoe",
+   "incParty": "R",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Mike Kehoe",
+     "party": "R",
+     "role": "Governor",
+     "date": "2026-06-24"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Andrew Bailey",
+     "party": "R",
+     "role": "Former FBI co-deputy director; ex-AG"
+    },
+    {
+     "name": "Quinton Lucas",
+     "party": "D",
+     "role": "Kansas City Mayor (exploratory, 2026-11-19)"
+    }
+   ],
+   "declined": [
+    {
+     "name": "Bill Eigel",
+     "party": "R",
+     "role": "Former state Senator"
+    }
+   ],
+   "withdrawn": [],
+   "note": "Eigel 'no' is from a hidden wiki comment only."
+  },
+  {
+   "state": "MT",
+   "special": false,
+   "incumbent": "Greg Gianforte",
+   "incParty": "R",
+   "incStatus": "term-limited",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Austin Knudsen",
+     "party": "R",
+     "role": "Attorney General"
+    },
+    {
+     "name": "Troy Downing",
+     "party": "R",
+     "role": "U.S. Rep."
+    },
+    {
+     "name": "Kristen Juras",
+     "party": "R",
+     "role": "Lt. Governor"
+    },
+    {
+     "name": "Ryan Busse",
+     "party": "D",
+     "role": "2024 gov. nominee"
+    },
+    {
+     "name": "Monica Tranel",
+     "party": "D",
+     "role": "2022/2024 MT-01 nominee"
+    },
+    {
+     "name": "Raph Graybill",
+     "party": "D",
+     "role": "Former gov. legal counsel"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Open seat."
+  },
+  {
+   "state": "NH",
+   "special": false,
+   "incumbent": "Kelly Ayotte",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Re-elected 2026; two-year term, no term limits."
+  },
+  {
+   "state": "NC",
+   "special": false,
+   "incumbent": "Josh Stein",
+   "incParty": "D",
+   "incStatus": "undeclared",
+   "declared": [
+    {
+     "name": "Robert Burns",
+     "party": "R",
+     "role": "Monroe Mayor",
+     "date": "2026-11-18"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Dave Boliek",
+     "party": "R",
+     "role": "State Auditor"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Burns announced per prose; race table still TBD."
+  },
+  {
+   "state": "ND",
+   "special": false,
+   "incumbent": "Kelly Armstrong",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "UT",
+   "special": false,
+   "incumbent": "Spencer Cox",
+   "incParty": "R",
+   "incStatus": "retiring",
+   "declared": [],
+   "potential": [
+    {
+     "name": "John Curtis",
+     "party": "R",
+     "role": "U.S. Senator"
+    },
+    {
+     "name": "Jason Chaffetz",
+     "party": "R",
+     "role": "Former U.S. Rep."
+    },
+    {
+     "name": "Mike Schultz",
+     "party": "R",
+     "role": "Utah House Speaker"
+    },
+    {
+     "name": "Deidre Henderson",
+     "party": "R",
+     "role": "Lt. Governor"
+    },
+    {
+     "name": "Blake Moore",
+     "party": "R",
+     "role": "U.S. Rep."
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Cox not seeking third term; open seat."
+  },
+  {
+   "state": "VT",
+   "special": false,
+   "incumbent": "Phil Scott",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Re-elected to sixth term 2026; no term limits."
+  },
+  {
+   "state": "WA",
+   "special": false,
+   "incumbent": "Bob Ferguson",
+   "incParty": "D",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Bob Ferguson",
+     "party": "D",
+     "role": "Governor"
+    }
+   ],
+   "potential": [
+    {
+     "name": "Jim Walsh",
+     "party": "R",
+     "role": "State Rep.; state GOP chair"
+    },
+    {
+     "name": "Chris Reykdal",
+     "party": "D",
+     "role": "Supt. of Public Instruction"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": ""
+  },
+  {
+   "state": "WV",
+   "special": false,
+   "incumbent": "Patrick Morrisey",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [
+    {
+     "name": "Jim Justice",
+     "party": "R",
+     "role": "U.S. Senator; former Governor"
+    },
+    {
+     "name": "Joe Manchin",
+     "party": "I",
+     "role": "Former Senator and Governor"
+    },
+    {
+     "name": "Kris Warner",
+     "party": "R",
+     "role": "Secretary of State"
+    },
+    {
+     "name": "Larry Pack",
+     "party": "R",
+     "role": "State Treasurer"
+    }
+   ],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Manchin's party for a 2028 bid not stated; he left Democrats in 2024."
+  },
+  {
+   "state": "AS",
+   "special": false,
+   "incumbent": "Pula Nikolao Pula",
+   "incParty": "R",
+   "incStatus": "undeclared",
+   "declared": [],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Territory; nonpartisan race (affiliates R). Expressed interest in re-election."
+  },
+  {
+   "state": "PR",
+   "special": false,
+   "incumbent": "Jenniffer González-Colón",
+   "incParty": "R",
+   "incStatus": "running",
+   "declared": [
+    {
+     "name": "Jenniffer González-Colón",
+     "party": "R",
+     "role": "Governor (PNP)",
+     "date": "2026-12-07"
+    }
+   ],
+   "potential": [],
+   "declined": [],
+   "withdrawn": [],
+   "note": "Territory; PNP, affiliates R nationally."
+  }
+ ],
+ "notes": [
+  "Senate: 35 seats = 34 Class 3 + Tennessee Class 1 special.",
+  "Minnesota Class 1 special election is in 2027 (not 2028) and is excluded from this list.",
+  "Only one announced Senate retirement: Chuck Schumer (NY), Dec 6, 2026. Ron Johnson (WI) has signaled no 4th term but is officially undecided. Marsha Blackburn (TN) vacates via governorship (inaugurated Jan 17, 2027); appointee TBD — sources conflict on whether Gov. Bill Lee or Blackburn herself makes the appointment.",
+  "Iowa: Grassley told CNN Nov 15, 2026 he has decided but not announced; web reports say he filed 2028 FEC paperwork (Oct 2026) — kept as undeclared.",
+  "Alabama: Wiki prose says Dale Deas filed for 2028 (FEC statement 2026-06-23) but the race table lists TBD.",
+  "Pennsylvania: Allen Lucia (R) appears only in the race table (Dec 15, 2026), not in prose. Tennessee: Burchett listed as declared in table ('absolutely running', Oct 29, 2026) while prose lists him as a possible appointee.",
+  "North Carolina governor: Robert Burns (R) announced Nov 18, 2026 per prose; race table still says TBD.",
+  "Cross-race: Quinton Lucas (D) listed as potential MO Senate candidate but formed a governor exploratory committee; Chris Reykdal (D) listed as potential challenger to both Sen. Murray and Gov. Ferguson in WA.",
+  "Presidential overlap: Mark Kelly (AZ), Rand Paul (KY), John Kennedy (LA) considering 2028 presidential runs; Van Hollen (MD) ruled one out.",
+  "Governor: 11 states + 2 territories (American Samoa, Puerto Rico). Term-limited: Gianforte (MT). Retiring: Cox (UT).",
+  "incStatus 'running' only where Wikipedia lists 'Incumbent running'; such incumbents are also in declared[]. Dates are announcement/source dates where known."
+ ],
+ "sources": [
+  {
+   "title": "2028 United States Senate elections (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2028_United_States_Senate_elections"
+  },
+  {
+   "title": "2028 United States gubernatorial elections (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2028_United_States_gubernatorial_elections"
+  },
+  {
+   "title": "CNN: Chuck Schumer to retire in 2028 (Dec 6, 2026)",
+   "url": "https://www.cnn.com/2026/12/06/politics/chuck-schumer-retires-senator"
+  },
+  {
+   "title": "Axios: AOC says she'll run for Senate in New York in 2028 (Dec 8, 2026)",
+   "url": "https://www.axios.com/2026/12/08/aoc-senate-2028-president"
+  },
+  {
+   "title": "Tennessee Lookout: Blackburn won't address U.S. Senate appointment",
+   "url": "https://tennesseelookout.com/2026/11/04/blackburn-wont-address-u-s-senate-appointment/"
+  },
+  {
+   "title": "The Hill: Grassley has already filed for reelection bid in 2028",
+   "url": "https://digital-release.thehill.com/homenews/campaign/3740578-grassley-has-already-filed-for-reelection-bid-in-2028/amp"
+  }
+ ]
+}

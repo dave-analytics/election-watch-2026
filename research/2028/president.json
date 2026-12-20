@@ -1,0 +1,549 @@
+{
+ "asOf": "2026-12-20",
+ "incumbent": {
+  "name": "Donald Trump",
+  "party": "R",
+  "note": "term-limited (22nd Amendment)"
+ },
+ "parties": {
+  "D": {
+   "declared": [],
+   "withdrawn": [],
+   "potential": [
+    {
+     "name": "Gavin Newsom",
+     "party": "D",
+     "role": "Governor of California (term ends Jan 2027)",
+     "date": "2026-11-12",
+     "note": "Says decision by early January 2027; won't run if Harris runs"
+    },
+    {
+     "name": "Kamala Harris",
+     "party": "D",
+     "role": "Former Vice President; 2024 nominee",
+     "date": "2026-10-14",
+     "note": "Said still undecided on 2028 (Oct 2026)"
+    },
+    {
+     "name": "Pete Buttigieg",
+     "party": "D",
+     "role": "Former Secretary of Transportation",
+     "date": "2026-08-03",
+     "note": "'More inclined than not' to run; SC campaigning"
+    },
+    {
+     "name": "Andy Beshear",
+     "party": "D",
+     "role": "Governor of Kentucky (term ends Dec 2027)",
+     "date": "",
+     "note": "Laying groundwork per Dec 2026 reports; no announcement"
+    },
+    {
+     "name": "Ro Khanna",
+     "party": "D",
+     "role": "U.S. Rep. CA-17",
+     "date": "",
+     "note": "'Run Ro' group formed Nov 2026; decision after Christmas, announce Jan 2027"
+    },
+    {
+     "name": "Josh Shapiro",
+     "party": "D",
+     "role": "Governor of Pennsylvania (re-elected 2026)",
+     "date": "",
+     "note": "Media speculation; wouldn't commit to full second term"
+    },
+    {
+     "name": "JB Pritzker",
+     "party": "D",
+     "role": "Governor of Illinois",
+     "date": "",
+     "note": "Media speculation"
+    },
+    {
+     "name": "Wes Moore",
+     "party": "D",
+     "role": "Governor of Maryland",
+     "date": "",
+     "note": "Wikipedia lists as speculated; see conflicts"
+    },
+    {
+     "name": "Mark Kelly",
+     "party": "D",
+     "role": "U.S. Senator, Arizona",
+     "date": "2026-08",
+     "note": "$25M war chest; discussed possible run"
+    },
+    {
+     "name": "Ruben Gallego",
+     "party": "D",
+     "role": "U.S. Senator, Arizona",
+     "date": "2026-10",
+     "note": "Confirmed considering a run"
+    },
+    {
+     "name": "Cory Booker",
+     "party": "D",
+     "role": "U.S. Senator, New Jersey",
+     "date": "",
+     "note": "Open to run; scheduled South Carolina visits after reelection"
+    },
+    {
+     "name": "Rahm Emanuel",
+     "party": "D",
+     "role": "Former Ambassador to Japan",
+     "date": "2026-09",
+     "note": "'More yes than no' on running"
+    },
+    {
+     "name": "Elissa Slotkin",
+     "party": "D",
+     "role": "U.S. Senator, Michigan",
+     "date": "2026-11",
+     "note": "Giving 'serious thought' to running"
+    }
+   ],
+   "declined": [
+    {
+     "name": "Alexandria Ocasio-Cortez",
+     "party": "D",
+     "role": "U.S. Rep. NY-14",
+     "date": "2026-12-08",
+     "note": "Running for U.S. Senate (Schumer seat) instead"
+    },
+    {
+     "name": "Gretchen Whitmer",
+     "party": "D",
+     "role": "Governor of Michigan",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Tim Walz",
+     "party": "D",
+     "role": "Governor of Minnesota; 2024 VP nominee",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Jared Polis",
+     "party": "D",
+     "role": "Governor of Colorado",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Maura Healey",
+     "party": "D",
+     "role": "Governor of Massachusetts",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Amy Klobuchar",
+     "party": "D",
+     "role": "Governor-elect of Minnesota",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Abigail Spanberger",
+     "party": "D",
+     "role": "Governor of Virginia",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Mikie Sherrill",
+     "party": "D",
+     "role": "Governor of New Jersey",
+     "date": "",
+     "note": "Endorsed Mark Kelly"
+    },
+    {
+     "name": "Elizabeth Warren",
+     "party": "D",
+     "role": "U.S. Senator, Massachusetts",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Bernie Sanders",
+     "party": "I",
+     "role": "U.S. Senator, Vermont",
+     "date": "",
+     "note": "Independent caucusing with Democrats"
+    },
+    {
+     "name": "Chris Van Hollen",
+     "party": "D",
+     "role": "U.S. Senator, Maryland",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Jasmine Crockett",
+     "party": "D",
+     "role": "U.S. Rep. TX-30",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Jamie Raskin",
+     "party": "D",
+     "role": "U.S. Rep. MD-08",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "James Talarico",
+     "party": "D",
+     "role": "U.S. Senator-elect, Texas",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Beto O'Rourke",
+     "party": "D",
+     "role": "Former U.S. Rep. TX-16",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Michelle Obama",
+     "party": "D",
+     "role": "Former First Lady",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Hillary Clinton",
+     "party": "D",
+     "role": "Former Secretary of State; 2016 nominee",
+     "date": "",
+     "note": "Wikipedia flags 'better source needed'"
+    },
+    {
+     "name": "Zohran Mamdani",
+     "party": "D",
+     "role": "Mayor of New York City",
+     "date": "",
+     "note": "Constitutionally ineligible (not natural-born)"
+    }
+   ]
+  },
+  "R": {
+   "declared": [
+    {
+     "name": "Royce White",
+     "party": "R",
+     "role": "Former NBA player; 2024 MN Senate nominee",
+     "date": "2026-08-12",
+     "note": "Minor candidate; announced after losing 2026 MN Senate primary"
+    },
+    {
+     "name": "Dan Greaney",
+     "party": "R",
+     "role": "Television writer",
+     "date": "2026-05-26",
+     "note": "Minor candidate; first declared per press; backs universal health care"
+    }
+   ],
+   "withdrawn": [],
+   "potential": [
+    {
+     "name": "JD Vance",
+     "party": "R",
+     "role": "Vice President",
+     "date": "2026-11",
+     "note": "Decision 'sometime next year'; Dec Business Roundtable seen as positioning"
+    },
+    {
+     "name": "Marco Rubio",
+     "party": "R",
+     "role": "Secretary of State",
+     "date": "2026-12-10",
+     "note": "Weighing run; reportedly leaning against if Vance runs"
+    },
+    {
+     "name": "Ron DeSantis",
+     "party": "R",
+     "role": "Governor of Florida (term ends Jan 2027)",
+     "date": "2026-11-06",
+     "note": "WaPo reported planning run; he called it fabricated"
+    },
+    {
+     "name": "Ted Cruz",
+     "party": "R",
+     "role": "U.S. Senator, Texas",
+     "date": "2026-08",
+     "note": "'No secret that I want to be president'"
+    },
+    {
+     "name": "Brian Kemp",
+     "party": "R",
+     "role": "Governor of Georgia (term ends 2027)",
+     "date": "",
+     "note": "WaPo: laying groundwork for a campaign"
+    },
+    {
+     "name": "Glenn Youngkin",
+     "party": "R",
+     "role": "Former Governor of Virginia",
+     "date": "",
+     "note": "Policy group running ads in battleground states"
+    },
+    {
+     "name": "Rand Paul",
+     "party": "R",
+     "role": "U.S. Senator, Kentucky",
+     "date": "2026-09",
+     "note": "'50-50 on making the race'"
+    },
+    {
+     "name": "Mike Pence",
+     "party": "R",
+     "role": "Former Vice President",
+     "date": "2026-11-12",
+     "note": "Reconsidering after midterms despite earlier 'no plans'"
+    },
+    {
+     "name": "Chris Christie",
+     "party": "R",
+     "role": "Former Governor of New Jersey",
+     "date": "2026-09",
+     "note": "Said considering a run at NH summit"
+    },
+    {
+     "name": "Josh Hawley",
+     "party": "R",
+     "role": "U.S. Senator, Missouri",
+     "date": "2026-09",
+     "note": "Ruled out run Sept 2026, still discussed by media"
+    },
+    {
+     "name": "Tim Scott",
+     "party": "R",
+     "role": "U.S. Senator, South Carolina",
+     "date": "",
+     "note": "Seeking Senate reelection 2028; still speculated"
+    },
+    {
+     "name": "Tom Cotton",
+     "party": "R",
+     "role": "U.S. Senator, Arkansas",
+     "date": "",
+     "note": "Media speculation after 2026 reelection"
+    },
+    {
+     "name": "Gregory Bovino",
+     "party": "R",
+     "role": "Former Border Patrol commander-at-large",
+     "date": "2026-06-08",
+     "note": "Formed exploratory committee"
+    }
+   ],
+   "declined": [
+    {
+     "name": "Nikki Haley",
+     "party": "R",
+     "role": "Former UN Ambassador; 2024 candidate",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Donald Trump Jr.",
+     "party": "R",
+     "role": "Businessman",
+     "date": "",
+     "note": "Endorsed Vance"
+    },
+    {
+     "name": "Byron Donalds",
+     "party": "R",
+     "role": "Governor-elect of Florida",
+     "date": "",
+     "note": "Endorsed then rescinded Vance endorsement"
+    },
+    {
+     "name": "Steve Bannon",
+     "party": "R",
+     "role": "Former White House senior counselor",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Chris Sununu",
+     "party": "R",
+     "role": "Former Governor of New Hampshire",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Spencer Cox",
+     "party": "R",
+     "role": "Governor of Utah",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Mitt Romney",
+     "party": "R",
+     "role": "Former U.S. Senator; 2012 nominee",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Pete Hegseth",
+     "party": "R",
+     "role": "Secretary of Defense",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Mike Johnson",
+     "party": "R",
+     "role": "Speaker of the House",
+     "date": "",
+     "note": "Wikipedia flags 'better source needed'"
+    },
+    {
+     "name": "Scott Bessent",
+     "party": "R",
+     "role": "Secretary of the Treasury",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Sean Duffy",
+     "party": "R",
+     "role": "Secretary of Transportation",
+     "date": "",
+     "note": ""
+    },
+    {
+     "name": "Paul Ryan",
+     "party": "R",
+     "role": "Former Speaker of the House",
+     "date": "",
+     "note": ""
+    }
+   ]
+  },
+  "other": {
+   "declared": [
+    {
+     "name": "Shiva Ayyadurai",
+     "party": "I",
+     "role": "Perennial candidate",
+     "date": "2026-01-30",
+     "note": "Independent"
+    },
+    {
+     "name": "Randy Toler",
+     "party": "G",
+     "role": "Green Party founder (disputed)",
+     "date": "",
+     "note": "Declared for Green nomination; announcement date not given"
+    }
+   ],
+   "withdrawn": [],
+   "potential": [
+    {
+     "name": "Thomas Massie",
+     "party": "L",
+     "role": "U.S. Rep. KY-04 (lost 2026 renomination)",
+     "date": "2026-12",
+     "note": "Would run as Republican or independent; media floats Libertarian"
+    },
+    {
+     "name": "Andrew Yang",
+     "party": "I",
+     "role": "Entrepreneur; Forward Party",
+     "date": "",
+     "note": "Expressed interest in Forward nomination"
+    },
+    {
+     "name": "Bill Hammons",
+     "party": "I",
+     "role": "Unity Party of America founder",
+     "date": "",
+     "note": "Formed Unity Party exploratory committee"
+    },
+    {
+     "name": "Joe Schriner",
+     "party": "I",
+     "role": "Political activist; American Solidarity Party",
+     "date": "",
+     "note": "Expressed interest in ASP nomination"
+    },
+    {
+     "name": "Soulja Boy",
+     "party": "I",
+     "role": "Rapper",
+     "date": "",
+     "note": "Expressed interest as independent"
+    },
+    {
+     "name": "David Beasley",
+     "party": "I",
+     "role": "Former Governor of South Carolina",
+     "date": "",
+     "note": "Media speculation as independent"
+    }
+   ],
+   "declined": []
+  }
+ },
+ "sources": [
+  {
+   "title": "2028 United States presidential election (Wikipedia, wikitext 2026-12-20)",
+   "url": "https://en.wikipedia.org/wiki/2028_United_States_presidential_election"
+  },
+  {
+   "title": "2028 Democratic Party presidential primaries (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+  },
+  {
+   "title": "2028 Republican Party presidential primaries (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries"
+  },
+  {
+   "title": "Axios: AOC says she'll run for Senate in New York in 2028",
+   "url": "https://axios.com/2026/12/08/aoc-senate-2028-president"
+  },
+  {
+   "title": "WABE/AP: Ocasio-Cortez announces 2028 Senate campaign, passing on presidential run",
+   "url": "https://www.wabe.org/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer/"
+  },
+  {
+   "title": "Political.org: 2028 presidential election explainer",
+   "url": "https://political.org/explained/2028-presidential-election/"
+  },
+  {
+   "title": "Fox/KTVU: Democrats preparing for 2028 race in early voting states",
+   "url": "https://www.ktvu.com/news/2028-presidential-election-democrat-nominee-south-carolina-newsom-beshear-khanna"
+  },
+  {
+   "title": "AOL: Marco Rubio rules out 2028 run if JD Vance seeks nomination",
+   "url": "https://www.aol.com/articles/marco-rubio-rules-2028-run-160138964.html"
+  },
+  {
+   "title": "AOL: Wes Moore announces reelection bid after dismissing White House speculation",
+   "url": "https://www.aol.com/articles/wes-moore-announces-reelection-bid-120751114.html"
+  },
+  {
+   "title": "Ballotpedia: Presidential candidates, 2028",
+   "url": "https://ballotpedia.org/Presidential_candidates,_2028"
+  }
+ ],
+ "conflicts": [
+  "No major Democrat or Republican has formally declared; only minor candidates (Greaney, White) are listed as declared R. Consistent across Wikipedia and web sources.",
+  "Wes Moore: Wikipedia (Dec 2026) lists him as media-speculated; AOL/AP coverage of his reelection launch says he dismissed/appeared to rule out a 2028 run.",
+  "Marco Rubio: earlier (2026) reports say he ruled out running if Vance runs; ABC (Dec 10, 2026) reported 2027 plans arranged around possibly leaving to run; late-Dec reports say leaning against if Vance enters.",
+  "Josh Hawley: explicitly ruled out a run (Sept 2026) yet Wikipedia still lists him under expressed interest because of later media mentions.",
+  "Ron DeSantis: WaPo (Nov 6, 2026) reported he is planning a run; DeSantis called the reports fabricated.",
+  "Wikipedia D 'declined' list says Mark Pocan 'endorsed Van Hollen', but Van Hollen is also listed as declined — internal inconsistency.",
+  "Libertarian exploratory-committee list is transcluded from a page not downloaded, so Libertarian filers may be missing; Massie may run as R or independent.",
+  "Original 2028_Republican_Party_presidential_primaries.txt download was an HTTP 429 error page; R data comes from a re-download of the same Wikipedia page on 2026-12-20."
+ ]
+}
