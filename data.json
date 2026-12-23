@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-20T18:05:16Z",
+  "updatedAt": "2026-12-23T01:49:49Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -105,6 +105,14 @@
     "party": "D",
     "action": "in",
     "detail": "Declared"
+   },
+   {
+    "date": "2026-12-11",
+    "race": "S-NY",
+    "name": "Letitia James",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
    },
    {
     "date": "2026-11-23",
@@ -1830,6 +1838,12 @@
      "party": "R",
      "role": "Outgoing U.S. Rep.",
      "status": "potential"
+    },
+    {
+     "name": "Nick LaLota",
+     "party": "R",
+     "role": "U.S. Rep.; has expressed interest",
+     "status": "potential"
     }
    ],
    "out": [
@@ -1837,10 +1851,16 @@
      "name": "Chuck Schumer",
      "party": "D",
      "reason": "retiring"
+    },
+    {
+     "name": "Letitia James",
+     "party": "D",
+     "reason": "declined",
+     "date": "2026-12-11"
     }
    ],
    "class": 3,
-   "note": "Schumer announced retirement Dec 6, 2026; open seat. Unresolved: Ritchie Torres is still listed as a possible Senate candidate, but house.json records him as running for re-election in NY-15 (2026-12-09). No source yet says which."
+   "note": "Schumer announced retirement Dec 6, 2026; open seat. Unresolved: Ritchie Torres is still listed as a possible Senate candidate, but house.json records him as running for re-election in NY-15 (2026-12-09). No source yet says which. Unverified: Newsweek says Elise Stefanik has reportedly ruled out a bid and names Marc Molinaro as floated; not added until confirmed."
   },
   {
    "id": "S-NC",

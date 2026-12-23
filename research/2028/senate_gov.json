@@ -555,11 +555,25 @@
      "name": "Mike Lawler",
      "party": "R",
      "role": "Outgoing U.S. Rep."
+    },
+    {
+     "name": "Nick LaLota",
+     "party": "R",
+     "role": "U.S. Rep.; has expressed interest",
+     "source": "https://www.newsweek.com/chuck-schumer-retirement-republican-candidates-new-york-senate-2028-12798822"
     }
    ],
-   "declined": [],
+   "declined": [
+    {
+     "name": "Letitia James",
+     "party": "D",
+     "role": "NY Attorney General",
+     "date": "2026-12-11",
+     "source": "https://cnycentral.com/news/local/attorney-general-letitia-james-rules-out-senate-bid-as-2028-contest-to-replace-chuck-schumer-takes-shape-new-york-alexandria-ocasio-cortez-congresswoman-senate-democratic-aoc-americans-iran-us-bill-of-rights-cbs6-wrgb"
+    }
+   ],
    "withdrawn": [],
-   "note": "Schumer announced retirement Dec 6, 2026; open seat. Unresolved: Ritchie Torres is still listed as a possible Senate candidate, but house.json records him as running for re-election in NY-15 (2026-12-09). No source yet says which."
+   "note": "Schumer announced retirement Dec 6, 2026; open seat. Unresolved: Ritchie Torres is still listed as a possible Senate candidate, but house.json records him as running for re-election in NY-15 (2026-12-09). No source yet says which. Unverified: Newsweek says Elise Stefanik has reportedly ruled out a bid and names Marc Molinaro as floated; not added until confirmed."
   },
   {
    "state": "NC",
