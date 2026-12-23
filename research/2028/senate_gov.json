@@ -561,6 +561,12 @@
      "party": "R",
      "role": "U.S. Rep.; has expressed interest",
      "source": "https://www.newsweek.com/chuck-schumer-retirement-republican-candidates-new-york-senate-2028-12798822"
+    },
+    {
+     "name": "John Catsimatidis",
+     "party": "R",
+     "role": "Businessman, GOP donor; has said he is considering",
+     "source": "https://www.nbcnews.com/news/amp/rcna250154"
     }
    ],
    "declined": [
@@ -573,7 +579,7 @@
     }
    ],
    "withdrawn": [],
-   "note": "Schumer announced retirement Dec 6, 2026; open seat. Unresolved: Ritchie Torres is still listed as a possible Senate candidate, but house.json records him as running for re-election in NY-15 (2026-12-09). No source yet says which. Unverified: Newsweek says Elise Stefanik has reportedly ruled out a bid and names Marc Molinaro as floated; not added until confirmed."
+   "note": "Schumer announced retirement Dec 6, 2026; open seat. Unresolved: Ritchie Torres is still listed as a possible Senate candidate, but house.json records him as running for re-election in NY-15 (2026-12-09). No source yet says which. Unverified: Newsweek says Elise Stefanik has reportedly ruled out a bid (checked 2026-12-23: no direct statement found; she left the House after ending her 2026 governor bid) and names Marc Molinaro as floated; not added until confirmed."
   },
   {
    "state": "NC",
