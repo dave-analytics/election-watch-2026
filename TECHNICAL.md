@@ -87,6 +87,9 @@ research/2028/house.json      ┤
   - `/states/<state>/` for the 50 states and DC, a `/states/` index, and `/president/`, `/senate/`, `/governor/`, `/house/` overviews.
   - `robots.txt` (allow all, points to the sitemap) and `sitemap.xml` (home, /2026/ and every generated page).
   - `pages.json` stores a content hash per page; a page's sitemap `lastmod` changes only when its content changes.
+  - Every generated page gets its own title, description, canonical tag and Open Graph/Twitter tags; state pages and the home footer link all 51 states and the overviews.
+  - index.html is hand-written except two marked blocks the build fills: `<!--head:start-->` (canonical and share tags) and `<!--links:start-->` (static links to every page). The home page's state chips are links to the state pages.
+  - `OG_IMAGE` and `FAVICON` at the top of pages_2028.py stay `None` until Dave approves an image; set them and rebuild to add the tags.
   - Pages stay neutral: name, party, office, status, date and source, no ratings or commentary. Never hand-edit them; rebuild.
 - **batch_2028.py**: the 30-day rotation.
   - Sorts the 482 candidate-bearing races into 30 batches by `index % 30`; the day's batch is `date.toordinal() % 30` (UTC).

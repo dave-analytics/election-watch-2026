@@ -3,8 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Election Watch 2028</title>
-<meta name="description" content="2028 U.S. elections: President, Senate, House and Governor candidates, searchable by state.">
+<title>2028 Election Candidates: President, Senate, House and Governor by State</title>
+<meta name="description" content="Who is running in 2028: declared and possible candidates for President, U.S. Senate, House and Governor in every state, with dates and sources.">
+<!--head:start-->
+<link rel="canonical" href="https://uglywhites.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Election Watch 2028">
+<meta property="og:title" content="2028 Election Candidates: President, Senate, House and Governor by State">
+<meta property="og:description" content="Who is running in 2028: declared and possible candidates for President, U.S. Senate, House and Governor in every state, with dates and sources.">
+<meta property="og:url" content="https://uglywhites.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2028 Election Candidates: President, Senate, House and Governor by State">
+<meta name="twitter:description" content="Who is running in 2028: declared and possible candidates for President, U.S. Senate, House and Governor in every state, with dates and sources.">
+<!--head:end-->
 <meta name="theme-color" content="#07080F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -112,9 +123,9 @@ header{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:flex-end;justify-co
 .seg button[aria-pressed="true"]{color:var(--ink);background:var(--chrome)}
 .seg button:focus-visible,.chip:focus-visible{outline:2px solid var(--live);outline-offset:2px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font:12px var(--f-mono);letter-spacing:.06em;padding:5px 9px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;border-radius:2px}
+.chip{text-decoration:none;font:12px var(--f-mono);letter-spacing:.06em;padding:5px 9px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;border-radius:2px}
 .chip:hover{color:var(--fg);border-color:var(--dim)}
-.chip[aria-pressed="true"]{color:var(--ink);background:var(--fg);border-color:var(--fg)}
+.chip[aria-pressed="true"],.chip[aria-current="true"]{color:var(--ink);background:var(--fg);border-color:var(--fg)}
 .chip.hasd{box-shadow:inset 0 -2px 0 var(--dem)} .chip.hasr{box-shadow:inset 0 -2px 0 var(--rep)} .chip.hasb{box-shadow:inset 0 -2px 0 var(--chrome)}
 .statebar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;padding:12px 14px;border:1px solid var(--line);background:var(--panel)}
 .statebar h3{font-size:15px}
@@ -286,6 +297,10 @@ footer a{color:var(--muted)}
     <span>* The Vice President breaks 50–50 ties; from January 2029 that is the 2028 winner's running mate. Independents who caucus with Democrats are counted as Democrats.</span>
     <span>Candidate lists: “declared” means formally announced or filed; “considering” means named in reporting as a possible candidate; struck-through names have declined, withdrawn or are retiring.</span>
     <span id="srcLine">Source notes appear once the data feed loads.</span>
+    <!--links:start-->
+    <span>Pages: <a href="/president/">President</a> · <a href="/senate/">Senate</a> · <a href="/governor/">Governor</a> · <a href="/house/">House</a> · <a href="/states/">All states</a> · <a href="/2026/">2026 results</a></span>
+    <span>States: <a href="/states/alabama/">Alabama</a> · <a href="/states/alaska/">Alaska</a> · <a href="/states/arizona/">Arizona</a> · <a href="/states/arkansas/">Arkansas</a> · <a href="/states/california/">California</a> · <a href="/states/colorado/">Colorado</a> · <a href="/states/connecticut/">Connecticut</a> · <a href="/states/delaware/">Delaware</a> · <a href="/states/district-of-columbia/">District of Columbia</a> · <a href="/states/florida/">Florida</a> · <a href="/states/georgia/">Georgia</a> · <a href="/states/hawaii/">Hawaii</a> · <a href="/states/idaho/">Idaho</a> · <a href="/states/illinois/">Illinois</a> · <a href="/states/indiana/">Indiana</a> · <a href="/states/iowa/">Iowa</a> · <a href="/states/kansas/">Kansas</a> · <a href="/states/kentucky/">Kentucky</a> · <a href="/states/louisiana/">Louisiana</a> · <a href="/states/maine/">Maine</a> · <a href="/states/maryland/">Maryland</a> · <a href="/states/massachusetts/">Massachusetts</a> · <a href="/states/michigan/">Michigan</a> · <a href="/states/minnesota/">Minnesota</a> · <a href="/states/mississippi/">Mississippi</a> · <a href="/states/missouri/">Missouri</a> · <a href="/states/montana/">Montana</a> · <a href="/states/nebraska/">Nebraska</a> · <a href="/states/nevada/">Nevada</a> · <a href="/states/new-hampshire/">New Hampshire</a> · <a href="/states/new-jersey/">New Jersey</a> · <a href="/states/new-mexico/">New Mexico</a> · <a href="/states/new-york/">New York</a> · <a href="/states/north-carolina/">North Carolina</a> · <a href="/states/north-dakota/">North Dakota</a> · <a href="/states/ohio/">Ohio</a> · <a href="/states/oklahoma/">Oklahoma</a> · <a href="/states/oregon/">Oregon</a> · <a href="/states/pennsylvania/">Pennsylvania</a> · <a href="/states/rhode-island/">Rhode Island</a> · <a href="/states/south-carolina/">South Carolina</a> · <a href="/states/south-dakota/">South Dakota</a> · <a href="/states/tennessee/">Tennessee</a> · <a href="/states/texas/">Texas</a> · <a href="/states/utah/">Utah</a> · <a href="/states/vermont/">Vermont</a> · <a href="/states/virginia/">Virginia</a> · <a href="/states/washington/">Washington</a> · <a href="/states/west-virginia/">West Virginia</a> · <a href="/states/wisconsin/">Wisconsin</a> · <a href="/states/wyoming/">Wyoming</a></span>
+    <!--links:end-->
   </footer>
 </div>
 
@@ -388,7 +403,7 @@ function renderChips(){
   const by={}; races.forEach(x=>{if(x.chamber==="senate"||x.chamber==="governor")(by[x.state]=by[x.state]||new Set()).add(x.chamber);});
   $("chips").innerHTML=`<button class="chip" data-s="" aria-pressed="${!stateSel}">All states</button>`+
     Object.keys(STATES).map(k=>{const c=by[k];const cls=!c?"":c.size>1?"hasb":c.has("senate")?"hasd":"hasr";
-      return `<button class="chip ${cls}" data-s="${k}" aria-pressed="${stateSel===k}" title="${STATES[k][0]}">${k}</button>`;}).join("");
+      return `<a class="chip ${cls}" href="/states/${STATES[k][0].toLowerCase().replace(/[^a-z]+/g,"-")}/" data-s="${k}" aria-current="${stateSel===k?"true":"false"}" title="${STATES[k][0]} 2028 elections">${k}</a>`;}).join("");
 }
 
 function matches(x){
@@ -457,7 +472,7 @@ $("q").addEventListener("input",e=>{query=e.target.value.trim().toLowerCase();
   if(hit){stateSel=hit[0];query="";} renderChips();renderList();});
 document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filter=b.dataset.f;
   document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderList();});
-$("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;stateSel=b.dataset.s||null;$("q").value="";query="";
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button.chip");if(!b)return;stateSel=b.dataset.s||null;$("q").value="";query="";
   try{localStorage.setItem("cw-state",stateSel||"")}catch{} renderChips();renderList();});
 try{stateSel=localStorage.getItem("cw-state")||null;if(stateSel&&!STATES[stateSel])stateSel=null}catch{}
 

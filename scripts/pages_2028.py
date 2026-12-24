@@ -88,7 +88,37 @@ def race_block(r, title, level="h3"):
         e(r["id"].lower()), level, e(title), level, inc_line(r), people(r), note)
 
 
-def page(title, desc, crumbs, body, updated):
+# Share image: set to a path (e.g. "/og.png") only after Dave approves it.
+OG_IMAGE = None
+FAVICON = None  # e.g. "/favicon.svg", after approval
+
+
+def head_tags(title, desc, path):
+    """Canonical, Open Graph and Twitter tags for one page (path like "states/ohio/" or "")."""
+    url = "%s/%s" % (SITE, path)
+    t = ['<link rel="canonical" href="%s">' % e(url),
+         '<meta property="og:type" content="website">',
+         '<meta property="og:site_name" content="Election Watch 2028">',
+         '<meta property="og:title" content="%s">' % e(title),
+         '<meta property="og:description" content="%s">' % e(desc),
+         '<meta property="og:url" content="%s">' % e(url),
+         '<meta name="twitter:card" content="%s">' % ("summary_large_image" if OG_IMAGE else "summary"),
+         '<meta name="twitter:title" content="%s">' % e(title),
+         '<meta name="twitter:description" content="%s">' % e(desc)]
+    if OG_IMAGE:
+        t += ['<meta property="og:image" content="%s%s">' % (SITE, OG_IMAGE), '<meta property="og:image:width" content="1200">',
+              '<meta property="og:image:height" content="630">', '<meta name="twitter:image" content="%s%s">' % (SITE, OG_IMAGE)]
+    if FAVICON:
+        t.append('<link rel="icon" href="%s">' % FAVICON)
+    return "\n".join(t)
+
+
+def state_links(current=None):
+    return " · ".join(e(NAMES[s]) if s == current else '<a href="/states/%s/">%s</a>' % (slug(s), e(NAMES[s]))
+                      for s in sorted(NAMES, key=lambda s: NAMES[s]))
+
+
+def page(title, desc, crumbs, body, updated, path, current=None):
     nav = " › ".join('<a href="%s">%s</a>' % (e(u), e(t)) if u else e(t) for t, u in crumbs)
     return """<!DOCTYPE html>
 <html lang="en">
@@ -97,6 +127,7 @@ def page(title, desc, crumbs, body, updated):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%s</title>
 <meta name="description" content="%s">
+%s
 <style>
 :root{color-scheme:dark;--bg:#07080F;--panel:#0E1120;--line:#262B4A;--fg:#E7E9F5;--muted:#9AA0C2;--dem:#3FA2FF;--rep:#FF4F6D;--gold:#C9B37E}
 *{box-sizing:border-box}
@@ -126,11 +157,13 @@ footer{margin-top:40px;font-size:14px;color:var(--muted)}
 <main>
 <nav>%s</nav>
 %s
-<footer>Data as of %s. Candidates are listed as declared only with a named source or an FEC filing. <a href="/">Live tracker</a> · <a href="/president/">President</a> · <a href="/senate/">Senate</a> · <a href="/governor/">Governor</a> · <a href="/house/">House</a></footer>
+<footer><p>Data as of %s. Candidates are listed as declared only with a named source or an FEC filing.</p>
+<p><a href="/">Live tracker</a> · <a href="/president/">President</a> · <a href="/senate/">Senate</a> · <a href="/governor/">Governor</a> · <a href="/house/">House</a> · <a href="/states/">All states</a></p>
+<p>States: %s</p></footer>
 </main>
 </body>
 </html>
-""" % (e(title), e(desc), nav, body, e(updated))
+""" % (e(title), e(desc), head_tags(title, desc, path), nav, body, e(updated), state_links(current))
 
 
 def build(data_path="data.json", root="."):
@@ -163,14 +196,23 @@ def build(data_path="data.json", root="."):
             for r in hs:
                 t = "%s at-large" % n if r["district"] == 0 else "%s District %d" % (n, r["district"])
                 parts.append(race_block(r, t))
-        desc = "Who is running in %s in 2028: U.S. Senate, governor and House candidates, with dates and sources." % n
-        pages["states/%s/" % slug(st)] = page("%s 2028 Elections: Candidates" % n, desc,
-                                               [home, ("States", "/states/"), (n, None)], "".join(parts), updated)
+        has = [lab for ch, lab in (("senate", "Senate"), ("governor", "Governor"), ("house", "House"))
+               if any(r["chamber"] == ch and r["state"] == st for r in races)]
+        kinds = ", ".join(has[:-1]) + " and " + has[-1] if len(has) > 1 else (has[0] if has else "")
+        title = "%s 2028 Elections: %s" % (n, kinds + " Candidates" if kinds else "Presidential Race")
+        nseat = len(hs)
+        items = (["U.S. Senate"] if "Senate" in has else []) + (["governor"] if "Governor" in has else []) \
+            + (["%d House seat%s" % (nseat, "" if nseat == 1 else "s")] if nseat else []) + ["the presidential race"]
+        listed = items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+        desc = "Who is running in %s%s in 2028: candidates for %s%s, with dates and sources." % (
+            "the " if st == "DC" else "", n, listed, "" if nseat or has else " (%d electoral votes)" % pr["ev"])
+        pages["states/%s/" % slug(st)] = page(title, desc, [home, ("States", "/states/"), (n, None)], "".join(parts), updated,
+                                               "states/%s/" % slug(st), st)
 
     # --- states index
     li = "".join('<li><a href="/states/%s/">%s</a></li>' % (slug(s), e(NAMES[s])) for s in sorted(NAMES, key=lambda s: NAMES[s]))
     pages["states/"] = page("2028 Elections by State", "2028 Senate, governor and House candidates for every state and DC.",
-                            [home, ("States", None)], '<h1>2028 elections by state</h1><ul class="cols">%s</ul>' % li, updated)
+                            [home, ("States", None)], '<h1>2028 elections by state</h1><ul class="cols">%s</ul>' % li, updated, "states/")
 
     # --- president
     p = by["P-US"]
@@ -186,7 +228,7 @@ def build(data_path="data.json", root="."):
     body.append('<h2>Electoral votes by state</h2><p>270 of 538 needed to win. 2024 result: Republicans 312, Democrats 226.</p>'
                 '<table><tr><th>State</th><th>Votes</th><th>2024 winner</th></tr>%s</table>' % rows)
     pages["president/"] = page("2028 Presidential Candidates", "Declared, considering and out: the 2028 presidential field by party, with dates and sources.",
-                               [home, ("President", None)], "".join(body), updated)
+                               [home, ("President", None)], "".join(body), updated, "president/")
 
     # --- senate and governor overviews
     for chamber, label, path in (("senate", "Senate", "senate/"), ("governor", "Governor", "governor/")):
@@ -202,7 +244,7 @@ def build(data_path="data.json", root="."):
         desc = "Every 2028 %s race: incumbents, open seats and candidates, with dates and sources." % (
             "governor" if chamber == "governor" else "U.S. Senate")
         pages[path] = page("2028 %s Races: Candidates by State" % ("Governor" if chamber == "governor" else "Senate"), desc,
-                           [home, (label, None)], head + "".join(blocks), updated)
+                           [home, (label, None)], head + "".join(blocks), updated, path)
 
     # --- house overview
     hs = [r for r in races if r["chamber"] == "house"]
@@ -220,7 +262,20 @@ def build(data_path="data.json", root="."):
             '%d seats are open so far.</p><h2>Races with news</h2>%s<h2>Every district, by state</h2><ul class="cols">%s</ul>') % (
         m["baseD"], m["baseR"], sum(1 for r in hs if r.get("open")), "".join(blocks), li)
     pages["house/"] = page("2028 House Races: Candidates by District", "All 435 U.S. House races in 2028: open seats, retirements and declared candidates.",
-                           [home, ("House", None)], body, updated)
+                           [home, ("House", None)], body, updated, "house/")
+
+    # --- home page (index.html is hand-written; only the marked blocks are generated)
+    ip = os.path.join(root, "index.html")
+    ih = open(ip).read()
+    htitle = re.search(r"<title>(.*?)</title>", ih).group(1)
+    hdesc = re.search(r'<meta name="description" content="(.*?)">', ih).group(1)
+    block = lambda name, s: re.sub(r"<!--%s:start-->.*?<!--%s:end-->" % (name, name),
+                                   lambda m: "<!--%s:start-->%s<!--%s:end-->" % (name, s, name), ih, flags=re.S)
+    ih = block("head", "\n" + head_tags(html.unescape(htitle), html.unescape(hdesc), "") + "\n")
+    ih = block("links", '\n    <span>Pages: <a href="/president/">President</a> · <a href="/senate/">Senate</a> · <a href="/governor/">Governor</a> · '
+               '<a href="/house/">House</a> · <a href="/states/">All states</a> · <a href="/2026/">2026 results</a></span>\n'
+               '    <span>States: %s</span>\n    ' % state_links())
+    open(ip, "w").write(ih)
 
     # --- write pages, track lastmod by content hash
     man_path = os.path.join(root, "pages.json")
