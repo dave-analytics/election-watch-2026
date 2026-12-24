@@ -89,8 +89,8 @@ def race_block(r, title, level="h3"):
 
 
 # Share image: set to a path (e.g. "/og.png") only after Dave approves it.
-OG_IMAGE = None
-FAVICON = None  # e.g. "/favicon.svg", after approval
+OG_IMAGE = "/og.png"
+FAVICON = "/favicon.svg"
 
 
 def head_tags(title, desc, path):
