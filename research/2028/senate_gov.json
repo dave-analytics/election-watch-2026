@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20",
+ "asOf": "2026-12-23",
  "senate": [
   {
    "state": "AL",
@@ -354,7 +354,7 @@
    ],
    "declined": [],
    "withdrawn": [],
-   "note": "Grassley says decision made, unannounced; FEC paperwork reportedly filed."
+   "note": "Grassley says he will likely decide early in 2027 (earlier reports said the decision was already made); FEC paperwork reportedly filed. Unannounced."
   },
   {
    "state": "KS",
@@ -527,11 +527,6 @@
    ],
    "potential": [
     {
-     "name": "Ritchie Torres",
-     "party": "D",
-     "role": "U.S. Rep."
-    },
-    {
      "name": "Jumaane Williams",
      "party": "D",
      "role": "NYC Public Advocate"
@@ -576,10 +571,17 @@
      "role": "NY Attorney General",
      "date": "2026-12-11",
      "source": "https://cnycentral.com/news/local/attorney-general-letitia-james-rules-out-senate-bid-as-2028-contest-to-replace-chuck-schumer-takes-shape-new-york-alexandria-ocasio-cortez-congresswoman-senate-democratic-aoc-americans-iran-us-bill-of-rights-cbs6-wrgb"
+    },
+    {
+     "name": "Ritchie Torres",
+     "party": "D",
+     "role": "U.S. Rep.; said his interest is \"zero\"; running for re-election in NY-15",
+     "date": "2026-12-09",
+     "source": "https://www.yahoo.com/news/politics/articles/torres-says-zero-interest-senate-214502582.html"
     }
    ],
    "withdrawn": [],
-   "note": "Schumer announced retirement Dec 6, 2026; open seat. Unresolved: Ritchie Torres is still listed as a possible Senate candidate, but house.json records him as running for re-election in NY-15 (2026-12-09). No source yet says which. Unverified: Newsweek says Elise Stefanik has reportedly ruled out a bid (checked 2026-12-23: no direct statement found; she left the House after ending her 2026 governor bid) and names Marc Molinaro as floated; not added until confirmed."
+   "note": "Schumer announced retirement Dec 6, 2026; open seat. Unverified: Newsweek says Elise Stefanik has reportedly ruled out a bid (checked 2026-12-23: no direct statement found; she left the House after ending her 2026 governor bid) and names Marc Molinaro as floated; not added until confirmed."
   },
   {
    "state": "NC",
@@ -679,6 +681,13 @@
      "name": "Andy Wilson",
      "party": "R",
      "role": "Former Public Safety Director"
+    },
+    {
+     "name": "Jon Husted",
+     "party": "R",
+     "role": "Former U.S. Senator; filed FEC statement of candidacy, not a formal announcement",
+     "date": "2026-12-22",
+     "source": "https://www.fox19.com/2026/12/23/after-midterm-defeat-jon-husted-files-run-us-senate-2028/"
     }
    ],
    "declined": [
@@ -689,7 +698,7 @@
     }
    ],
    "withdrawn": [],
-   "note": "Brown won 2026 special over Husted; seeking full term."
+   "note": "Brown won 2026 special over Husted; seeking full term. Husted filed an FEC statement of candidacy Dec 22, 2026 but has not formally announced. Mike Turner lost OH-10 in 2026 and has filed with the FEC (no announcement found)."
   },
   {
    "state": "OK",
@@ -757,11 +766,6 @@
      "role": "U.S. Rep."
     },
     {
-     "name": "Malcolm Kenyatta",
-     "party": "D",
-     "role": "State Rep."
-    },
-    {
      "name": "Larry Krasner",
      "party": "D",
      "role": "Philadelphia DA"
@@ -775,6 +779,20 @@
      "name": "Madeleine Dean",
      "party": "D",
      "role": "U.S. Rep."
+    },
+    {
+     "name": "Chris Deluzio",
+     "party": "D",
+     "role": "U.S. Rep.; weighing a primary challenge",
+     "date": "2026-12-10",
+     "source": "https://www.yahoo.com/news/politics/articles/rep-chris-deluzio-privately-says-213009222.html"
+    },
+    {
+     "name": "Erica Deuso",
+     "party": "D",
+     "role": "Downingtown Mayor; exploratory committee",
+     "date": "2026-12-08",
+     "source": "https://www.inquirer.com/politics/erica-deuso-us-senate-john-fetterman-downingtown-mayor-20261208.html"
     }
    ],
    "declined": [
@@ -792,6 +810,13 @@
      "name": "Austin Davis",
      "party": "D",
      "role": "Lt. Governor"
+    },
+    {
+     "name": "Malcolm Kenyatta",
+     "party": "D",
+     "role": "State Rep.",
+     "date": "2026-12-10",
+     "source": "https://www.phillyvoice.com/malcolm-kenyatta-john-fetterman-us-senate-2028/"
     }
    ],
    "withdrawn": [],

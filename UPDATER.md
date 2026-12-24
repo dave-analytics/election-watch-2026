@@ -31,3 +31,5 @@ The scheduled task "Election Watch 2028 resume" (Nov 7, 2028, 5pm Central) switc
 ### Runoff rule
 
 If a race shows 100% reporting but still has no winner 7 or more days after election day, search the web for a runoff or a later count. Example: Louisiana's 2026 House races, which NBC never updated after the Dec 12 runoff. If a major desk has called the runoff, record that winner and name the source in `meta.note`. If the runoff hasn't happened yet, set `status` to `"Runoff <date>"`.
+
+- For an unconfirmed House item (an FEC filing with no announcement, an exploratory committee), add a line to `raceNotes` in research/2028/house.json, keyed like `CA-7`; it shows as the race note.

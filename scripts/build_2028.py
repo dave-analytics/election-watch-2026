@@ -106,6 +106,8 @@ for x in old["races"]:
             r["incStatus"] = "running"; log(d.get("date"), rid, d, "in", "Running for re-election")
         else:
             r["cands"].append(person(d, "declared")); log(d.get("date"), rid, d, "in", "Declared")
+    rn = hs.get("raceNotes", {}).get("%s-%d" % key)
+    if rn: r["note"] = (r["note"] + " " + rn) if r.get("note") else rn
     races.append(r)
 assert sum(1 for r in races if r["chamber"] == "house") == 435
 

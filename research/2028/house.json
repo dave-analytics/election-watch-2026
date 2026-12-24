@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-23",
   "retirements": [
     {"state": "NY", "district": 14, "name": "Alexandria Ocasio-Cortez", "party": "D", "reason": "running for U.S. Senate (NY, 2028)", "date": "2026-12-08"},
     {"state": "SC", "district": 2, "name": "Joe Wilson", "party": "R", "reason": "retiring (says 120th Congress term will be his last)", "date": "2026-12-18"},
@@ -16,7 +16,9 @@
     {"state": "NC", "district": 7, "name": "Kimberly Hardy", "party": "D", "role": "challenger (incumbent David Rouzer, R)", "date": "2026-11-16"},
     {"state": "NC", "district": 11, "name": "Jennifer Balkcom", "party": "R", "role": "challenger (incumbent Jamie Ager, D)", "date": "2026-11-04"},
     {"state": "NC", "district": 14, "name": "Tim Moore", "party": "R", "role": "challenger/comeback (incumbent LaKesha Womack, D)", "date": "2026-11-18"},
-    {"state": "SC", "district": 2, "name": "Zyon Khalifa", "party": "D", "role": "candidate for open seat (Joe Wilson retiring)", "date": "2026-11-11"}
+    {"state": "SC", "district": 2, "name": "Zyon Khalifa", "party": "D", "role": "candidate for open seat (Joe Wilson retiring)", "date": "2026-11-11"},
+    {"state": "CA", "district": 20, "name": "Sandra Van Scotter", "party": "D", "role": "challenger (incumbent Vince Fong, R)", "date": "2026-12-11", "source": "https://www.yahoo.com/news/politics/articles/sandra-van-scotter-run-congressional-235732548.html"},
+    {"state": "WA", "district": 9, "name": "Benjamin Kincaid", "party": "D", "role": "challenger (incumbent Adam Smith, D)", "date": "2026-08-10", "source": "https://docquery.fec.gov/pdf/198/202608119899462198/202608119899462198.pdf"}
   ],
   "redistricting": [
     {"state": "MD", "note": "Pending legislative action. Voters approved Question 3 (Nov 2026) allowing mid-decade redraw; goal is to eliminate Andy Harris's MD-1, the state's only GOP seat."},
@@ -50,5 +52,12 @@
     {"title": "Former Kent County commissioner to challenge Hillary Scholten (The Midwesterner, 2026-11-24)", "url": "https://www.themidwesterner.news/2026/11/former-kent-county-commissioner-launches-campaign-to-challenge-hillary-scholten-from-the-left/"},
     {"title": "Maryland voters pass Democratic-backed redistricting amendment (PBS, 2026-11-03)", "url": "https://www.pbs.org/newshour/amp/politics/maryland-voters-pass-democratic-backed-redistricting-amendment"},
     {"title": "New York Democrats take first steps toward 2028 redistricting plan (AP, 2026-06-02)", "url": "https://www.ap.org/news-highlights/elections/2026/new-york-democrats-take-first-steps-toward-an-aggressive-2028-redistricting-plan/"}
-  ]
+  ],
+  "raceNotes": {
+    "CA-7": "Mai Vang (D) has filed with the FEC; no announcement found.",
+    "WI-3": "Derrick Van Orden (R), who lost in 2026, has filed with the FEC; no announcement found.",
+    "PA-10": "Scott Perry (R), who lost in 2026, has filed with the FEC; no announcement found.",
+    "OH-10": "Mike Turner (R), who lost in 2026, has filed with the FEC; no announcement found. He is also listed as a possible OH Senate candidate.",
+    "CO-1": "Crisanta Duran (D) has an exploratory committee; undecided."
+  }
 }

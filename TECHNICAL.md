@@ -75,6 +75,7 @@ research/2028/house.json      ┤
 
 - **research/2028/*.json** are the hand-checked candidate lists.
   - People sit in `declared` / `potential` / `declined` / `withdrawn` (plus `retirements` in house.json).
+  - house.json `raceNotes` (keyed like `CA-7`) adds a note to a House race, for unconfirmed filings and the like.
   - Each person has a name, party, role, date and, where available, a source.
 - **build_2028.py**:
   - Generates every race.

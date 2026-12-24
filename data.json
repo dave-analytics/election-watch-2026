@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-23T05:18:18Z",
+  "updatedAt": "2026-12-24T01:55:56Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -115,6 +115,14 @@
     "detail": "Declined to run"
    },
    {
+    "date": "2026-12-09",
+    "race": "S-NY",
+    "name": "Ritchie Torres",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
     "date": "2026-11-23",
     "race": "S-OH",
     "name": "Sherrod Brown",
@@ -145,6 +153,14 @@
     "party": "R",
     "action": "in",
     "detail": "Declared"
+   },
+   {
+    "date": "2026-12-10",
+    "race": "S-PA",
+    "name": "Malcolm Kenyatta",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
    },
    {
     "date": "2026-10-29",
@@ -214,6 +230,14 @@
     "date": "2026-11-24",
     "race": "H-MI-03",
     "name": "Ivan Diaz",
+    "party": "D",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
+    "date": "2026-12-11",
+    "race": "H-CA-20",
+    "name": "Sandra Van Scotter",
     "party": "D",
     "action": "in",
     "detail": "Declared"
@@ -294,6 +318,14 @@
     "date": "2026-11-11",
     "race": "H-SC-02",
     "name": "Zyon Khalifa",
+    "party": "D",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
+    "date": "2026-08-10",
+    "race": "H-WA-09",
+    "name": "Benjamin Kincaid",
     "party": "D",
     "action": "in",
     "detail": "Declared"
@@ -1617,7 +1649,7 @@
    ],
    "out": [],
    "class": 3,
-   "note": "Grassley says decision made, unannounced; FEC paperwork reportedly filed."
+   "note": "Grassley says he will likely decide early in 2027 (earlier reports said the decision was already made); FEC paperwork reportedly filed. Unannounced."
   },
   {
    "id": "S-KS",
@@ -1804,12 +1836,6 @@
      "status": "declared"
     },
     {
-     "name": "Ritchie Torres",
-     "party": "D",
-     "role": "U.S. Rep.",
-     "status": "potential"
-    },
-    {
      "name": "Jumaane Williams",
      "party": "D",
      "role": "NYC Public Advocate",
@@ -1863,10 +1889,16 @@
      "party": "D",
      "reason": "declined",
      "date": "2026-12-11"
+    },
+    {
+     "name": "Ritchie Torres",
+     "party": "D",
+     "reason": "declined",
+     "date": "2026-12-09"
     }
    ],
    "class": 3,
-   "note": "Schumer announced retirement Dec 6, 2026; open seat. Unresolved: Ritchie Torres is still listed as a possible Senate candidate, but house.json records him as running for re-election in NY-15 (2026-12-09). No source yet says which. Unverified: Newsweek says Elise Stefanik has reportedly ruled out a bid (checked 2026-12-23: no direct statement found; she left the House after ending her 2026 governor bid) and names Marc Molinaro as floated; not added until confirmed."
+   "note": "Schumer announced retirement Dec 6, 2026; open seat. Unverified: Newsweek says Elise Stefanik has reportedly ruled out a bid (checked 2026-12-23: no direct statement found; she left the House after ending her 2026 governor bid) and names Marc Molinaro as floated; not added until confirmed."
   },
   {
    "id": "S-NC",
@@ -1978,6 +2010,13 @@
      "party": "R",
      "role": "Former Public Safety Director",
      "status": "potential"
+    },
+    {
+     "name": "Jon Husted",
+     "party": "R",
+     "role": "Former U.S. Senator; filed FEC statement of candidacy, not a formal announcement",
+     "since": "2026-12-22",
+     "status": "potential"
     }
    ],
    "out": [
@@ -1988,7 +2027,7 @@
     }
    ],
    "class": 3,
-   "note": "Brown won 2026 special over Husted; seeking full term."
+   "note": "Brown won 2026 special over Husted; seeking full term. Husted filed an FEC statement of candidacy Dec 22, 2026 but has not formally announced. Mike Turner lost OH-10 in 2026 and has filed with the FEC (no announcement found)."
   },
   {
    "id": "S-OK",
@@ -2062,12 +2101,6 @@
      "status": "potential"
     },
     {
-     "name": "Malcolm Kenyatta",
-     "party": "D",
-     "role": "State Rep.",
-     "status": "potential"
-    },
-    {
      "name": "Larry Krasner",
      "party": "D",
      "role": "Philadelphia DA",
@@ -2083,6 +2116,20 @@
      "name": "Madeleine Dean",
      "party": "D",
      "role": "U.S. Rep.",
+     "status": "potential"
+    },
+    {
+     "name": "Chris Deluzio",
+     "party": "D",
+     "role": "U.S. Rep.; weighing a primary challenge",
+     "since": "2026-12-10",
+     "status": "potential"
+    },
+    {
+     "name": "Erica Deuso",
+     "party": "D",
+     "role": "Downingtown Mayor; exploratory committee",
+     "since": "2026-12-08",
      "status": "potential"
     }
    ],
@@ -2101,6 +2148,12 @@
      "name": "Austin Davis",
      "party": "D",
      "reason": "declined"
+    },
+    {
+     "name": "Malcolm Kenyatta",
+     "party": "D",
+     "reason": "declined",
+     "date": "2026-12-10"
     }
    ],
    "class": 3,
@@ -2787,7 +2840,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Scott Perry (R), who lost in 2026, has filed with the FEC; no announcement found."
   },
   {
    "id": "H-VA-01",
@@ -3045,7 +3099,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Derrick Van Orden (R), who lost in 2026, has filed with the FEC; no announcement found."
   },
   {
    "id": "H-NY-17",
@@ -3604,7 +3659,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Mai Vang (D) has filed with the FEC; no announcement found."
   },
   {
    "id": "H-CA-08",
@@ -3772,7 +3828,15 @@
    "incStatus": "undeclared",
    "open": false,
    "status": "Not yet voted",
-   "cands": [],
+   "cands": [
+    {
+     "name": "Sandra Van Scotter",
+     "party": "D",
+     "role": "challenger (incumbent Vince Fong, R)",
+     "since": "2026-12-11",
+     "status": "declared"
+    }
+   ],
    "out": []
   },
   {
@@ -4184,7 +4248,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Crisanta Duran (D) has an exploratory committee; undecided."
   },
   {
    "id": "H-CO-02",
@@ -7006,7 +7071,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Mike Turner (R), who lost in 2026, has filed with the FEC; no announcement found. He is also listed as a possible OH Senate candidate."
   },
   {
    "id": "H-OH-11",
@@ -8282,7 +8348,15 @@
    "incStatus": "undeclared",
    "open": false,
    "status": "Not yet voted",
-   "cands": [],
+   "cands": [
+    {
+     "name": "Benjamin Kincaid",
+     "party": "D",
+     "role": "challenger (incumbent Adam Smith, D)",
+     "since": "2026-08-10",
+     "status": "declared"
+    }
+   ],
    "out": []
   },
   {
