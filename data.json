@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-24T01:55:56Z",
+  "updatedAt": "2026-12-24T01:59:01Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -1869,12 +1869,14 @@
      "name": "Nick LaLota",
      "party": "R",
      "role": "U.S. Rep.; has expressed interest",
+     "source": "https://www.newsweek.com/chuck-schumer-retirement-republican-candidates-new-york-senate-2028-12798822",
      "status": "potential"
     },
     {
      "name": "John Catsimatidis",
      "party": "R",
      "role": "Businessman, GOP donor; has said he is considering",
+     "source": "https://www.nbcnews.com/news/amp/rcna250154",
      "status": "potential"
     }
    ],
@@ -1888,13 +1890,15 @@
      "name": "Letitia James",
      "party": "D",
      "reason": "declined",
-     "date": "2026-12-11"
+     "date": "2026-12-11",
+     "source": "https://cnycentral.com/news/local/attorney-general-letitia-james-rules-out-senate-bid-as-2028-contest-to-replace-chuck-schumer-takes-shape-new-york-alexandria-ocasio-cortez-congresswoman-senate-democratic-aoc-americans-iran-us-bill-of-rights-cbs6-wrgb"
     },
     {
      "name": "Ritchie Torres",
      "party": "D",
      "reason": "declined",
-     "date": "2026-12-09"
+     "date": "2026-12-09",
+     "source": "https://www.yahoo.com/news/politics/articles/torres-says-zero-interest-senate-214502582.html"
     }
    ],
    "class": 3,
@@ -2016,6 +2020,7 @@
      "party": "R",
      "role": "Former U.S. Senator; filed FEC statement of candidacy, not a formal announcement",
      "since": "2026-12-22",
+     "source": "https://www.fox19.com/2026/12/23/after-midterm-defeat-jon-husted-files-run-us-senate-2028/",
      "status": "potential"
     }
    ],
@@ -2123,6 +2128,7 @@
      "party": "D",
      "role": "U.S. Rep.; weighing a primary challenge",
      "since": "2026-12-10",
+     "source": "https://www.yahoo.com/news/politics/articles/rep-chris-deluzio-privately-says-213009222.html",
      "status": "potential"
     },
     {
@@ -2130,6 +2136,7 @@
      "party": "D",
      "role": "Downingtown Mayor; exploratory committee",
      "since": "2026-12-08",
+     "source": "https://www.inquirer.com/politics/erica-deuso-us-senate-john-fetterman-downingtown-mayor-20261208.html",
      "status": "potential"
     }
    ],
@@ -2153,7 +2160,8 @@
      "name": "Malcolm Kenyatta",
      "party": "D",
      "reason": "declined",
-     "date": "2026-12-10"
+     "date": "2026-12-10",
+     "source": "https://www.phillyvoice.com/malcolm-kenyatta-john-fetterman-us-senate-2028/"
     }
    ],
    "class": 3,
@@ -3834,6 +3842,7 @@
      "party": "D",
      "role": "challenger (incumbent Vince Fong, R)",
      "since": "2026-12-11",
+     "source": "https://www.yahoo.com/news/politics/articles/sandra-van-scotter-run-congressional-235732548.html",
      "status": "declared"
     }
    ],
@@ -8354,6 +8363,7 @@
      "party": "D",
      "role": "challenger (incumbent Adam Smith, D)",
      "since": "2026-08-10",
+     "source": "https://docquery.fec.gov/pdf/198/202608119899462198/202608119899462198.pdf",
      "status": "declared"
     }
    ],

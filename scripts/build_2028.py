@@ -30,11 +30,13 @@ def person(p, status=None):
     o = {"name": p["name"], "party": p.get("party") or "I"}
     if p.get("role"): o["role"] = p["role"]
     if p.get("date"): o["since"] = p["date"]
+    if p.get("source"): o["source"] = p["source"]
     if status: o["status"] = status
     return o
 def outp(p, reason):
     o = {"name": p["name"], "party": p.get("party") or "I", "reason": reason}
     if p.get("date"): o["date"] = p["date"]
+    if p.get("source"): o["source"] = p["source"]
     return o
 def log(date, race, p, action, detail):
     if date: changes.append({"date": date, "race": race, "name": p["name"], "party": p.get("party") or "I", "action": action, "detail": detail})
@@ -128,4 +130,5 @@ meta = {
     "sources": pres["sources"] + sg.get("sources", []) + hs.get("sources", []),
 }
 json.dump({"meta": meta, "races": races}, open("data.json", "w"), indent=1)
+import pages_2028; pages_2028.build("data.json")
 print("races", len(races), "senate up D/R", upD, upR, "hold", meta["senate"]["holdD"], meta["senate"]["holdR"], "house", hD, hR, "changes", len(changes))

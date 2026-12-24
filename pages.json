@@ -1,0 +1,226 @@
+{
+ "governor/": {
+  "hash": "b05756bcdee0dfe5",
+  "lastmod": "2026-12-24"
+ },
+ "house/": {
+  "hash": "f4969bffaa1833ca",
+  "lastmod": "2026-12-24"
+ },
+ "president/": {
+  "hash": "16ce087c5a46e67e",
+  "lastmod": "2026-12-24"
+ },
+ "senate/": {
+  "hash": "33119cdaa7189718",
+  "lastmod": "2026-12-24"
+ },
+ "states/": {
+  "hash": "7f9022cd2128b0e9",
+  "lastmod": "2026-12-24"
+ },
+ "states/alabama/": {
+  "hash": "c6b0058b5776e41f",
+  "lastmod": "2026-12-24"
+ },
+ "states/alaska/": {
+  "hash": "844da5d07e07082d",
+  "lastmod": "2026-12-24"
+ },
+ "states/arizona/": {
+  "hash": "aa55bad1cd368ff6",
+  "lastmod": "2026-12-24"
+ },
+ "states/arkansas/": {
+  "hash": "b103e27e8aa29b5c",
+  "lastmod": "2026-12-24"
+ },
+ "states/california/": {
+  "hash": "cccb7f8461649665",
+  "lastmod": "2026-12-24"
+ },
+ "states/colorado/": {
+  "hash": "487c101165985853",
+  "lastmod": "2026-12-24"
+ },
+ "states/connecticut/": {
+  "hash": "d9103ca745aa292a",
+  "lastmod": "2026-12-24"
+ },
+ "states/delaware/": {
+  "hash": "c7fa6cc82048d3e0",
+  "lastmod": "2026-12-24"
+ },
+ "states/district-of-columbia/": {
+  "hash": "f937b3b6ea041a41",
+  "lastmod": "2026-12-24"
+ },
+ "states/florida/": {
+  "hash": "bdc49032c1274728",
+  "lastmod": "2026-12-24"
+ },
+ "states/georgia/": {
+  "hash": "26bde5eea183a649",
+  "lastmod": "2026-12-24"
+ },
+ "states/hawaii/": {
+  "hash": "66cc9c7feddbddf2",
+  "lastmod": "2026-12-24"
+ },
+ "states/idaho/": {
+  "hash": "b871c8c8e3b5c70a",
+  "lastmod": "2026-12-24"
+ },
+ "states/illinois/": {
+  "hash": "80a7d0c4cf411b01",
+  "lastmod": "2026-12-24"
+ },
+ "states/indiana/": {
+  "hash": "803838cfb208b73e",
+  "lastmod": "2026-12-24"
+ },
+ "states/iowa/": {
+  "hash": "71370ed2f104e57a",
+  "lastmod": "2026-12-24"
+ },
+ "states/kansas/": {
+  "hash": "e83e182117a188ec",
+  "lastmod": "2026-12-24"
+ },
+ "states/kentucky/": {
+  "hash": "f31f9e2780e6f0c9",
+  "lastmod": "2026-12-24"
+ },
+ "states/louisiana/": {
+  "hash": "adc3a57d27a6523b",
+  "lastmod": "2026-12-24"
+ },
+ "states/maine/": {
+  "hash": "3332af38af62a465",
+  "lastmod": "2026-12-24"
+ },
+ "states/maryland/": {
+  "hash": "57c58108ce9e3253",
+  "lastmod": "2026-12-24"
+ },
+ "states/massachusetts/": {
+  "hash": "2cddbc098619d135",
+  "lastmod": "2026-12-24"
+ },
+ "states/michigan/": {
+  "hash": "a1d26b61ff45d05e",
+  "lastmod": "2026-12-24"
+ },
+ "states/minnesota/": {
+  "hash": "efb0632237dbd2fe",
+  "lastmod": "2026-12-24"
+ },
+ "states/mississippi/": {
+  "hash": "465a4dde63103a7b",
+  "lastmod": "2026-12-24"
+ },
+ "states/missouri/": {
+  "hash": "c1cae73a1b70e1c6",
+  "lastmod": "2026-12-24"
+ },
+ "states/montana/": {
+  "hash": "b7617fc1a36f952f",
+  "lastmod": "2026-12-24"
+ },
+ "states/nebraska/": {
+  "hash": "2b90dd152ebbeff3",
+  "lastmod": "2026-12-24"
+ },
+ "states/nevada/": {
+  "hash": "78b1f3be50fc7dcc",
+  "lastmod": "2026-12-24"
+ },
+ "states/new-hampshire/": {
+  "hash": "c664d70ab3842ab9",
+  "lastmod": "2026-12-24"
+ },
+ "states/new-jersey/": {
+  "hash": "da52154867e497d7",
+  "lastmod": "2026-12-24"
+ },
+ "states/new-mexico/": {
+  "hash": "00b44a09bf27f504",
+  "lastmod": "2026-12-24"
+ },
+ "states/new-york/": {
+  "hash": "23a6306cfd53ef3f",
+  "lastmod": "2026-12-24"
+ },
+ "states/north-carolina/": {
+  "hash": "2c05dde2836a2311",
+  "lastmod": "2026-12-24"
+ },
+ "states/north-dakota/": {
+  "hash": "6b78d1cc15995a5e",
+  "lastmod": "2026-12-24"
+ },
+ "states/ohio/": {
+  "hash": "b57040a3ddfed617",
+  "lastmod": "2026-12-24"
+ },
+ "states/oklahoma/": {
+  "hash": "fe41536da51f2779",
+  "lastmod": "2026-12-24"
+ },
+ "states/oregon/": {
+  "hash": "d0f009ca2be11d35",
+  "lastmod": "2026-12-24"
+ },
+ "states/pennsylvania/": {
+  "hash": "72255dcbd30c9629",
+  "lastmod": "2026-12-24"
+ },
+ "states/rhode-island/": {
+  "hash": "f1e5cc9becc32051",
+  "lastmod": "2026-12-24"
+ },
+ "states/south-carolina/": {
+  "hash": "384d1f55e4a1e6e0",
+  "lastmod": "2026-12-24"
+ },
+ "states/south-dakota/": {
+  "hash": "c6bea4211b2d0df9",
+  "lastmod": "2026-12-24"
+ },
+ "states/tennessee/": {
+  "hash": "54421f2e2d16fb8e",
+  "lastmod": "2026-12-24"
+ },
+ "states/texas/": {
+  "hash": "f9c22f777977bfb4",
+  "lastmod": "2026-12-24"
+ },
+ "states/utah/": {
+  "hash": "ef9e896c4ad188d5",
+  "lastmod": "2026-12-24"
+ },
+ "states/vermont/": {
+  "hash": "181e36af33afa190",
+  "lastmod": "2026-12-24"
+ },
+ "states/virginia/": {
+  "hash": "c25f509b4d80c251",
+  "lastmod": "2026-12-24"
+ },
+ "states/washington/": {
+  "hash": "91f0f49a7700f881",
+  "lastmod": "2026-12-24"
+ },
+ "states/west-virginia/": {
+  "hash": "7845e5728099985d",
+  "lastmod": "2026-12-24"
+ },
+ "states/wisconsin/": {
+  "hash": "f1912eee2b0aaf21",
+  "lastmod": "2026-12-24"
+ },
+ "states/wyoming/": {
+  "hash": "47a49e9295c34c1d",
+  "lastmod": "2026-12-24"
+ }
+}

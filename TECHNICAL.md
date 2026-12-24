@@ -83,6 +83,11 @@ research/2028/house.json      ┤
   - Marks open seats from retirements and term limits.
   - Builds the `meta.changes` move log from every dated entry.
   - Asserts the totals: 538 electoral votes, 2024 = 312/226, 435 House seats.
+- **pages_2028.py** (run by build_2028.py at the end): writes the crawlable static pages from data.json, with the candidates in plain HTML.
+  - `/states/<state>/` for the 50 states and DC, a `/states/` index, and `/president/`, `/senate/`, `/governor/`, `/house/` overviews.
+  - `robots.txt` (allow all, points to the sitemap) and `sitemap.xml` (home, /2026/ and every generated page).
+  - `pages.json` stores a content hash per page; a page's sitemap `lastmod` changes only when its content changes.
+  - Pages stay neutral: name, party, office, status, date and source, no ratings or commentary. Never hand-edit them; rebuild.
 - **batch_2028.py**: the 30-day rotation.
   - Sorts the 482 candidate-bearing races into 30 batches by `index % 30`; the day's batch is `date.toordinal() % 30` (UTC).
   - That gives 16 or 17 races a day, each race once every 30 days.
