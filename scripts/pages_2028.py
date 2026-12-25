@@ -118,6 +118,24 @@ def state_links(current=None):
                       for s in sorted(NAMES, key=lambda s: NAMES[s]))
 
 
+UPDATED = "@@UPDATED@@"  # replaced with the page's own last-changed date when written
+
+
+def jsonld(obj):
+    return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+
+
+def breadcrumbs(crumbs, path):
+    items = []
+    for i, (name, u) in enumerate(crumbs, 1):
+        items.append({"@type": "ListItem", "position": i, "name": name, "item": SITE + (u if u else "/" + path)})
+    return jsonld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items})
+
+
+def website():
+    return jsonld({"@context": "https://schema.org", "@type": "WebSite", "name": "Election Watch 2028", "url": SITE + "/"})
+
+
 def page(title, desc, crumbs, body, updated, path, current=None):
     nav = " › ".join('<a href="%s">%s</a>' % (e(u), e(t)) if u else e(t) for t, u in crumbs)
     return """<!DOCTYPE html>
@@ -156,14 +174,15 @@ footer{margin-top:40px;font-size:14px;color:var(--muted)}
 <body>
 <main>
 <nav>%s</nav>
+<p class="m">Last updated %s</p>
 %s
-<footer><p>Data as of %s. Candidates are listed as declared only with a named source or an FEC filing.</p>
+<footer><p>Last updated %s. Candidates are listed as declared only with a named source or an FEC filing.</p>
 <p><a href="/">Live tracker</a> · <a href="/president/">President</a> · <a href="/senate/">Senate</a> · <a href="/governor/">Governor</a> · <a href="/house/">House</a> · <a href="/states/">All states</a></p>
 <p>States: %s</p></footer>
 </main>
 </body>
 </html>
-""" % (e(title), e(desc), head_tags(title, desc, path), nav, body, e(updated), state_links(current))
+""" % (e(title), e(desc), head_tags(title, desc, path) + "\n" + breadcrumbs(crumbs, path), nav, UPDATED, body, UPDATED, state_links(current))
 
 
 def build(data_path="data.json", root="."):
@@ -271,7 +290,8 @@ def build(data_path="data.json", root="."):
     hdesc = re.search(r'<meta name="description" content="(.*?)">', ih).group(1)
     block = lambda name, s: re.sub(r"<!--%s:start-->.*?<!--%s:end-->" % (name, name),
                                    lambda m: "<!--%s:start-->%s<!--%s:end-->" % (name, s, name), ih, flags=re.S)
-    ih = block("head", "\n" + head_tags(html.unescape(htitle), html.unescape(hdesc), "") + "\n")
+    ih = block("head", "\n" + head_tags(html.unescape(htitle), html.unescape(hdesc), "") + "\n" + website() + "\n")
+    ih = block("updated", "Last updated " + updated)
     ih = block("links", '\n    <span>Pages: <a href="/president/">President</a> · <a href="/senate/">Senate</a> · <a href="/governor/">Governor</a> · '
                '<a href="/house/">House</a> · <a href="/states/">All states</a> · <a href="/2026/">2026 results</a></span>\n'
                '    <span>States: %s</span>\n    ' % state_links())
@@ -283,9 +303,10 @@ def build(data_path="data.json", root="."):
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     out = {}
     for path, h in pages.items():
-        digest = hashlib.sha256(re.sub(r"Data as of [^.]*\.", "", h).encode()).hexdigest()[:16]
+        digest = hashlib.sha256(h.encode()).hexdigest()[:16]
         old = man.get(path, {})
         out[path] = {"hash": digest, "lastmod": old["lastmod"] if old.get("hash") == digest else today}
+        h = h.replace(UPDATED, fmt_date(out[path]["lastmod"]))
         fp = os.path.join(root, path, "index.html")
         os.makedirs(os.path.dirname(fp), exist_ok=True)
         open(fp, "w").write(h)
