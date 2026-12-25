@@ -13,3 +13,5 @@ d['meta']['house'].update(wonD=sum(r.get('winner')=='D' for r in h), wonR=sum(r.
 json.dump(d, open('data.json','w'), indent=1, ensure_ascii=False)"
 rm -rf "$T"
 python3 -I -m json.tool data.json >/dev/null && echo "data.json valid"
+# Last, so the script exits 1 when a complete count contradicts its call (partial counts only warn).
+python3 -I scripts/check_results.py data.json

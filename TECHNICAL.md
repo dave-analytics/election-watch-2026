@@ -90,6 +90,7 @@ research/2028/house.json      ┤
   - Every generated page gets its own title, description, canonical tag and Open Graph/Twitter tags; state pages and the home footer link all 51 states and the overviews.
   - index.html is hand-written except two marked blocks the build fills: `<!--head:start-->` (canonical and share tags) and `<!--links:start-->` (static links to every page). The home page's state chips are links to the state pages.
   - Share image `/og.png` and favicon `/favicon.svg` (approved by Dave 2026-12-24) are set by `OG_IMAGE` and `FAVICON` at the top of pages_2028.py.
+  - Before writing any page, `build()` runs **scripts/check_results.py** on data.json and 2026/data.json. If a called winner has a lower share than another party's candidate with 95%+ counted, the build stops and names the race. Below 95%, or with no reporting figure, it only prints a warning. Races with no winner or no shares are skipped. `refresh_nbc.sh` runs the same check last, so it exits 1 in the same case.
   - `build_2026()` fills two marked blocks in the hand-written 2026/index.html: `<!--head:start-->` (canonical, share tags, breadcrumb) and `<!--results:start-->` (a static results-by-state section from 2026/data.json: winner, flips, unofficial shares with % counted). The interactive 2026 tracker above it is unchanged.
   - Pages stay neutral: name, party, office, status, date and source, no ratings or commentary. Never hand-edit them; rebuild.
 - **batch_2028.py**: the 30-day rotation.

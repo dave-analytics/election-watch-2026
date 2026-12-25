@@ -33,3 +33,5 @@ The scheduled task "Election Watch 2028 resume" (Nov 7, 2028, 5pm Central) switc
 If a race shows 100% reporting but still has no winner 7 or more days after election day, search the web for a runoff or a later count. Example: Louisiana's 2026 House races, which NBC never updated after the Dec 12 runoff. If a major desk has called the runoff, record that winner and name the source in `meta.note`. If the runoff hasn't happened yet, set `status` to `"Runoff <date>"`.
 
 - For an unconfirmed House item (an FEC filing with no announcement, an exploratory committee), add a line to `raceNotes` in research/2028/house.json, keyed like `CA-7`; it shows as the race note.
+
+Results check: `scripts/check_results.py` (run by the build and at the end of `refresh_nbc.sh`) flags a called winner whose vote share is below another party's candidate. With 95%+ counted it is an ERROR and the build stops: fix the named race (usually swapped shares, as LA-05 was in Dec 2026) before pushing. With less counted, or no reporting figure, it is a WARNING only: look at the race, but don't hold the update.

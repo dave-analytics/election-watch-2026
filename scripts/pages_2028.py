@@ -11,7 +11,7 @@ A page whose content changed gets today's date; an unchanged page keeps its date
 
 Run by build_2028.py, or directly: python3 scripts/pages_2028.py
 """
-import datetime, hashlib, html, json, os, re
+import datetime, hashlib, html, json, os, re, sys
 
 SITE = "https://uglywhites.com"
 NAMES = dict(AL="Alabama", AK="Alaska", AZ="Arizona", AR="Arkansas", CA="California", CO="Colorado",
@@ -262,6 +262,10 @@ def build_2026(root):
 
 
 def build(data_path="data.json", root="."):
+    import check_results  # stop before writing any page if a complete count contradicts its winner
+    if not check_results.check_files([os.path.join(root, f) for f in (data_path, "2026/data.json")
+                                      if os.path.exists(os.path.join(root, f))]):
+        sys.exit("Build stopped: fix the races listed above.")
     d = json.load(open(os.path.join(root, data_path)))
     races = d["races"]
     by = {r["id"]: r for r in races}
