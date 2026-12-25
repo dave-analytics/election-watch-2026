@@ -207,6 +207,60 @@ footer{margin-top:40px;font-size:14px;color:var(--muted)}
 """ % (e(title), e(desc), head_tags(title, desc, path) + "\n" + breadcrumbs(crumbs, path), nav, UPDATED, body, UPDATED, state_links(current))
 
 
+def build_2026(root):
+    """Fill the static results block and share tags in the hand-written 2026 archive page."""
+    p = os.path.join(root, "2026/index.html")
+    if not os.path.exists(p):
+        return
+    d = json.load(open(os.path.join(root, "2026/data.json")))
+    asof = fmt_date(d["meta"]["updatedAt"][:10])
+    by = {}
+    for r in d["races"]:
+        by.setdefault(r["state"], []).append(r)
+    order = {"senate": 0, "governor": 1, "house": 2}
+
+    def row(r):
+        label = {"senate": "U.S. Senate" + (" (special)" if r.get("special") else ""), "governor": "Governor"}.get(r["chamber"])
+        if not label:
+            label = "House, at-large" if not r.get("district") else "House district %d" % r["district"]
+        cs = sorted(r.get("cands", []), key=lambda c: -(c.get("pct") or 0))
+        w = next((c for c in cs if c.get("party") == r.get("winner")), None)
+        name = "%s (%s)" % (e(w["name"]), e(r["winner"])) if w else e(party(r.get("winner")))
+        flip = " · flipped %s→%s" % (e(r["incParty"]), e(r["winner"])) if r.get("flip") and r.get("incParty") else ""
+        shares = ", ".join("%s %s%%" % (e(c["name"]), c["pct"]) for c in cs[:2] if c.get("pct") is not None)
+        rep = r.get("reporting")
+        counted = " (%s%% counted)" % rep if rep is not None else " (share counted not recorded)"
+        return '<tr><td>%s</td><td><b>%s</b>%s</td><td>%s</td></tr>' % (label, name, flip, (shares + counted) if shares else "")
+
+    out = ['<section class="sr" id="results-by-state" aria-labelledby="sr-h"><style>'
+           '.sr h2{font-size:20px;margin:0 0 6px}.sr h3{font-size:15px;margin:22px 0 6px}.sr p{color:var(--muted);margin:4px 0;max-width:80ch}'
+           '.sr table{width:100%;border-collapse:collapse;font-size:14px}.sr td{padding:5px 8px 5px 0;border-top:1px solid var(--line-soft);vertical-align:top}'
+           '.sr td:first-child{white-space:nowrap;color:var(--muted);width:11em}.sr td:last-child{color:var(--muted)}'
+           '.sr nav{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px}.sr a{color:var(--muted)}'
+           '@media(max-width:600px){.sr td{display:block;border:0;padding:1px 0}.sr tr{display:block;border-top:1px solid var(--line-soft);padding:6px 0}.sr td:first-child{width:auto}}</style>',
+           '<h2 id="sr-h">2026 results by state</h2>',
+           '<p>Final calls for all 35 Senate, 435 House and 36 governor races. Senate 56 D, 44 R; House 260 D, 175 R; governors 24 D, 12 R of the 36 races up. '
+           'Calls are NBC News projections, except Louisiana&#8217;s Dec 12 House runoffs, set from AP results.</p>',
+           '<p>Vote shares are unofficial counts recorded when each race was called, shown with the share of votes counted at that time. '
+           'Only the winners are final; certified totals come from each state&#8217;s election office.</p>',
+           '<p>Data as of %s.</p>' % asof,
+           '<nav aria-label="States">%s</nav>' % " ".join('<a href="#r-%s">%s</a>' % (st.lower(), st) for st in sorted(by, key=lambda s: NAMES[s]))]
+    for st in sorted(by, key=lambda s: NAMES[s]):
+        rs = sorted(by[st], key=lambda r: (order[r["chamber"]], r.get("district") or 0))
+        out.append('<h3 id="r-%s">%s</h3><table>%s</table>' % (st.lower(), e(NAMES[st]), "".join(row(r) for r in rs)))
+    out.append('</section>')
+
+    h = open(p).read()
+    title = html.unescape(re.search(r"<title>(.*?)</title>", h).group(1))
+    desc = html.unescape(re.search(r'<meta name="description" content="(.*?)">', h).group(1))
+    crumbs = [("Election Watch 2028", "/"), ("2026 results", None)]
+    for name, body in (("head", "\n" + head_tags(title, desc, "2026/") + "\n" + breadcrumbs(crumbs, "2026/") + "\n"),
+                       ("results", "\n" + "\n".join(out) + "\n  ")):
+        h = re.sub(r"<!--%s:start-->.*?<!--%s:end-->" % (name, name),
+                   lambda m, name=name, body=body: "<!--%s:start-->%s<!--%s:end-->" % (name, body, name), h, flags=re.S)
+    open(p, "w").write(h)
+
+
 def build(data_path="data.json", root="."):
     d = json.load(open(os.path.join(root, data_path)))
     races = d["races"]
@@ -338,6 +392,8 @@ def build(data_path="data.json", root="."):
         os.makedirs(os.path.dirname(fp), exist_ok=True)
         open(fp, "w").write(h)
     json.dump(out, open(man_path, "w"), indent=1, sort_keys=True)
+
+    build_2026(root)
 
     # --- sitemap and robots
     arch = json.load(open(os.path.join(root, "2026/data.json")))["meta"]
