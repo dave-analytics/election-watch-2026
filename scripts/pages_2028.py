@@ -118,6 +118,28 @@ def state_links(current=None):
                       for s in sorted(NAMES, key=lambda s: NAMES[s]))
 
 
+
+# Wording approved by Dave on 2026-12-25. Change it only with his approval.
+HOW_WE_TRACK = """<h1>How we track candidates</h1>
+<p>Election Watch 2028 lists who is running for President, U.S. Senate, U.S. House and Governor in 2028. This page explains what each label means and where the information comes from.</p>
+<h2>What the labels mean</h2>
+<ul>
+<li><b>Declared:</b> the person has announced a run, confirmed by a named source or a Federal Election Commission (FEC) filing. When someone has filed but says it isn\u2019t an announcement, or we can\u2019t find one, we list them as considering or add a note to the race.</li>
+<li><b>Considering:</b> the person has been named in news reports as a possible candidate, has said they are thinking about running, or has formed an exploratory committee.</li>
+<li><b>Not running:</b> the person has declined, withdrawn, retired or is running for a different office. They stay on the page, struck through.</li>
+<li><b>Incumbent status:</b> whether the current officeholder is running again, is not running, is term-limited or has not announced.</li>
+</ul>
+<h2>Where the information comes from</h2>
+<p>We look first to FEC filings, state election offices and candidates\u2019 own announcements, then to major news organizations. Our first list was built partly from Wikipedia, which we now use only for leads to check. Where we have a source link, it is shown next to the person\u2019s name.</p>
+<h2>When reports conflict</h2>
+<p>If a report is thin, secondhand or contradicted, we don\u2019t change anyone\u2019s status. We add a note to that race and update it once a source confirms.</p>
+<h2>How often it is updated</h2>
+<p>News is checked every day, and every race is scheduled for review once every 30 days. Research and updates are done with the help of AI tools. Each page shows the date it last changed.</p>
+<h2>What we don\u2019t do</h2>
+<p>We don\u2019t rate races, predict winners, endorse candidates or publish polls.</p>
+<h2>On election night</h2>
+<p>A race is marked called only when AP, NBC, CNN, Fox News, ABC, CBS or Decision Desk HQ has called it.</p>"""
+
 UPDATED = "@@UPDATED@@"  # replaced with the page's own last-changed date when written
 
 
@@ -177,7 +199,7 @@ footer{margin-top:40px;font-size:14px;color:var(--muted)}
 <p class="m">Last updated %s</p>
 %s
 <footer><p>Last updated %s. Candidates are listed as declared only with a named source or an FEC filing.</p>
-<p><a href="/">Live tracker</a> · <a href="/president/">President</a> · <a href="/senate/">Senate</a> · <a href="/governor/">Governor</a> · <a href="/house/">House</a> · <a href="/states/">All states</a></p>
+<p><a href="/">Live tracker</a> · <a href="/president/">President</a> · <a href="/senate/">Senate</a> · <a href="/governor/">Governor</a> · <a href="/house/">House</a> · <a href="/states/">All states</a> · <a href="/how-we-track/">How we track candidates</a></p>
 <p>States: %s</p></footer>
 </main>
 </body>
@@ -283,6 +305,11 @@ def build(data_path="data.json", root="."):
     pages["house/"] = page("2028 House Races: Candidates by District", "All 435 U.S. House races in 2028: open seats, retirements and declared candidates.",
                            [home, ("House", None)], body, updated, "house/")
 
+    # --- method page
+    pages["how-we-track/"] = page("How We Track 2028 Candidates",
+                                  "What declared, considering and not running mean on Election Watch 2028, where the information comes from and how often it is updated.",
+                                  [home, ("How we track candidates", None)], HOW_WE_TRACK, updated, "how-we-track/")
+
     # --- home page (index.html is hand-written; only the marked blocks are generated)
     ip = os.path.join(root, "index.html")
     ih = open(ip).read()
@@ -293,7 +320,7 @@ def build(data_path="data.json", root="."):
     ih = block("head", "\n" + head_tags(html.unescape(htitle), html.unescape(hdesc), "") + "\n" + website() + "\n")
     ih = block("updated", "Last updated " + updated)
     ih = block("links", '\n    <span>Pages: <a href="/president/">President</a> · <a href="/senate/">Senate</a> · <a href="/governor/">Governor</a> · '
-               '<a href="/house/">House</a> · <a href="/states/">All states</a> · <a href="/2026/">2026 results</a></span>\n'
+               '<a href="/house/">House</a> · <a href="/states/">All states</a> · <a href="/2026/">2026 results</a> · <a href="/how-we-track/">How we track candidates</a></span>\n'
                '    <span>States: %s</span>\n    ' % state_links())
     open(ip, "w").write(ih)
 
