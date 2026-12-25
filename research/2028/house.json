@@ -19,7 +19,8 @@
     {"state": "SC", "district": 2, "name": "Zyon Khalifa", "party": "D", "role": "candidate for open seat (Joe Wilson retiring)", "date": "2026-11-11"},
     {"state": "CA", "district": 20, "name": "Sandra Van Scotter", "party": "D", "role": "challenger (incumbent Vince Fong, R)", "date": "2026-12-11", "source": "https://www.yahoo.com/news/politics/articles/sandra-van-scotter-run-congressional-235732548.html"},
     {"state": "WA", "district": 9, "name": "Benjamin Kincaid", "party": "D", "role": "challenger (incumbent Adam Smith, D)", "date": "2026-08-10", "source": "https://docquery.fec.gov/pdf/198/202608119899462198/202608119899462198.pdf"},
-    {"state": "NJ", "district": 4, "name": "Rob Canfield", "party": "R", "role": "primary challenger (incumbent Chris Smith, R)", "date": "2026-03-24", "source": "https://newjerseyglobe.com/congress/eight-n-j-incumbents-face-no-primary-opponents-for-re-election/"}
+    {"state": "NJ", "district": 4, "name": "Rob Canfield", "party": "R", "role": "primary challenger (incumbent Chris Smith, R)", "date": "2026-03-24", "source": "https://newjerseyglobe.com/congress/eight-n-j-incumbents-face-no-primary-opponents-for-re-election/"},
+    {"state": "CT", "district": 2, "name": "Jadon MacCormack", "party": "R", "role": "challenger (incumbent Joe Courtney, D)", "date": "2026-08-13", "source": "https://www.yahoo.com/news/politics/articles/controversial-gop-candidate-loses-primary-092000166.html"}
   ],
   "redistricting": [
     {"state": "MD", "note": "Pending legislative action. Voters approved Question 3 (Nov 2026) allowing mid-decade redraw; goal is to eliminate Andy Harris's MD-1, the state's only GOP seat."},
@@ -67,6 +68,7 @@
     "NJ-2": "Jeff Van Drew (R) says he is very interested in a rematch; not committed.",
     "NY-13": "Adriano Espaillat (D) has not said whether he will seek a comeback.",
     "NY-14": "Tiffany Cab\u00e1n (D) has said she is interested; Kristen Gonzalez (D) is reportedly weighing a run.",
-    "SC-2": "Micah Caskey (R) has been mentioned as a possible candidate; no statement found."
+    "SC-2": "Micah Caskey (R) has been mentioned as a possible candidate; no statement found.",
+    "CT-2": "Jadon MacCormack (R) said he is running in an Aug 2026 Facebook post reported by the Hartford Courant, after losing a state House primary. FEC filing not checked."
   }
 }

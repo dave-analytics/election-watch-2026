@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-25T19:57:30Z",
+  "updatedAt": "2026-12-25T20:27:29Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -270,6 +270,14 @@
     "date": "2026-11-16",
     "race": "H-CO-04",
     "name": "Gabe Evans",
+    "party": "R",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
+    "date": "2026-08-13",
+    "race": "H-CT-02",
+    "name": "Jadon MacCormack",
     "party": "R",
     "action": "in",
     "detail": "Declared"
@@ -4396,8 +4404,18 @@
    "incStatus": "undeclared",
    "open": false,
    "status": "Not yet voted",
-   "cands": [],
-   "out": []
+   "cands": [
+    {
+     "name": "Jadon MacCormack",
+     "party": "R",
+     "role": "challenger (incumbent Joe Courtney, D)",
+     "since": "2026-08-13",
+     "source": "https://www.yahoo.com/news/politics/articles/controversial-gop-candidate-loses-primary-092000166.html",
+     "status": "declared"
+    }
+   ],
+   "out": [],
+   "note": "Jadon MacCormack (R) said he is running in an Aug 2026 Facebook post reported by the Hartford Courant, after losing a state House primary. FEC filing not checked."
   },
   {
    "id": "H-CT-03",
