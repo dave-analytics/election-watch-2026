@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-25",
  "senate": [
   {
    "state": "AL",
@@ -28,7 +28,15 @@
    "incumbent": "Lisa Murkowski",
    "incParty": "R",
    "incStatus": "undeclared",
-   "declared": [],
+   "declared": [
+    {
+     "name": "Richard Grayson",
+     "party": "D",
+     "role": "Arizona resident; 2026 Green Party Senate candidate in Alaska",
+     "date": "2026-08-22",
+     "source": "https://docquery.fec.gov/pdf/687/202608229903381687/202608229903381687.pdf"
+    }
+   ],
    "potential": [
     {
      "name": "Mike Dunleavy",
@@ -38,7 +46,7 @@
    ],
    "declined": [],
    "withdrawn": [],
-   "note": "Dunleavy seen as potential primary challenger."
+   "note": "Dunleavy seen as potential primary challenger. Grayson filed an FEC statement of candidacy for 2028 as a Democrat on Aug 22, 2026 and confirmed the run in a Dec 21 letter to the Anchorage Daily News. James Michael Ryan (R) is listed on Wikipedia as an FEC filer; not confirmed with the FEC."
   },
   {
    "state": "AZ",
@@ -124,7 +132,7 @@
    "potential": [],
    "declined": [],
    "withdrawn": [],
-   "note": "Bennet lost 2026 gubernatorial primary to Phil Weiser."
+   "note": "Bennet lost 2026 gubernatorial primary to Phil Weiser. Joe Neguse, Jason Crow and Brittany Pettersen (all D) were named as possible candidates in a Dec 14 opinion column; no statement found from any of them."
   },
   {
    "state": "CT",

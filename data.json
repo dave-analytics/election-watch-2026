@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-25T00:38:45Z",
+  "updatedAt": "2026-12-25T19:57:30Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -63,6 +63,14 @@
     "race": "S-AL",
     "name": "Dale Deas Jr.",
     "party": "R",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
+    "date": "2026-08-22",
+    "race": "S-AK",
+    "name": "Richard Grayson",
+    "party": "D",
     "action": "in",
     "detail": "Declared"
    },
@@ -291,6 +299,14 @@
     "detail": "Declared"
    },
    {
+    "date": "2026-03-24",
+    "race": "H-NJ-04",
+    "name": "Rob Canfield",
+    "party": "R",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
     "date": "2026-12-08",
     "race": "H-NY-14",
     "name": "Alexandria Ocasio-Cortez",
@@ -352,6 +368,14 @@
    {
     "state": "MO",
     "note": "Listed as districts left in place (Proposition A, 2026); the 2025 map creating a safe-R MO-5 was subject to referendum/litigation. Article text on this row is mixed; confirm before relying."
+   },
+   {
+    "state": "WI",
+    "note": "Under consideration. Gov.-elect David Crowley said he would sign a new congressional map if the legislature sent him one (ABC News, Dec 2026)."
+   },
+   {
+    "state": "NJ",
+    "note": "No change for now. Gov. Mikie Sherrill said she is not interested in pursuing redistricting (ABC News, Dec 2026)."
    }
   ],
   "sources": [
@@ -470,6 +494,14 @@
    {
     "title": "New York Democrats take first steps toward 2028 redistricting plan (AP, 2026-06-02)",
     "url": "https://www.ap.org/news-highlights/elections/2026/new-york-democrats-take-first-steps-toward-an-aggressive-2028-redistricting-plan/"
+   },
+   {
+    "title": "After mid-decade redistricting backfires on Republicans, Democrats split (ABC News, 2026-12)",
+    "url": "https://abcnews.com/Politics/after-mid-decade-redistricting-backfires-republicans-democrats-split/story?id=138389260"
+   },
+   {
+    "title": "Eight N.J. incumbents face no primary opponents for re-election (New Jersey Globe, 2026)",
+    "url": "https://newjerseyglobe.com/congress/eight-n-j-incumbents-face-no-primary-opponents-for-re-election/"
    }
   ]
  },
@@ -1293,6 +1325,14 @@
    "status": "Not yet voted",
    "cands": [
     {
+     "name": "Richard Grayson",
+     "party": "D",
+     "role": "Arizona resident; 2026 Green Party Senate candidate in Alaska",
+     "since": "2026-08-22",
+     "source": "https://docquery.fec.gov/pdf/687/202608229903381687/202608229903381687.pdf",
+     "status": "declared"
+    },
+    {
      "name": "Mike Dunleavy",
      "party": "R",
      "role": "Former Governor",
@@ -1301,7 +1341,7 @@
    ],
    "out": [],
    "class": 3,
-   "note": "Dunleavy seen as potential primary challenger."
+   "note": "Dunleavy seen as potential primary challenger. Grayson filed an FEC statement of candidacy for 2028 as a Democrat on Aug 22, 2026 and confirmed the run in a Dec 21 letter to the Anchorage Daily News. James Michael Ryan (R) is listed on Wikipedia as an FEC filer; not confirmed with the FEC."
   },
   {
    "id": "S-AZ",
@@ -1394,7 +1434,7 @@
    "cands": [],
    "out": [],
    "class": 3,
-   "note": "Bennet lost 2026 gubernatorial primary to Phil Weiser."
+   "note": "Bennet lost 2026 gubernatorial primary to Phil Weiser. Joe Neguse, Jason Crow and Brittany Pettersen (all D) were named as possible candidates in a Dec 14 opinion column; no statement found from any of them."
   },
   {
    "id": "S-CT",
@@ -6487,7 +6527,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Jeff Van Drew (R) says he is very interested in a rematch; not committed."
   },
   {
    "id": "H-NJ-03",
@@ -6512,7 +6553,16 @@
    "incStatus": "undeclared",
    "open": false,
    "status": "Not yet voted",
-   "cands": [],
+   "cands": [
+    {
+     "name": "Rob Canfield",
+     "party": "R",
+     "role": "primary challenger (incumbent Chris Smith, R)",
+     "since": "2026-03-24",
+     "source": "https://newjerseyglobe.com/congress/eight-n-j-incumbents-face-no-primary-opponents-for-re-election/",
+     "status": "declared"
+    }
+   ],
    "out": []
   },
   {
@@ -6825,7 +6875,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Adriano Espaillat (D) has not said whether he will seek a comeback."
   },
   {
    "id": "H-NY-14",
@@ -6846,7 +6897,7 @@
      "date": "2026-12-08"
     }
    ],
-   "note": "running for U.S. Senate (NY, 2028)"
+   "note": "running for U.S. Senate (NY, 2028) Tiffany Cab\u00e1n (D) has said she is interested; Kristen Gonzalez (D) is reportedly weighing a run."
   },
   {
    "id": "H-NY-15",
@@ -7513,7 +7564,7 @@
      "date": "2026-12-18"
     }
    ],
-   "note": "retiring (says 120th Congress term will be his last)"
+   "note": "retiring (says 120th Congress term will be his last) Micah Caskey (R) has been mentioned as a possible candidate; no statement found."
   },
   {
    "id": "H-SC-03",

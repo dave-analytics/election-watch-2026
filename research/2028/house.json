@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-25",
   "retirements": [
     {"state": "NY", "district": 14, "name": "Alexandria Ocasio-Cortez", "party": "D", "reason": "running for U.S. Senate (NY, 2028)", "date": "2026-12-08"},
     {"state": "SC", "district": 2, "name": "Joe Wilson", "party": "R", "reason": "retiring (says 120th Congress term will be his last)", "date": "2026-12-18"},
@@ -18,14 +18,17 @@
     {"state": "NC", "district": 14, "name": "Tim Moore", "party": "R", "role": "challenger/comeback (incumbent LaKesha Womack, D)", "date": "2026-11-18"},
     {"state": "SC", "district": 2, "name": "Zyon Khalifa", "party": "D", "role": "candidate for open seat (Joe Wilson retiring)", "date": "2026-11-11"},
     {"state": "CA", "district": 20, "name": "Sandra Van Scotter", "party": "D", "role": "challenger (incumbent Vince Fong, R)", "date": "2026-12-11", "source": "https://www.yahoo.com/news/politics/articles/sandra-van-scotter-run-congressional-235732548.html"},
-    {"state": "WA", "district": 9, "name": "Benjamin Kincaid", "party": "D", "role": "challenger (incumbent Adam Smith, D)", "date": "2026-08-10", "source": "https://docquery.fec.gov/pdf/198/202608119899462198/202608119899462198.pdf"}
+    {"state": "WA", "district": 9, "name": "Benjamin Kincaid", "party": "D", "role": "challenger (incumbent Adam Smith, D)", "date": "2026-08-10", "source": "https://docquery.fec.gov/pdf/198/202608119899462198/202608119899462198.pdf"},
+    {"state": "NJ", "district": 4, "name": "Rob Canfield", "party": "R", "role": "primary challenger (incumbent Chris Smith, R)", "date": "2026-03-24", "source": "https://newjerseyglobe.com/congress/eight-n-j-incumbents-face-no-primary-opponents-for-re-election/"}
   ],
   "redistricting": [
     {"state": "MD", "note": "Pending legislative action. Voters approved Question 3 (Nov 2026) allowing mid-decade redraw; goal is to eliminate Andy Harris's MD-1, the state's only GOP seat."},
     {"state": "NY", "note": "Pending. Constitutional amendment for mid-decade redraw: legislature vote before and after 2026, then voter referendum in 2027. Wikipedia notes some legislatures reconsidering after 2026."},
     {"state": "CO", "note": "No change. Colorado Supreme Court blocked 2028 redistricting measures (June 2026)."},
     {"state": "GA", "note": "No change. Legislature declined Gov. Kemp's special-session call (June 2026); Kemp declined another session before Gov.-elect Keisha Lance Bottoms takes office."},
-    {"state": "MO", "note": "Listed as districts left in place (Proposition A, 2026); the 2025 map creating a safe-R MO-5 was subject to referendum/litigation. Article text on this row is mixed; confirm before relying."}
+    {"state": "MO", "note": "Listed as districts left in place (Proposition A, 2026); the 2025 map creating a safe-R MO-5 was subject to referendum/litigation. Article text on this row is mixed; confirm before relying."},
+    {"state": "WI", "note": "Under consideration. Gov.-elect David Crowley said he would sign a new congressional map if the legislature sent him one (ABC News, Dec 2026)."},
+    {"state": "NJ", "note": "No change for now. Gov. Mikie Sherrill said she is not interested in pursuing redistricting (ABC News, Dec 2026)."}
   ],
   "notes": [
     "Wikipedia retirements section says 3 members (1 D, 2 R) have announced they won't seek re-election; 2 seeking other office.",
@@ -51,13 +54,19 @@
     {"title": "Ritchie Torres has 'zero' interest in NY Senate bid (Politico, 2026-12-09)", "url": "https://www.politico.com/live-updates/2026/12/09/congress/ritchie-torres-zero-interest-new-york-senate-01202200"},
     {"title": "Former Kent County commissioner to challenge Hillary Scholten (The Midwesterner, 2026-11-24)", "url": "https://www.themidwesterner.news/2026/11/former-kent-county-commissioner-launches-campaign-to-challenge-hillary-scholten-from-the-left/"},
     {"title": "Maryland voters pass Democratic-backed redistricting amendment (PBS, 2026-11-03)", "url": "https://www.pbs.org/newshour/amp/politics/maryland-voters-pass-democratic-backed-redistricting-amendment"},
-    {"title": "New York Democrats take first steps toward 2028 redistricting plan (AP, 2026-06-02)", "url": "https://www.ap.org/news-highlights/elections/2026/new-york-democrats-take-first-steps-toward-an-aggressive-2028-redistricting-plan/"}
+    {"title": "New York Democrats take first steps toward 2028 redistricting plan (AP, 2026-06-02)", "url": "https://www.ap.org/news-highlights/elections/2026/new-york-democrats-take-first-steps-toward-an-aggressive-2028-redistricting-plan/"},
+    {"title": "After mid-decade redistricting backfires on Republicans, Democrats split (ABC News, 2026-12)", "url": "https://abcnews.com/Politics/after-mid-decade-redistricting-backfires-republicans-democrats-split/story?id=138389260"},
+    {"title": "Eight N.J. incumbents face no primary opponents for re-election (New Jersey Globe, 2026)", "url": "https://newjerseyglobe.com/congress/eight-n-j-incumbents-face-no-primary-opponents-for-re-election/"}
   ],
   "raceNotes": {
     "CA-7": "Mai Vang (D) has filed with the FEC; no announcement found.",
     "WI-3": "Derrick Van Orden (R), who lost in 2026, has filed with the FEC; no announcement found.",
     "PA-10": "Scott Perry (R), who lost in 2026, has filed with the FEC; no announcement found.",
     "OH-10": "Mike Turner (R), who lost in 2026, has filed with the FEC; no announcement found. He is also listed as a possible OH Senate candidate.",
-    "CO-1": "Crisanta Duran (D) has an exploratory committee; undecided."
+    "CO-1": "Crisanta Duran (D) has an exploratory committee; undecided.",
+    "NJ-2": "Jeff Van Drew (R) says he is very interested in a rematch; not committed.",
+    "NY-13": "Adriano Espaillat (D) has not said whether he will seek a comeback.",
+    "NY-14": "Tiffany Cab\u00e1n (D) has said she is interested; Kristen Gonzalez (D) is reportedly weighing a run.",
+    "SC-2": "Micah Caskey (R) has been mentioned as a possible candidate; no statement found."
   }
 }
