@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-25T20:29:58Z",
+  "updatedAt": "2026-12-26T14:08:07Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -30,6 +30,14 @@
     "date": "2026-12-08",
     "race": "P-US",
     "name": "Alexandria Ocasio-Cortez",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-10",
+    "race": "P-US",
+    "name": "Jon Ossoff",
     "party": "D",
     "action": "out",
     "detail": "Declined to run"
@@ -355,7 +363,7 @@
     "detail": "Declared"
    }
   ],
-  "note": "Candidate fields as of 2026-12-20, compiled from Wikipedia's 2028 election pages and news reports; see sources. Updated as candidates enter and leave.",
+  "note": "Candidate fields as of 2026-12-26, compiled from Wikipedia's 2028 election pages and news reports; see sources. Updated as candidates enter and leave.",
   "redistricting": [
    {
     "state": "MD",
@@ -609,6 +617,22 @@
      "status": "potential"
     },
     {
+     "name": "Jamie Raskin",
+     "party": "D",
+     "role": "U.S. Rep. MD-08",
+     "since": "2026-12-14",
+     "source": "https://www.yahoo.com/news/politics/articles/raskin-doesn-t-rule-2028-153905271.html",
+     "status": "potential"
+    },
+    {
+     "name": "Mitch Landrieu",
+     "party": "D",
+     "role": "Former New Orleans mayor; former Biden infrastructure coordinator",
+     "since": "2026-09-23",
+     "source": "https://www.yahoo.com/news/politics/articles/mitch-landrieu-says-thinking-2028-160302847.html",
+     "status": "potential"
+    },
+    {
      "name": "Royce White",
      "party": "R",
      "role": "Former NBA player; 2024 MN Senate nominee",
@@ -710,6 +734,14 @@
      "status": "potential"
     },
     {
+     "name": "Don Bacon",
+     "party": "R",
+     "role": "U.S. Rep. NE-02",
+     "since": "2026-12-20",
+     "source": "https://foxnews.com/politics/trump-gop-critic-eyes-2028-run-call-return-reagan-conservatism",
+     "status": "potential"
+    },
+    {
      "name": "Shiva Ayyadurai",
      "party": "I",
      "role": "Perennial candidate",
@@ -799,11 +831,6 @@
      "reason": "declined"
     },
     {
-     "name": "Jamie Raskin",
-     "party": "D",
-     "reason": "declined"
-    },
-    {
      "name": "James Talarico",
      "party": "D",
      "reason": "declined"
@@ -827,6 +854,13 @@
      "name": "Zohran Mamdani",
      "party": "D",
      "reason": "declined"
+    },
+    {
+     "name": "Jon Ossoff",
+     "party": "D",
+     "reason": "declined",
+     "date": "2026-10",
+     "source": "https://ajc.com/politics/2026/12/will-jon-ossoff-run-for-president"
     },
     {
      "name": "Nikki Haley",
@@ -2254,7 +2288,7 @@
    "state": "SD",
    "incumbent": "John Thune",
    "incParty": "R",
-   "incStatus": "running",
+   "incStatus": "undeclared",
    "open": false,
    "status": "Not yet voted",
    "cands": [
@@ -2262,7 +2296,9 @@
      "name": "John Thune",
      "party": "R",
      "role": "Senate Majority Leader",
-     "status": "declared"
+     "since": "2026-12-10",
+     "source": "https://kwsn.com/2026/12/10/senator-thune-says-he-expects-to-run-for-senate-again-in-2028/",
+     "status": "potential"
     },
     {
      "name": "Spencer Pratt",
@@ -2284,7 +2320,8 @@
      "reason": "declined"
     }
    ],
-   "class": 3
+   "class": 3,
+   "note": "Thune said Dec 10, 2026 he expects to run again; final decision \"down the road\" (KELO)."
   },
   {
    "id": "S-TN-SP",
