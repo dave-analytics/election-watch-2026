@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-26T14:16:35Z",
+  "updatedAt": "2026-12-26T15:01:59Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -35,6 +35,126 @@
     "detail": "Declined to run"
    },
    {
+    "date": "2026-12-10",
+    "race": "P-US",
+    "name": "Gretchen Whitmer",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-01-28",
+    "race": "P-US",
+    "name": "Tim Walz",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-12-16",
+    "race": "P-US",
+    "name": "Jared Polis",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-12-08",
+    "race": "P-US",
+    "name": "Maura Healey",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-11-04",
+    "race": "P-US",
+    "name": "Amy Klobuchar",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-11-04",
+    "race": "P-US",
+    "name": "Abigail Spanberger",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-12-08",
+    "race": "P-US",
+    "name": "Mikie Sherrill",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-12-04",
+    "race": "P-US",
+    "name": "Elizabeth Warren",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-11-19",
+    "race": "P-US",
+    "name": "Bernie Sanders",
+    "party": "I",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-11-13",
+    "race": "P-US",
+    "name": "Chris Van Hollen",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-11-02",
+    "race": "P-US",
+    "name": "James Talarico",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-12-15",
+    "race": "P-US",
+    "name": "Beto O'Rourke",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2025-11-15",
+    "race": "P-US",
+    "name": "Michelle Obama",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-12-18",
+    "race": "P-US",
+    "name": "Hillary Clinton",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-12-14",
+    "race": "P-US",
+    "name": "Zohran Mamdani",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
     "date": "2026-10",
     "race": "P-US",
     "name": "Jon Ossoff",
@@ -59,10 +179,90 @@
     "detail": "Declared"
    },
    {
-    "date": "2026-01-30",
+    "date": "2026-11-11",
+    "race": "P-US",
+    "name": "Nikki Haley",
+    "party": "R",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-12-18",
+    "race": "P-US",
+    "name": "Donald Trump Jr.",
+    "party": "R",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-11-20",
+    "race": "P-US",
+    "name": "Byron Donalds",
+    "party": "R",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-11-10",
+    "race": "P-US",
+    "name": "Chris Sununu",
+    "party": "R",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-08-31",
+    "race": "P-US",
+    "name": "Spencer Cox",
+    "party": "R",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-07-08",
+    "race": "P-US",
+    "name": "Mitt Romney",
+    "party": "R",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-08-29",
+    "race": "P-US",
+    "name": "Pete Hegseth",
+    "party": "R",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-05-28",
+    "race": "P-US",
+    "name": "Scott Bessent",
+    "party": "R",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-11-20",
+    "race": "P-US",
+    "name": "Paul Ryan",
+    "party": "R",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2025-04-21",
     "race": "P-US",
     "name": "Shiva Ayyadurai",
     "party": "I",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
+    "date": "2026-05-14",
+    "race": "P-US",
+    "name": "Randy Toler",
+    "party": "G",
     "action": "in",
     "detail": "Declared"
    },
@@ -563,25 +763,28 @@
      "name": "Gavin Newsom",
      "party": "D",
      "role": "Governor of California (term ends Jan 2027)",
-     "since": "2026-11-12",
+     "since": "2026-12-22",
+     "source": "https://newsweek.com/gavin-newsom-floats-potential-timeline-for-2028-announcement-12857996",
      "status": "potential",
-     "note": "Says decision by early January 2027; won't run if Harris runs"
+     "note": "Undecided. Said Dec. 22 a decision could come in \"January, February, March maybe\" (Newsweek). Said in September he wouldn't run if Kamala Harris does (Inquirer/NYT)."
     },
     {
      "name": "Kamala Harris",
      "party": "D",
      "role": "Former Vice President; 2024 nominee",
-     "since": "2026-10-14",
+     "since": "2026-12-17",
+     "source": "https://foxnews.com/politics/kamala-harris-actively-mulling-2028-white-house-bid",
      "status": "potential",
-     "note": "Said still undecided on 2028 (Oct 2026)"
+     "note": "Said she is \"actively thinking about\" running but has not made a decision (Parnas Perspective podcast, reported by Fox News, Dec. 17, 2026)."
     },
     {
      "name": "Pete Buttigieg",
      "party": "D",
      "role": "Former Secretary of Transportation",
      "since": "2026-08-03",
+     "source": "https://justthenews.com/politics-policy/elections/buttigieg-says-hes-more-inclined-not-run-president-2028",
      "status": "potential",
-     "note": "'More inclined than not' to run; SC campaigning"
+     "note": "Said he was \"more inclined than not\" to run (podcast, Aug. 3, 2026), but later that there's \"no rush\" to decide (Morning Joe, reported Dec. 3)."
     },
     {
      "name": "Andy Beshear",
@@ -594,15 +797,19 @@
      "name": "Ro Khanna",
      "party": "D",
      "role": "U.S. Rep. CA-17",
+     "since": "2026-12-14",
+     "source": "https://www.inquirer.com/politics/pennsylvania/ro-khanna-presidential-campaign-bucks-rally-20261214.html",
      "status": "potential",
-     "note": "'Run Ro' group formed Nov 2026; decision after Christmas, announce Jan 2027"
+     "note": "Told CBS News he is \"leaning towards\" running, will decide over the Christmas holiday and announce in January (Philadelphia Inquirer, Dec. 14, 2026)."
     },
     {
      "name": "Josh Shapiro",
      "party": "D",
      "role": "Governor of Pennsylvania (re-elected 2026)",
+     "since": "2026-11-13",
+     "source": "https://www.yahoo.com/news/politics/articles/shapiro-presidential-campaign-family-decision-202139418.html",
      "status": "potential",
-     "note": "Media speculation; wouldn't commit to full second term"
+     "note": "Said a run will be \"a personal decision my wife and my kids and I make\" (abc27, Nov. 13, 2026). Had not committed to serving a full second term."
     },
     {
      "name": "JB Pritzker",
@@ -615,15 +822,19 @@
      "name": "Wes Moore",
      "party": "D",
      "role": "Governor of Maryland",
-     "status": "potential"
+     "since": "2026-12-04",
+     "source": "https://thehoya.com/news/wes-moore-weighing-presidential-bid-urges-federal-corruption-reform/",
+     "status": "potential",
+     "note": "Undecided: \"I'm not a yes, but I'm not a no\" (The Hoya, Dec. 4, 2026). Moore had said twice in 2025 there would be no 2028 run."
     },
     {
      "name": "Mark Kelly",
      "party": "D",
      "role": "U.S. Senator, Arizona",
-     "since": "2026-08",
+     "since": "2026-12-21",
+     "source": "https://www.azfamily.com/2026/12/22/mark-kelly-hires-political-staff-while-undecided-2028-run/",
      "status": "potential",
-     "note": "$25M war chest; discussed possible run"
+     "note": "Says he is undecided and discussing a run with his family; has set no deadline (Arizona's Family, Dec. 21, and KJZZ, Dec. 15, 2026)."
     },
     {
      "name": "Ruben Gallego",
@@ -637,16 +848,19 @@
      "name": "Cory Booker",
      "party": "D",
      "role": "U.S. Senator, New Jersey",
+     "since": "2026-11-23",
+     "source": "https://keyt.com/politics/cnn-us-politics/2026/11/23/how-cory-booker-is-trying-to-solve-his-credibility-problem-ahead-of-a-2028-run/",
      "status": "potential",
-     "note": "Open to run; scheduled South Carolina visits after reelection"
+     "note": "Has not announced. CNN reported Nov. 23, 2026 that he is preparing to run; he said any choice wouldn't depend on other candidates."
     },
     {
      "name": "Rahm Emanuel",
      "party": "D",
      "role": "Former Ambassador to Japan",
-     "since": "2026-09",
+     "since": "2026-11-19",
+     "source": "https://www.postandcourier.com/politics/rahm-emanuel-columbia-sc-president-2028/article_e90b196e-756d-4d27-8194-f91ac0e0be91.html",
      "status": "potential",
-     "note": "'More yes than no' on running"
+     "note": "Said in September he was \"more yes than no\" (Daily Beast). In November he said he might not run and will decide early in 2027 (Post and Courier, Nov. 19, 2026)."
     },
     {
      "name": "Elissa Slotkin",
@@ -687,24 +901,27 @@
      "party": "R",
      "role": "Television writer",
      "since": "2026-05-26",
+     "source": "https://www.thewrap.com/creative-content/tv-shows/the-simpsons-writer-who-predicted-trump-presidency-26-years-ago-announces-his-own-2028-run/",
      "status": "declared",
-     "note": "Minor candidate; first declared per press; backs universal health care"
+     "note": "Minor candidate. \"Simpsons\" writer running as a \"progressive Republican\" (TheWrap, May 26, 2026); backs single-payer universal health care (Dayton Daily News, Nov. 13, 2026)."
     },
     {
      "name": "JD Vance",
      "party": "R",
      "role": "Vice President",
-     "since": "2026-11",
+     "since": "2026-12-10",
+     "source": "https://www.aol.com/articles/vance-hannity-2028-presidential-run-031606000.html",
      "status": "potential",
-     "note": "Decision 'sometime next year'; Dec Business Roundtable seen as positioning"
+     "note": "Undecided. Told Fox News on Dec. 9, 2026, \"I don't know,\" and that a run will be considered \"seriously\" in the new year (The Hill, Dec. 10)."
     },
     {
      "name": "Marco Rubio",
      "party": "R",
      "role": "Secretary of State",
-     "since": "2026-12-10",
+     "since": "2026-12-18",
+     "source": "https://news.bgov.com/bloomberg-government-news/rubio-leans-against-running-in-2028-if-vance-seeks-nomination",
      "status": "potential",
-     "note": "Weighing run; reportedly leaning against if Vance runs"
+     "note": "Has not ruled out a run; said \"I have no plans\" beyond the current job (ABC Australia, Dec. 10, 2026). Reportedly leaning against running (Bloomberg, Dec. 18, 2026)."
     },
     {
      "name": "Ron DeSantis",
@@ -718,47 +935,55 @@
      "name": "Ted Cruz",
      "party": "R",
      "role": "U.S. Senator, Texas",
-     "since": "2026-08",
+     "since": "2026-08-26",
+     "source": "https://www.texastribune.org/2026/08/26/ted-cruz-greg-abbott-president-texas-dan-patrick-podcast/",
      "status": "potential",
-     "note": "'No secret that I want to be president'"
+     "note": "\"It's no secret that I want to be president\" (Texas Tribune, Aug. 26, 2026). Economist Stephen Moore says Cruz described plans to run (Reuters, Nov. 16, 2026)."
     },
     {
      "name": "Brian Kemp",
      "party": "R",
      "role": "Governor of Georgia (term ends 2027)",
+     "since": "2026-12-01",
+     "source": "https://www.ajc.com/politics/2026/12/georgia-governor-kemp-exit-interview/",
      "status": "potential",
-     "note": "WaPo: laying groundwork for a campaign"
+     "note": "Undecided. \"I've always kept my political options open,\" Kemp told the Atlanta Journal-Constitution (Dec. 1, 2026), which says a White House bid is possible."
     },
     {
      "name": "Glenn Youngkin",
      "party": "R",
      "role": "Former Governor of Virginia",
+     "since": "2026-12-09",
+     "source": "https://www.koreatimes.co.kr/world/20261209/here-are-the-republicans-emerging-as-potential-2028-presidential-candidates",
      "status": "potential",
-     "note": "Policy group running ads in battleground states"
+     "note": "Has declined to discuss a 2028 run (Reuters, Dec. 9, 2026). Reported to be taking calls from potential donors (Associated Press, Dec. 6)."
     },
     {
      "name": "Rand Paul",
      "party": "R",
      "role": "U.S. Senator, Kentucky",
-     "since": "2026-09",
+     "since": "2026-12-10",
+     "source": "https://www.foxnews.com/politics/rand-paul-undecided-2028-presidential-bid-says-early-lead-jd-vance-melting-away",
      "status": "potential",
-     "note": "'50-50 on making the race'"
+     "note": "Undecided. Would run only if \"in the top tier\" with \"a real chance of winning\" (Fox News, Dec. 10, 2026)."
     },
     {
      "name": "Mike Pence",
      "party": "R",
      "role": "Former Vice President",
-     "since": "2026-11-12",
+     "since": "2026-11-13",
+     "source": "https://www.foxnews.com/politics/pence-leaves-door-open-2028-white-house-run-issues-stark-warning-gop-after-midterm-disaster",
      "status": "potential",
-     "note": "Reconsidering after midterms despite earlier 'no plans'"
+     "note": "Did not rule out a run after the midterms: \"I don't know what the future holds\" (Fox News, Nov. 13, 2026). In September, Pence had \"no plans\" to run."
     },
     {
      "name": "Chris Christie",
      "party": "R",
      "role": "Former Governor of New Jersey",
-     "since": "2026-09",
+     "since": "2026-12-03",
+     "source": "https://www.thedp.com/article/2026/12/penn-chris-christie-event-republican-governor-new-jersey",
      "status": "potential",
-     "note": "Said considering a run at NH summit"
+     "note": "Weighing a run: \"I'd like to run, but I'm not going to run if I don't think I can win\" (Daily Pennsylvanian, Dec. 3, 2026)."
     },
     {
      "name": "Josh Hawley",
@@ -773,23 +998,28 @@
      "name": "Tim Scott",
      "party": "R",
      "role": "U.S. Senator, South Carolina",
+     "since": "2026-05-05",
+     "source": "https://www.yahoo.com/news/articles/one-time-trump-rival-teases-210045590.html",
      "status": "potential",
-     "note": "Seeking Senate reelection 2028; still speculated"
+     "note": "Plans to seek Senate reelection in 2028 (Fox Carolina, March 18, 2026). Asked about another White House bid: \"Who knows the future?\" (NJ.com, May 5, 2026)."
     },
     {
      "name": "Tom Cotton",
      "party": "R",
      "role": "U.S. Senator, Arkansas",
+     "since": "2026-12-06",
+     "source": "https://www.live5news.com/2026/12/06/republican-midterm-losses-mean-new-openings-risks-potential-2028-presidential-candidates/",
      "status": "potential",
-     "note": "Media speculation after 2026 reelection"
+     "note": "Has not ruled out a run, but said \"it's too early to be talking about or even thinking about that much\" (Associated Press, Dec. 6, 2026)."
     },
     {
      "name": "Gregory Bovino",
      "party": "R",
      "role": "Former Border Patrol commander-at-large",
-     "since": "2026-06-08",
+     "since": "2026-06-10",
+     "source": "https://baptistnews.com/article/is-greg-bovino-running-for-president/",
      "status": "potential",
-     "note": "Formed exploratory committee"
+     "note": "Said \"I am not running at this time\" on June 9, 2026 (Baptist News Global), a day after reports of an exploratory committee, while telling NewsNation a run was possible."
     },
     {
      "name": "Don Bacon",
@@ -801,19 +1031,31 @@
      "note": "'Inclined' to run if no one else champions Reagan-era conservatism; plans visits to IA, NH, SC, NV (Fox News, Dec 20, 2026)"
     },
     {
+     "name": "Mike Johnson",
+     "party": "R",
+     "role": "Speaker of the House",
+     "since": "2026-12-18",
+     "source": "https://www.cbsnews.com/news/house-speaker-mike-johnson-future/",
+     "status": "potential",
+     "note": "Asked by CBS News whether a 2028 run was possible, Johnson said \"I don't rule anything out\" (Dec. 18, 2026)."
+    },
+    {
      "name": "Shiva Ayyadurai",
      "party": "I",
      "role": "Perennial candidate",
-     "since": "2026-01-30",
+     "since": "2025-04-21",
+     "source": "https://docquery.fec.gov/pdf/916/202504219756338916/202504219756338916.pdf",
      "status": "declared",
-     "note": "Independent"
+     "note": "Filed with the FEC to run as an independent on April 21, 2025. Born in India; the Constitution requires a natural-born citizen (Siasat, Nov. 30, 2026)."
     },
     {
      "name": "Randy Toler",
      "party": "G",
      "role": "Green Party founder (disputed)",
+     "since": "2026-05-14",
+     "source": "https://www.fec.gov/data/candidate/P40006371/",
      "status": "declared",
-     "note": "Declared for Green nomination; announcement date not given"
+     "note": "Filed with the FEC on May 14, 2026 to run for president as a Green Party candidate."
     },
     {
      "name": "Thomas Massie",
@@ -827,8 +1069,10 @@
      "name": "Andrew Yang",
      "party": "I",
      "role": "Entrepreneur; Forward Party",
+     "since": "2026-06-22",
+     "source": "https://finance.yahoo.com/markets/article/andrew-yang-on-a-2028-run-for-president-elon-musk-and-ai-job-cuts-140557773.html",
      "status": "potential",
-     "note": "Expressed interest in Forward nomination"
+     "note": "Considering a run (VladTV, June 9, 2026): \"we'll have to see what 2028 holds\" (Yahoo Finance, June 22). Yang leads the Forward Party."
     }
    ],
    "out": [
@@ -837,59 +1081,88 @@
      "party": "D",
      "reason": "declined",
      "date": "2026-12-08",
-     "note": "Running for U.S. Senate (Schumer seat) instead"
+     "source": "https://pbs.org/newshour/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer",
+     "note": "Running for U.S. Senate in 2028 (Chuck Schumer's seat) instead of president, announced Dec. 8, 2026 (AP)."
     },
     {
      "name": "Gretchen Whitmer",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-12-10",
+     "source": "https://www.michiganpublic.org/politics-government/2026-12-10/gretchen-whitmer-shuts-the-door-on-presidential-bid-and-explains-how-she-started-working-with-trump",
+     "note": "\"I am not running for president in 2028,\" Whitmer told the AP in a story published Dec. 10, 2026."
     },
     {
      "name": "Tim Walz",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-01-28",
+     "source": "https://www.nbcnews.com/politics/politics-news/tim-walz-says-hell-never-seek-elected-office-again-rcna256424",
+     "note": "Said Jan. 28, 2026, \"I will never run for an elected office again\" (NBC News); repeated in December that no run for office is planned (CBS Minnesota)."
     },
     {
      "name": "Jared Polis",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-12-16",
+     "source": "https://www.cbsnews.com/colorado/news/gov-polis-reveals-one-thing-reflects-8-years-office/",
+     "note": "Ruled out a run for president \"at least for now,\" CBS Colorado reported Dec. 16, 2026."
     },
     {
      "name": "Maura Healey",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-12-08",
+     "source": "https://www.yahoo.com/news/politics/articles/mass-gov-healey-just-settled-173931718.html",
+     "note": "\"I'm not running for president,\" Healey said on GBH's Boston Public Radio (MassLive, Dec. 8, 2026)."
     },
     {
      "name": "Amy Klobuchar",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-11-04",
+     "source": "https://www.cbsnews.com/minnesota/news/klobuchar-wins-minnesota-governor-race-cbs-news-projects/",
+     "note": "Elected governor of Minnesota in 2026 after repeatedly saying a 2028 presidential run was off the table (CBS Minnesota/AP, Nov. 4, 2026)."
     },
     {
      "name": "Abigail Spanberger",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-11-04",
+     "source": "https://www.yahoo.com/news/politics/articles/spanberger-says-she-won-t-195100461.html",
+     "note": "Answered \"No\" when a reporter asked about seeking the White House (The Virginian-Pilot, Nov. 4, 2026)."
     },
     {
      "name": "Mikie Sherrill",
      "party": "D",
      "reason": "declined",
-     "note": "Endorsed Mark Kelly"
+     "date": "2026-12-08",
+     "source": "https://www.yahoo.com/news/politics/articles/mikie-sherrill-running-president-2028-181538293.html",
+     "note": "\"I'm not running. I'm running New Jersey,\" Sherrill said Dec. 7, 2026 (NJ.com). Has said a Mark Kelly run would be welcome, but has not endorsed."
     },
     {
      "name": "Elizabeth Warren",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-12-04",
+     "source": "https://www.bostonglobe.com/2026/12/04/nation/its-elizabeth-warrens-moment-what-does-she-want-do-with-it/",
+     "note": "Will not run for president, the Boston Globe reported Dec. 4, 2026."
     },
     {
      "name": "Bernie Sanders",
      "party": "I",
      "reason": "declined",
-     "note": "Independent caucusing with Democrats"
+     "date": "2026-11-19",
+     "source": "https://www.yahoo.com/news/politics/articles/sanders-pours-cold-water-2028-201718859.html",
+     "note": "Independent who caucuses with Democrats. \"No, I'm not running for president,\" Sanders said on a podcast (The Hill, Nov. 19, 2026)."
     },
     {
      "name": "Chris Van Hollen",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-11-13",
+     "source": "https://www.fox5dc.com/news/maryland-sen-chris-van-hollen-closes-door-2028-presidential-bid-he-challenges-schumer-lead-senate",
+     "note": "Said Nov. 13, 2026, \"I'm no longer pursuing that,\" when asked about a 2028 presidential run (FOX 5 DC)."
     },
     {
      "name": "Jasmine Crockett",
@@ -899,28 +1172,42 @@
     {
      "name": "James Talarico",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-11-02",
+     "source": "https://singjupost.com/transcript-james-talarico-interview-on-diary-of-a-ceo-podcast/",
+     "note": "Asked on The Diary of a CEO podcast about someday running for president, Talarico said no (recorded Sept. 8, 2026; Boston Globe, Nov. 6)."
     },
     {
      "name": "Beto O'Rourke",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-12-15",
+     "source": "https://www.yahoo.com/news/politics/articles/beto-orourkes-mission-making-sure-130000066.html",
+     "note": "Said another presidential bid is off the table (Houston Chronicle, Dec. 15, 2026)."
     },
     {
      "name": "Michelle Obama",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2025-11-15",
+     "source": "https://krdo.com/news/2025/11/15/michelle-obama-says-the-country-is-not-ready-for-a-woman-president/",
+     "note": "\"Don't even look at me about running,\" Obama said at a November 2025 event (CNN)."
     },
     {
      "name": "Hillary Clinton",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-12-18",
+     "source": "https://townhall.com/news/amy-curtis/2026/12/18/hillary-multiple-people-want-me-to-run-in-2028-n2688315",
+     "note": "Asked about running in 2028, Clinton said \"No. No, I'm not\" in February 2026 (AOL) and \"But no\" on a podcast in December (Townhall, Dec. 18)."
     },
     {
      "name": "Zohran Mamdani",
      "party": "D",
      "reason": "declined",
-     "note": "Constitutionally ineligible (not natural-born)"
+     "date": "2026-12-14",
+     "source": "https://www.yahoo.com/news/politics/articles/mamdani-says-hes-had-too-035443868.html",
+     "note": "Not eligible: born in Uganda and naturalized, and the Constitution requires a natural-born citizen (Newsweek, Dec. 14, 2026)."
     },
     {
      "name": "Jon Ossoff",
@@ -933,19 +1220,26 @@
     {
      "name": "Nikki Haley",
      "party": "R",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-11-11",
+     "source": "https://abcnews4.com/news/lowcountry-and-state-politics/nikki-haley-says-she-will-not-run-for-president-in-2028-leaves-door-open-to-2032",
+     "note": "Said \"I'm not running for president in 2028\" on a podcast (ABC News 4, Nov. 11, 2026) and repeated it to NewsNation later that month."
     },
     {
      "name": "Donald Trump Jr.",
      "party": "R",
      "reason": "declined",
-     "note": "Endorsed Vance"
+     "date": "2026-12-18",
+     "source": "https://uk.news.yahoo.com/don-jr-foul-mouthed-quip-181233019.html",
+     "note": "Said at AmericaFest on Dec. 17, 2026 there would be no run, and declined to name a preferred candidate: \"I'm not giving you a name today\" (Daily Beast, Dec. 18)."
     },
     {
      "name": "Byron Donalds",
      "party": "R",
      "reason": "declined",
-     "note": "Endorsed then rescinded Vance endorsement"
+     "date": "2026-11-20",
+     "source": "https://newsweek.com/byron-donalds-gives-2028-hopefuls-piece-of-advice-blaze-your-own-trail-12744341",
+     "note": "Florida's governor-elect said a 2028 run \"is not happening\" (Newsweek, Nov. 20, 2026)."
     },
     {
      "name": "Steve Bannon",
@@ -955,32 +1249,42 @@
     {
      "name": "Chris Sununu",
      "party": "R",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-11-10",
+     "source": "https://www.bostonglobe.com/2026/11/09/metro/nh-2028-presidential-primary-horizon/",
+     "note": "The former New Hampshire governor said he is not running for office in 2028 (Boston Globe, Nov. 10, 2026)."
     },
     {
      "name": "Spencer Cox",
      "party": "R",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-08-31",
+     "source": "https://www.washingtonexaminer.com/?p=4706609",
+     "note": "Utah's governor said: \"I'm not running for president or vice president or anything else\" (Washington Examiner, Aug. 31, 2026)."
     },
     {
      "name": "Mitt Romney",
      "party": "R",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-07-08",
+     "source": "https://www.deseret.com/video/2026/07/08/deseret-voices-episode-39-mitt-romney-on-finding-our-faith-in-america-again/",
+     "note": "Joked about a third try, then said \"But no, I'm not\" (Deseret News, July 8, 2026), adding that people 80 and older shouldn't lead the country."
     },
     {
      "name": "Pete Hegseth",
      "party": "R",
-     "reason": "declined"
-    },
-    {
-     "name": "Mike Johnson",
-     "party": "R",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-08-29",
+     "source": "https://www.dailywire.com/news/hegseth-breaks-silence-on-2028-speculation",
+     "note": "Called an NBC report that he was weighing a run \"100% false\"; a Pentagon spokesman said he \"is not running for President\" (Daily Wire, Aug. 29, 2026)."
     },
     {
      "name": "Scott Bessent",
      "party": "R",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-05-28",
+     "source": "https://www.yahoo.com/news/politics/articles/bessent-fields-2028-during-white-201346025.html",
+     "note": "Asked at a White House briefing whether he might run in 2028, said \"No\" (The Hill, May 28, 2026)."
     },
     {
      "name": "Sean Duffy",
@@ -990,7 +1294,10 @@
     {
      "name": "Paul Ryan",
      "party": "R",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-11-20",
+     "source": "https://spectrumnews1.com/wi/milwaukee/news/2026/11/20/paul-ryan-wispolitics-gwen-moore",
+     "note": "The former House speaker said \"I'm not running 2028\" at a WisPolitics event (Spectrum News 1, Nov. 20, 2026)."
     }
    ]
   },
