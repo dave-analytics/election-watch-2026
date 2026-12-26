@@ -23,6 +23,7 @@ Then do steps 2-4. Commit only if something changed.
 2. Edit the research JSON: move people between `potential` → `declared` / `declined` / `withdrawn` with the announcement `date`; add retirements to `house.json`; set Senate/governor `incStatus` (`running`, `retiring`, `term-limited`, `undeclared`). Bump `asOf`.
 3. Rules: record a candidate as declared only when a named news source or the FEC filing shows it; if sources conflict, keep the safer status and write the conflict in that race's `note` (and `conflicts`/`notes`). Never remove a person — dropping out moves them to `declined`/`withdrawn`.
    - No candidate status goes on the site from a Wikipedia list alone. Each status needs its own dated source, saved with that person. Wikipedia is only a lead. (Approved by Dave, 2026-12-26.)
+   - When you add a source to a decision that was already listed (the person was already in `declined`/`withdrawn`), set `"logMove": false` on that person so the old decision doesn't show as a new move. Don't set it for someone who newly declines.
 4. Run the builder, check `python3 -m json.tool data.json`, commit `Update 2028 candidates <date>` and push.
 
 ## Election season

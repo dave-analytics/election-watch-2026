@@ -155,7 +155,8 @@
      "role": "Governor of Michigan",
      "date": "2026-12-10",
      "note": "\"I am not running for president in 2028,\" Whitmer told the AP in a story published Dec. 10, 2026.",
-     "source": "https://www.michiganpublic.org/politics-government/2026-12-10/gretchen-whitmer-shuts-the-door-on-presidential-bid-and-explains-how-she-started-working-with-trump"
+     "source": "https://www.michiganpublic.org/politics-government/2026-12-10/gretchen-whitmer-shuts-the-door-on-presidential-bid-and-explains-how-she-started-working-with-trump",
+     "logMove": false
     },
     {
      "name": "Tim Walz",
@@ -164,7 +165,8 @@
      "date": "2026-01-28",
      "note": "Said Jan. 28, 2026, \"I will never run for an elected office again\" (NBC News); repeated in December that no run for office is planned (CBS Minnesota).",
      "source": "https://www.nbcnews.com/politics/politics-news/tim-walz-says-hell-never-seek-elected-office-again-rcna256424",
-     "sourceAlso": "https://www.cbsnews.com/minnesota/news/tim-walz-final-weeks-trump-fema-medicaid-klobuchar/"
+     "sourceAlso": "https://www.cbsnews.com/minnesota/news/tim-walz-final-weeks-trump-fema-medicaid-klobuchar/",
+     "logMove": false
     },
     {
      "name": "Jared Polis",
@@ -172,7 +174,8 @@
      "role": "Governor of Colorado",
      "date": "2026-12-16",
      "note": "Ruled out a run for president \"at least for now,\" CBS Colorado reported Dec. 16, 2026.",
-     "source": "https://www.cbsnews.com/colorado/news/gov-polis-reveals-one-thing-reflects-8-years-office/"
+     "source": "https://www.cbsnews.com/colorado/news/gov-polis-reveals-one-thing-reflects-8-years-office/",
+     "logMove": false
     },
     {
      "name": "Maura Healey",
@@ -180,7 +183,8 @@
      "role": "Governor of Massachusetts",
      "date": "2026-12-08",
      "note": "\"I'm not running for president,\" Healey said on GBH's Boston Public Radio (MassLive, Dec. 8, 2026).",
-     "source": "https://www.yahoo.com/news/politics/articles/mass-gov-healey-just-settled-173931718.html"
+     "source": "https://www.yahoo.com/news/politics/articles/mass-gov-healey-just-settled-173931718.html",
+     "logMove": false
     },
     {
      "name": "Amy Klobuchar",
@@ -188,7 +192,8 @@
      "role": "Governor-elect of Minnesota",
      "date": "2026-11-04",
      "note": "Elected governor of Minnesota in 2026 after repeatedly saying a 2028 presidential run was off the table (CBS Minnesota/AP, Nov. 4, 2026).",
-     "source": "https://www.cbsnews.com/minnesota/news/klobuchar-wins-minnesota-governor-race-cbs-news-projects/"
+     "source": "https://www.cbsnews.com/minnesota/news/klobuchar-wins-minnesota-governor-race-cbs-news-projects/",
+     "logMove": false
     },
     {
      "name": "Abigail Spanberger",
@@ -196,7 +201,8 @@
      "role": "Governor of Virginia",
      "date": "2026-11-04",
      "note": "Answered \"No\" when a reporter asked about seeking the White House (The Virginian-Pilot, Nov. 4, 2026).",
-     "source": "https://www.yahoo.com/news/politics/articles/spanberger-says-she-won-t-195100461.html"
+     "source": "https://www.yahoo.com/news/politics/articles/spanberger-says-she-won-t-195100461.html",
+     "logMove": false
     },
     {
      "name": "Mikie Sherrill",
@@ -205,7 +211,8 @@
      "date": "2026-12-08",
      "note": "\"I'm not running. I'm running New Jersey,\" Sherrill said Dec. 7, 2026 (NJ.com). Has said a Mark Kelly run would be welcome, but has not endorsed.",
      "source": "https://www.yahoo.com/news/politics/articles/mikie-sherrill-running-president-2028-181538293.html",
-     "sourceAlso": "https://newjerseyglobe.com/campaigns/sherrill-says-she-would-love-to-see-mark-kelly-run-for-president-in-2028/"
+     "sourceAlso": "https://newjerseyglobe.com/campaigns/sherrill-says-she-would-love-to-see-mark-kelly-run-for-president-in-2028/",
+     "logMove": false
     },
     {
      "name": "Elizabeth Warren",
@@ -213,7 +220,8 @@
      "role": "U.S. Senator, Massachusetts",
      "date": "2026-12-04",
      "note": "Will not run for president, the Boston Globe reported Dec. 4, 2026.",
-     "source": "https://www.bostonglobe.com/2026/12/04/nation/its-elizabeth-warrens-moment-what-does-she-want-do-with-it/"
+     "source": "https://www.bostonglobe.com/2026/12/04/nation/its-elizabeth-warrens-moment-what-does-she-want-do-with-it/",
+     "logMove": false
     },
     {
      "name": "Bernie Sanders",
@@ -221,7 +229,8 @@
      "role": "U.S. Senator, Vermont",
      "date": "2026-11-19",
      "note": "Independent who caucuses with Democrats. \"No, I'm not running for president,\" Sanders said on a podcast (The Hill, Nov. 19, 2026).",
-     "source": "https://www.yahoo.com/news/politics/articles/sanders-pours-cold-water-2028-201718859.html"
+     "source": "https://www.yahoo.com/news/politics/articles/sanders-pours-cold-water-2028-201718859.html",
+     "logMove": false
     },
     {
      "name": "Chris Van Hollen",
@@ -229,7 +238,8 @@
      "role": "U.S. Senator, Maryland",
      "date": "2026-11-13",
      "note": "Said Nov. 13, 2026, \"I'm no longer pursuing that,\" when asked about a 2028 presidential run (FOX 5 DC).",
-     "source": "https://www.fox5dc.com/news/maryland-sen-chris-van-hollen-closes-door-2028-presidential-bid-he-challenges-schumer-lead-senate"
+     "source": "https://www.fox5dc.com/news/maryland-sen-chris-van-hollen-closes-door-2028-presidential-bid-he-challenges-schumer-lead-senate",
+     "logMove": false
     },
     {
      "name": "Jasmine Crockett",
@@ -237,7 +247,8 @@
      "role": "U.S. Rep. TX-30",
      "date": "2026-10-30",
      "note": "Said while campaigning in South Carolina not to be one of the 2028 contenders visiting the state (SC Daily Gazette, Oct. 30, 2026).",
-     "source": "https://scdailygazette.com/2026/10/30/texas-congresswoman-campaigns-to-help-sc-democrats-says-shes-not-one-of-those-2028-contenders/"
+     "source": "https://scdailygazette.com/2026/10/30/texas-congresswoman-campaigns-to-help-sc-democrats-says-shes-not-one-of-those-2028-contenders/",
+     "logMove": false
     },
     {
      "name": "James Talarico",
@@ -246,7 +257,8 @@
      "date": "2026-11-02",
      "note": "Asked on The Diary of a CEO podcast about someday running for president, Talarico said no (recorded Sept. 8, 2026; Boston Globe, Nov. 6).",
      "source": "https://singjupost.com/transcript-james-talarico-interview-on-diary-of-a-ceo-podcast/",
-     "sourceAlso": "https://www.bostonglobe.com/2026/11/06/opinion/democrats-president-2028-newsom-aoc-talarico/"
+     "sourceAlso": "https://www.bostonglobe.com/2026/11/06/opinion/democrats-president-2028-newsom-aoc-talarico/",
+     "logMove": false
     },
     {
      "name": "Beto O'Rourke",
@@ -254,7 +266,8 @@
      "role": "Former U.S. Rep. TX-16",
      "date": "2026-12-15",
      "note": "Said another presidential bid is off the table (Houston Chronicle, Dec. 15, 2026).",
-     "source": "https://www.yahoo.com/news/politics/articles/beto-orourkes-mission-making-sure-130000066.html"
+     "source": "https://www.yahoo.com/news/politics/articles/beto-orourkes-mission-making-sure-130000066.html",
+     "logMove": false
     },
     {
      "name": "Michelle Obama",
@@ -262,7 +275,8 @@
      "role": "Former First Lady",
      "date": "2025-11-15",
      "note": "\"Don't even look at me about running,\" Obama said at a November 2025 event (CNN).",
-     "source": "https://krdo.com/news/2025/11/15/michelle-obama-says-the-country-is-not-ready-for-a-woman-president/"
+     "source": "https://krdo.com/news/2025/11/15/michelle-obama-says-the-country-is-not-ready-for-a-woman-president/",
+     "logMove": false
     },
     {
      "name": "Hillary Clinton",
@@ -271,7 +285,8 @@
      "date": "2026-12-18",
      "source": "https://townhall.com/news/amy-curtis/2026/12/18/hillary-multiple-people-want-me-to-run-in-2028-n2688315",
      "sourceAlso": "https://www.aol.com/news/german-interviewer-asks-hillary-clinton-204855418.html",
-     "note": "Asked about running in 2028, Clinton said \"No. No, I'm not\" in February 2026 (AOL) and \"But no\" on a podcast in December (Townhall, Dec. 18)."
+     "note": "Asked about running in 2028, Clinton said \"No. No, I'm not\" in February 2026 (AOL) and \"But no\" on a podcast in December (Townhall, Dec. 18).",
+     "logMove": false
     },
     {
      "name": "Zohran Mamdani",
@@ -280,7 +295,8 @@
      "date": "2026-12-14",
      "note": "Not eligible: born in Uganda and naturalized, and the Constitution requires a natural-born citizen (Newsweek, Dec. 14, 2026).",
      "source": "https://www.yahoo.com/news/politics/articles/mamdani-says-hes-had-too-035443868.html",
-     "sourceAlso": "https://www.yahoo.com/news/politics/articles/zohran-mamdani-dispels-rumors-considering-032437495.html"
+     "sourceAlso": "https://www.yahoo.com/news/politics/articles/zohran-mamdani-dispels-rumors-considering-032437495.html",
+     "logMove": false
     },
     {
      "name": "Jon Ossoff",
@@ -450,7 +466,8 @@
      "date": "2026-11-11",
      "note": "Said \"I'm not running for president in 2028\" on a podcast (ABC News 4, Nov. 11, 2026) and repeated it to NewsNation later that month.",
      "source": "https://abcnews4.com/news/lowcountry-and-state-politics/nikki-haley-says-she-will-not-run-for-president-in-2028-leaves-door-open-to-2032",
-     "sourceAlso": "https://politicalwire.com/2026/11/30/another-bonus-quote-of-the-day-209/"
+     "sourceAlso": "https://politicalwire.com/2026/11/30/another-bonus-quote-of-the-day-209/",
+     "logMove": false
     },
     {
      "name": "Donald Trump Jr.",
@@ -458,7 +475,8 @@
      "role": "Businessman",
      "date": "2026-12-18",
      "note": "Said at AmericaFest on Dec. 17, 2026 there would be no run, and declined to name a preferred candidate: \"I'm not giving you a name today\" (Daily Beast, Dec. 18).",
-     "source": "https://uk.news.yahoo.com/don-jr-foul-mouthed-quip-181233019.html"
+     "source": "https://uk.news.yahoo.com/don-jr-foul-mouthed-quip-181233019.html",
+     "logMove": false
     },
     {
      "name": "Byron Donalds",
@@ -466,7 +484,8 @@
      "role": "Governor-elect of Florida",
      "date": "2026-11-20",
      "note": "Florida's governor-elect said a 2028 run \"is not happening\" (Newsweek, Nov. 20, 2026).",
-     "source": "https://newsweek.com/byron-donalds-gives-2028-hopefuls-piece-of-advice-blaze-your-own-trail-12744341"
+     "source": "https://newsweek.com/byron-donalds-gives-2028-hopefuls-piece-of-advice-blaze-your-own-trail-12744341",
+     "logMove": false
     },
     {
      "name": "Steve Bannon",
@@ -474,7 +493,8 @@
      "role": "Former White House senior counselor",
      "date": "2026-01-10",
      "note": "Dismissed an Axios report that he was laying groundwork for a run (Jan. 10, 2026); Axios cited two people familiar with his thinking.",
-     "source": "https://www.axios.com/2026/01/10/steve-bannon-2028-campaign-maga"
+     "source": "https://www.axios.com/2026/01/10/steve-bannon-2028-campaign-maga",
+     "logMove": false
     },
     {
      "name": "Chris Sununu",
@@ -482,7 +502,8 @@
      "role": "Former Governor of New Hampshire",
      "date": "2026-11-10",
      "note": "The former New Hampshire governor said he is not running for office in 2028 (Boston Globe, Nov. 10, 2026).",
-     "source": "https://www.bostonglobe.com/2026/11/09/metro/nh-2028-presidential-primary-horizon/"
+     "source": "https://www.bostonglobe.com/2026/11/09/metro/nh-2028-presidential-primary-horizon/",
+     "logMove": false
     },
     {
      "name": "Spencer Cox",
@@ -490,7 +511,8 @@
      "role": "Governor of Utah",
      "date": "2026-08-31",
      "note": "Utah's governor said: \"I'm not running for president or vice president or anything else\" (Washington Examiner, Aug. 31, 2026).",
-     "source": "https://www.washingtonexaminer.com/?p=4706609"
+     "source": "https://www.washingtonexaminer.com/?p=4706609",
+     "logMove": false
     },
     {
      "name": "Mitt Romney",
@@ -498,7 +520,8 @@
      "role": "Former U.S. Senator; 2012 nominee",
      "date": "2026-07-08",
      "note": "Joked about a third try, then said \"But no, I'm not\" (Deseret News, July 8, 2026), adding that people 80 and older shouldn't lead the country.",
-     "source": "https://www.deseret.com/video/2026/07/08/deseret-voices-episode-39-mitt-romney-on-finding-our-faith-in-america-again/"
+     "source": "https://www.deseret.com/video/2026/07/08/deseret-voices-episode-39-mitt-romney-on-finding-our-faith-in-america-again/",
+     "logMove": false
     },
     {
      "name": "Pete Hegseth",
@@ -506,7 +529,8 @@
      "role": "Secretary of Defense",
      "date": "2026-08-29",
      "note": "Called an NBC report that he was weighing a run \"100% false\"; a Pentagon spokesman said he \"is not running for President\" (Daily Wire, Aug. 29, 2026).",
-     "source": "https://www.dailywire.com/news/hegseth-breaks-silence-on-2028-speculation"
+     "source": "https://www.dailywire.com/news/hegseth-breaks-silence-on-2028-speculation",
+     "logMove": false
     },
     {
      "name": "Scott Bessent",
@@ -514,7 +538,8 @@
      "role": "Secretary of the Treasury",
      "date": "2026-05-28",
      "note": "Asked at a White House briefing whether he might run in 2028, said \"No\" (The Hill, May 28, 2026).",
-     "source": "https://www.yahoo.com/news/politics/articles/bessent-fields-2028-during-white-201346025.html"
+     "source": "https://www.yahoo.com/news/politics/articles/bessent-fields-2028-during-white-201346025.html",
+     "logMove": false
     },
     {
      "name": "Sean Duffy",
@@ -529,7 +554,8 @@
      "role": "Former Speaker of the House",
      "date": "2026-11-20",
      "note": "The former House speaker said \"I'm not running 2028\" at a WisPolitics event (Spectrum News 1, Nov. 20, 2026).",
-     "source": "https://spectrumnews1.com/wi/milwaukee/news/2026/11/20/paul-ryan-wispolitics-gwen-moore"
+     "source": "https://spectrumnews1.com/wi/milwaukee/news/2026/11/20/paul-ryan-wispolitics-gwen-moore",
+     "logMove": false
     }
    ]
   },

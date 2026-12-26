@@ -55,7 +55,9 @@ for party, grp in pres["parties"].items():
     for p in keep_pot: nat["cands"].append(note(person(p, "potential"), p))
     for key, why in (("withdrawn", "withdrew"), ("declined", "declined")):
         for p in grp.get(key, []):
-            nat["out"].append(note(outp(p, why), p)); log(p.get("date"), "P-US", p, "out", "Declined to run" if why == "declined" else "Withdrew")
+            nat["out"].append(note(outp(p, why), p))
+            if p.get("logMove") is False: continue  # decision already listed before its source was added; keep it out of Candidate Moves
+            log(p.get("date"), "P-US", p, "out", "Declined to run" if why == "declined" else "Withdrew")
 races.append(nat)
 for s, v in EV.items():
     prev, split = (SPLIT[s][0], SPLIT[s][1]) if s in SPLIT else ("D" if s in D24 else "R", None)
