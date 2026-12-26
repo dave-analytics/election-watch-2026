@@ -22,6 +22,7 @@ Then do steps 2-4. Commit only if something changed.
 1. `git pull`. For each race in today's batch, search for candidate news since the `asOf` date (WebSearch `standard`; Wikipedia raw wikitext `https://en.wikipedia.org/w/index.php?title=<page>&action=raw` for the "2028 United States presidential election", "... Senate elections", "... House of Representatives elections", "... gubernatorial elections" pages). Fetch with plain curl only; never spoof a browser.
 2. Edit the research JSON: move people between `potential` → `declared` / `declined` / `withdrawn` with the announcement `date`; add retirements to `house.json`; set Senate/governor `incStatus` (`running`, `retiring`, `term-limited`, `undeclared`). Bump `asOf`.
 3. Rules: record a candidate as declared only when a named news source or the FEC filing shows it; if sources conflict, keep the safer status and write the conflict in that race's `note` (and `conflicts`/`notes`). Never remove a person — dropping out moves them to `declined`/`withdrawn`.
+   - No candidate status goes on the site from a Wikipedia list alone. Each status needs its own dated source, saved with that person. Wikipedia is only a lead. (Approved by Dave, 2026-12-26.)
 4. Run the builder, check `python3 -m json.tool data.json`, commit `Update 2028 candidates <date>` and push.
 
 ## Election season
