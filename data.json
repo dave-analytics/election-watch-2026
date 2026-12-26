@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-26T15:01:59Z",
+  "updatedAt": "2026-12-26T15:51:17Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -115,6 +115,14 @@
     "detail": "Declined to run"
    },
    {
+    "date": "2026-10-30",
+    "race": "P-US",
+    "name": "Jasmine Crockett",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
     "date": "2026-11-02",
     "race": "P-US",
     "name": "James Talarico",
@@ -198,6 +206,14 @@
     "date": "2026-11-20",
     "race": "P-US",
     "name": "Byron Donalds",
+    "party": "R",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-01-10",
+    "race": "P-US",
+    "name": "Steve Bannon",
     "party": "R",
     "action": "out",
     "detail": "Declined to run"
@@ -790,8 +806,10 @@
      "name": "Andy Beshear",
      "party": "D",
      "role": "Governor of Kentucky (term ends Dec 2027)",
+     "since": "2026-12-21",
+     "source": "https://spectrumlocalnews.com/louisville/in-focus-shows/2026/12/21/andy-beshear-in-focus",
      "status": "potential",
-     "note": "Laying groundwork per Dec 2026 reports; no announcement"
+     "note": "Says he hasn't \"come to a final decision\" (Spectrum News, Dec. 21, 2026). Axios reported Dec. 13 that he has begun hiring staff for an expected campaign."
     },
     {
      "name": "Ro Khanna",
@@ -815,8 +833,10 @@
      "name": "JB Pritzker",
      "party": "D",
      "role": "Governor of Illinois",
+     "since": "2026-12-13",
+     "source": "https://puck.news/washington/2026/12/can-jb-pritzker-inherit-the-vacant-progressive-lane-in-the-next-presidential-election",
      "status": "potential",
-     "note": "Media speculation"
+     "note": "Has not announced a run. Puck reported Dec. 13, 2026 that he is \"likely to launch\" a campaign in the new year; the Sun-Times says he is mulling one."
     },
     {
      "name": "Wes Moore",
@@ -840,9 +860,10 @@
      "name": "Ruben Gallego",
      "party": "D",
      "role": "U.S. Senator, Arizona",
-     "since": "2026-10",
+     "since": "2026-11-06",
+     "source": "https://www.al.com/politics/2026/11/democrat-dodges-2028-questions-with-another-excuse-with-midterms-over.html",
      "status": "potential",
-     "note": "Confirmed considering a run"
+     "note": "Says his family situation comes first, \"and then I'll be able to make a decision\" on running (AL.com, Nov. 6, 2026)."
     },
     {
      "name": "Cory Booker",
@@ -866,9 +887,10 @@
      "name": "Elissa Slotkin",
      "party": "D",
      "role": "U.S. Senator, Michigan",
-     "since": "2026-11",
+     "since": "2026-11-16",
+     "source": "https://michiganadvance.com/2026/11/16/slotkin-seriously-considering-presidential-bid-says-decision-could-come-soon/",
      "status": "potential",
-     "note": "Giving 'serious thought' to running"
+     "note": "Said she is looking at a run \"seriously, but I haven't made any decisions,\" and suggested a decision within six months (Michigan Advance, Nov. 16, 2026)."
     },
     {
      "name": "Jamie Raskin",
@@ -893,8 +915,9 @@
      "party": "R",
      "role": "Former NBA player; 2024 MN Senate nominee",
      "since": "2026-08-12",
+     "source": "https://www.yahoo.com/news/politics/articles/ex-nba-player-royce-white-162101609.html",
      "status": "declared",
-     "note": "Minor candidate; announced after losing 2026 MN Senate primary"
+     "note": "Minor candidate. Announced a run on Aug. 12, 2026, a day after losing Minnesota's Republican Senate primary (Mediaite). FEC candidacy statement filed Sept. 21, 2026."
     },
     {
      "name": "Dan Greaney",
@@ -927,9 +950,10 @@
      "name": "Ron DeSantis",
      "party": "R",
      "role": "Governor of Florida (term ends Jan 2027)",
-     "since": "2026-11-06",
+     "since": "2026-12-23",
+     "source": "https://flvoicenews.com/desantis-blasts-media-reports-claiming-he-ruled-out-a-2028-presidential-run-as-manufactured-gossip/",
      "status": "potential",
-     "note": "WaPo reported planning run; he called it fabricated"
+     "note": "\"I haven't made a decision,\" DeSantis told the New York Times (Reuters, Dec. 9, 2026). On Dec. 23 DeSantis dismissed a report of telling donors there would be no run as \"manufactured gossip\" (Florida's Voice)."
     },
     {
      "name": "Ted Cruz",
@@ -1059,11 +1083,12 @@
     },
     {
      "name": "Thomas Massie",
-     "party": "L",
+     "party": "R",
      "role": "U.S. Rep. KY-04 (lost 2026 renomination)",
-     "since": "2026-12",
+     "since": "2026-12-21",
+     "source": "https://wjla.com/news/nation-world/kentucky-gop-rep-massie-says-he-is-considering-a-2028-bid-for-the-white-house-epstein-files-republican-independent-nbc-news-rrt",
      "status": "potential",
-     "note": "Would run as Republican or independent; media floats Libertarian"
+     "note": "Said \"I would consider running for president\" but isn't sure whether as a Republican or an independent (WJLA, Dec. 21, 2026). Others are recruiting Massie as a Libertarian (Axios, Nov. 8)."
     },
     {
      "name": "Andrew Yang",
@@ -1167,7 +1192,10 @@
     {
      "name": "Jasmine Crockett",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-10-30",
+     "source": "https://scdailygazette.com/2026/10/30/texas-congresswoman-campaigns-to-help-sc-democrats-says-shes-not-one-of-those-2028-contenders/",
+     "note": "Said while campaigning in South Carolina not to be one of the 2028 contenders visiting the state (SC Daily Gazette, Oct. 30, 2026)."
     },
     {
      "name": "James Talarico",
@@ -1244,7 +1272,10 @@
     {
      "name": "Steve Bannon",
      "party": "R",
-     "reason": "declined"
+     "reason": "declined",
+     "date": "2026-01-10",
+     "source": "https://www.axios.com/2026/01/10/steve-bannon-2028-campaign-maga",
+     "note": "Dismissed an Axios report that he was laying groundwork for a run (Jan. 10, 2026); Axios cited two people familiar with his thinking."
     },
     {
      "name": "Chris Sununu",
