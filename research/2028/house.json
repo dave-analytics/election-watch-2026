@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "retirements": [
     {"state": "NY", "district": 14, "name": "Alexandria Ocasio-Cortez", "party": "D", "reason": "running for U.S. Senate (NY, 2028)", "date": "2026-12-08"},
     {"state": "SC", "district": 2, "name": "Joe Wilson", "party": "R", "reason": "retiring (says 120th Congress term will be his last)", "date": "2026-12-18"},
@@ -29,6 +29,7 @@
     {"state": "GA", "note": "No change. Legislature declined Gov. Kemp's special-session call (June 2026); Kemp declined another session before Gov.-elect Keisha Lance Bottoms takes office."},
     {"state": "MO", "note": "Listed as districts left in place (Proposition A, 2026); the 2025 map creating a safe-R MO-5 was subject to referendum/litigation. Article text on this row is mixed; confirm before relying."},
     {"state": "WI", "note": "Under consideration. Gov.-elect David Crowley said he would sign a new congressional map if the legislature sent him one (ABC News, Dec 2026)."},
+    {"state": "MS", "note": "Under consideration. Officials held redistricting hearings in 2026; a redraw could target Rep. Bennie Thompson (D) (Roll Call, Nov 2026)."},
     {"state": "NJ", "note": "No change for now. Gov. Mikie Sherrill said she is not interested in pursuing redistricting (ABC News, Dec 2026)."}
   ],
   "notes": [
@@ -56,6 +57,7 @@
     {"title": "Former Kent County commissioner to challenge Hillary Scholten (The Midwesterner, 2026-11-24)", "url": "https://www.themidwesterner.news/2026/11/former-kent-county-commissioner-launches-campaign-to-challenge-hillary-scholten-from-the-left/"},
     {"title": "Maryland voters pass Democratic-backed redistricting amendment (PBS, 2026-11-03)", "url": "https://www.pbs.org/newshour/amp/politics/maryland-voters-pass-democratic-backed-redistricting-amendment"},
     {"title": "New York Democrats take first steps toward 2028 redistricting plan (AP, 2026-06-02)", "url": "https://www.ap.org/news-highlights/elections/2026/new-york-democrats-take-first-steps-toward-an-aggressive-2028-redistricting-plan/"},
+    {"title": "Redistricting battle could spill into 2028 (Roll Call, 2026-11-09)", "url": "https://rollcall.com/2026/11/09/redistricting-house-congress-maps-2028-elections/"},
     {"title": "After mid-decade redistricting backfires on Republicans, Democrats split (ABC News, 2026-12)", "url": "https://abcnews.com/Politics/after-mid-decade-redistricting-backfires-republicans-democrats-split/story?id=138389260"},
     {"title": "Eight N.J. incumbents face no primary opponents for re-election (New Jersey Globe, 2026)", "url": "https://newjerseyglobe.com/congress/eight-n-j-incumbents-face-no-primary-opponents-for-re-election/"}
   ],

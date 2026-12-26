@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-26T14:08:07Z",
+  "updatedAt": "2026-12-26T14:12:17Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -390,6 +390,10 @@
     "note": "Under consideration. Gov.-elect David Crowley said he would sign a new congressional map if the legislature sent him one (ABC News, Dec 2026)."
    },
    {
+    "state": "MS",
+    "note": "Under consideration. Officials held redistricting hearings in 2026; a redraw could target Rep. Bennie Thompson (D) (Roll Call, Nov 2026)."
+   },
+   {
     "state": "NJ",
     "note": "No change for now. Gov. Mikie Sherrill said she is not interested in pursuing redistricting (ABC News, Dec 2026)."
    }
@@ -460,6 +464,22 @@
     "url": "https://digital-release.thehill.com/homenews/campaign/3740578-grassley-has-already-filed-for-reelection-bid-in-2028/amp"
    },
    {
+    "title": "Fetterman gets another potential Democratic challenger (Semafor, 2026-03-24)",
+    "url": "https://www.semafor.com/article/03/24/2026/fetterman-gets-another-potential-democratic-challenger"
+   },
+   {
+    "title": "A Georgia Senator could run for president in 2028. But which one? (USA Today, 2026-11-03)",
+    "url": "https://www.yahoo.com/news/politics/articles/georgia-senator-could-run-president-163331856.html"
+   },
+   {
+    "title": "Mayor Q Is Running for Governor (Community Voice, 2026-12-21)",
+    "url": "https://www.communityvoiceks.com/2026/12/21/quinton-lucas-running-for-governor/"
+   },
+   {
+    "title": "Kansas City mayor says he'll decide on Missouri statewide run in next few months (The Hill, 2026-12-24)",
+    "url": "https://www.yahoo.com/news/politics/articles/kansas-city-mayor-says-ll-211841715.html"
+   },
+   {
     "title": "2028 United States House of Representatives elections (Wikipedia, wikitext downloaded 2026-12-20)",
     "url": "https://en.wikipedia.org/wiki/2028_United_States_House_of_Representatives_elections"
    },
@@ -510,6 +530,10 @@
    {
     "title": "New York Democrats take first steps toward 2028 redistricting plan (AP, 2026-06-02)",
     "url": "https://www.ap.org/news-highlights/elections/2026/new-york-democrats-take-first-steps-toward-an-aggressive-2028-redistricting-plan/"
+   },
+   {
+    "title": "Redistricting battle could spill into 2028 (Roll Call, 2026-11-09)",
+    "url": "https://rollcall.com/2026/11/09/redistricting-house-congress-maps-2028-elections/"
    },
    {
     "title": "After mid-decade redistricting backfires on Republicans, Democrats split (ABC News, 2026-12)",
@@ -711,7 +735,8 @@
      "name": "Josh Hawley",
      "party": "R",
      "role": "U.S. Senator, Missouri",
-     "since": "2026-09",
+     "since": "2026-11-19",
+     "source": "https://www.ibtimes.co.uk/josh-hawley-2028-presidential-run-republican-defeats-1833702",
      "status": "potential"
     },
     {
@@ -1587,7 +1612,8 @@
      "reason": "declined"
     }
    ],
-   "class": 3
+   "class": 3,
+   "note": "Warnock: \"Come 2028, I will be running for high office\"; asked if that meant president, said he was focused on the midterms (USA Today, Nov 3, 2026)."
   },
   {
    "id": "S-HI",
@@ -2220,6 +2246,14 @@
      "since": "2026-12-08",
      "source": "https://www.inquirer.com/politics/erica-deuso-us-senate-john-fetterman-downingtown-mayor-20261208.html",
      "status": "potential"
+    },
+    {
+     "name": "Susan Wild",
+     "party": "D",
+     "role": "Former U.S. Rep.; considering a challenge to Fetterman",
+     "since": "2026-03-24",
+     "source": "https://www.semafor.com/article/03/24/2026/fetterman-gets-another-potential-democratic-challenger",
+     "status": "potential"
     }
    ],
    "out": [
@@ -2576,7 +2610,7 @@
      "reason": "declined"
     }
    ],
-   "note": "Eigel 'no' is from a hidden wiki comment only."
+   "note": "Eigel 'no' is from a hidden wiki comment only. Lucas: Community Voice (Dec 21, 2026) reported he confirmed a decision to run, without a direct quote; on Dec 24 he told KSHB he expects to decide \"in the next two or three months\" (The Hill). Kept as potential."
   },
   {
    "id": "G-MT",

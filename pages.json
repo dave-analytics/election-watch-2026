@@ -1,7 +1,7 @@
 {
  "governor/": {
-  "hash": "78c12d9908f90bdc",
-  "lastmod": "2026-12-25"
+  "hash": "b8dae1a57016e5e1",
+  "lastmod": "2026-12-26"
  },
  "house/": {
   "hash": "2f78018c51fcea6f",
@@ -12,11 +12,11 @@
   "lastmod": "2026-12-25"
  },
  "president/": {
-  "hash": "b78e3838f4550f59",
+  "hash": "d3f3342e0c331475",
   "lastmod": "2026-12-26"
  },
  "senate/": {
-  "hash": "78903894969824ec",
+  "hash": "3cb28ed1eb5b67c1",
   "lastmod": "2026-12-26"
  },
  "states/": {
@@ -64,8 +64,8 @@
   "lastmod": "2026-12-25"
  },
  "states/georgia/": {
-  "hash": "b23fbf57d3baa7fb",
-  "lastmod": "2026-12-25"
+  "hash": "9b76642d264f4458",
+  "lastmod": "2026-12-26"
  },
  "states/hawaii/": {
   "hash": "f1f84376697b5ad5",
@@ -124,8 +124,8 @@
   "lastmod": "2026-12-25"
  },
  "states/missouri/": {
-  "hash": "6e9114d0b5bbfe1c",
-  "lastmod": "2026-12-25"
+  "hash": "47f8db4f4cd1da6f",
+  "lastmod": "2026-12-26"
  },
  "states/montana/": {
   "hash": "17f7b94b94eedbaf",
@@ -176,8 +176,8 @@
   "lastmod": "2026-12-25"
  },
  "states/pennsylvania/": {
-  "hash": "fb7334888f8cc8bc",
-  "lastmod": "2026-12-25"
+  "hash": "a9701296ee166d09",
+  "lastmod": "2026-12-26"
  },
  "states/rhode-island/": {
   "hash": "5383966545286b80",
