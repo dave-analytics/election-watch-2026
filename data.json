@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-26T14:12:17Z",
+  "updatedAt": "2026-12-26T14:16:35Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -532,6 +532,10 @@
     "url": "https://www.ap.org/news-highlights/elections/2026/new-york-democrats-take-first-steps-toward-an-aggressive-2028-redistricting-plan/"
    },
    {
+    "title": "Lauren Boebert says she has no intent to seek office again (Political.org, 2026-12-06)",
+    "url": "https://political.org/2026/12/06/lauren-boebert-says-she-has-no-intent-to-seek-office-again-after-losing-colorado-house-seat/"
+   },
+   {
     "title": "Redistricting battle could spill into 2028 (Roll Call, 2026-11-09)",
     "url": "https://rollcall.com/2026/11/09/redistricting-house-congress-maps-2028-elections/"
    },
@@ -560,45 +564,52 @@
      "party": "D",
      "role": "Governor of California (term ends Jan 2027)",
      "since": "2026-11-12",
-     "status": "potential"
+     "status": "potential",
+     "note": "Says decision by early January 2027; won't run if Harris runs"
     },
     {
      "name": "Kamala Harris",
      "party": "D",
      "role": "Former Vice President; 2024 nominee",
      "since": "2026-10-14",
-     "status": "potential"
+     "status": "potential",
+     "note": "Said still undecided on 2028 (Oct 2026)"
     },
     {
      "name": "Pete Buttigieg",
      "party": "D",
      "role": "Former Secretary of Transportation",
      "since": "2026-08-03",
-     "status": "potential"
+     "status": "potential",
+     "note": "'More inclined than not' to run; SC campaigning"
     },
     {
      "name": "Andy Beshear",
      "party": "D",
      "role": "Governor of Kentucky (term ends Dec 2027)",
-     "status": "potential"
+     "status": "potential",
+     "note": "Laying groundwork per Dec 2026 reports; no announcement"
     },
     {
      "name": "Ro Khanna",
      "party": "D",
      "role": "U.S. Rep. CA-17",
-     "status": "potential"
+     "status": "potential",
+     "note": "'Run Ro' group formed Nov 2026; decision after Christmas, announce Jan 2027"
     },
     {
      "name": "Josh Shapiro",
      "party": "D",
      "role": "Governor of Pennsylvania (re-elected 2026)",
-     "status": "potential"
+     "status": "potential",
+     "note": "Media speculation; wouldn't commit to full second term"
     },
     {
      "name": "JB Pritzker",
      "party": "D",
      "role": "Governor of Illinois",
-     "status": "potential"
+     "status": "potential",
+     "note": "Media speculation"
     },
     {
      "name": "Wes Moore",
@@ -611,34 +622,39 @@
      "party": "D",
      "role": "U.S. Senator, Arizona",
      "since": "2026-08",
-     "status": "potential"
+     "status": "potential",
+     "note": "$25M war chest; discussed possible run"
     },
     {
      "name": "Ruben Gallego",
      "party": "D",
      "role": "U.S. Senator, Arizona",
      "since": "2026-10",
-     "status": "potential"
+     "status": "potential",
+     "note": "Confirmed considering a run"
     },
     {
      "name": "Cory Booker",
      "party": "D",
      "role": "U.S. Senator, New Jersey",
-     "status": "potential"
+     "status": "potential",
+     "note": "Open to run; scheduled South Carolina visits after reelection"
     },
     {
      "name": "Rahm Emanuel",
      "party": "D",
      "role": "Former Ambassador to Japan",
      "since": "2026-09",
-     "status": "potential"
+     "status": "potential",
+     "note": "'More yes than no' on running"
     },
     {
      "name": "Elissa Slotkin",
      "party": "D",
      "role": "U.S. Senator, Michigan",
      "since": "2026-11",
-     "status": "potential"
+     "status": "potential",
+     "note": "Giving 'serious thought' to running"
     },
     {
      "name": "Jamie Raskin",
@@ -646,7 +662,8 @@
      "role": "U.S. Rep. MD-08",
      "since": "2026-12-14",
      "source": "https://www.yahoo.com/news/politics/articles/raskin-doesn-t-rule-2028-153905271.html",
-     "status": "potential"
+     "status": "potential",
+     "note": "Doesn't rule out 2028: 'I would look at that if they needed me' (The Hill, Dec 14, 2026)"
     },
     {
      "name": "Mitch Landrieu",
@@ -654,82 +671,94 @@
      "role": "Former New Orleans mayor; former Biden infrastructure coordinator",
      "since": "2026-09-23",
      "source": "https://www.yahoo.com/news/politics/articles/mitch-landrieu-says-thinking-2028-160302847.html",
-     "status": "potential"
+     "status": "potential",
+     "note": "'I am thinking about it'; expected to decide by end of 2026 (AP, Sept 23, 2026)"
     },
     {
      "name": "Royce White",
      "party": "R",
      "role": "Former NBA player; 2024 MN Senate nominee",
      "since": "2026-08-12",
-     "status": "declared"
+     "status": "declared",
+     "note": "Minor candidate; announced after losing 2026 MN Senate primary"
     },
     {
      "name": "Dan Greaney",
      "party": "R",
      "role": "Television writer",
      "since": "2026-05-26",
-     "status": "declared"
+     "status": "declared",
+     "note": "Minor candidate; first declared per press; backs universal health care"
     },
     {
      "name": "JD Vance",
      "party": "R",
      "role": "Vice President",
      "since": "2026-11",
-     "status": "potential"
+     "status": "potential",
+     "note": "Decision 'sometime next year'; Dec Business Roundtable seen as positioning"
     },
     {
      "name": "Marco Rubio",
      "party": "R",
      "role": "Secretary of State",
      "since": "2026-12-10",
-     "status": "potential"
+     "status": "potential",
+     "note": "Weighing run; reportedly leaning against if Vance runs"
     },
     {
      "name": "Ron DeSantis",
      "party": "R",
      "role": "Governor of Florida (term ends Jan 2027)",
      "since": "2026-11-06",
-     "status": "potential"
+     "status": "potential",
+     "note": "WaPo reported planning run; he called it fabricated"
     },
     {
      "name": "Ted Cruz",
      "party": "R",
      "role": "U.S. Senator, Texas",
      "since": "2026-08",
-     "status": "potential"
+     "status": "potential",
+     "note": "'No secret that I want to be president'"
     },
     {
      "name": "Brian Kemp",
      "party": "R",
      "role": "Governor of Georgia (term ends 2027)",
-     "status": "potential"
+     "status": "potential",
+     "note": "WaPo: laying groundwork for a campaign"
     },
     {
      "name": "Glenn Youngkin",
      "party": "R",
      "role": "Former Governor of Virginia",
-     "status": "potential"
+     "status": "potential",
+     "note": "Policy group running ads in battleground states"
     },
     {
      "name": "Rand Paul",
      "party": "R",
      "role": "U.S. Senator, Kentucky",
      "since": "2026-09",
-     "status": "potential"
+     "status": "potential",
+     "note": "'50-50 on making the race'"
     },
     {
      "name": "Mike Pence",
      "party": "R",
      "role": "Former Vice President",
      "since": "2026-11-12",
-     "status": "potential"
+     "status": "potential",
+     "note": "Reconsidering after midterms despite earlier 'no plans'"
     },
     {
      "name": "Chris Christie",
      "party": "R",
      "role": "Former Governor of New Jersey",
      "since": "2026-09",
-     "status": "potential"
+     "status": "potential",
+     "note": "Said considering a run at NH summit"
     },
     {
      "name": "Josh Hawley",
@@ -737,26 +766,30 @@
      "role": "U.S. Senator, Missouri",
      "since": "2026-11-19",
      "source": "https://www.ibtimes.co.uk/josh-hawley-2028-presidential-run-republican-defeats-1833702",
-     "status": "potential"
+     "status": "potential",
+     "note": "Said Sept 15, 2026 he had \"no intention\" of running; on Nov 19 told AP \"I have a lot of thinking to do\""
     },
     {
      "name": "Tim Scott",
      "party": "R",
      "role": "U.S. Senator, South Carolina",
-     "status": "potential"
+     "status": "potential",
+     "note": "Seeking Senate reelection 2028; still speculated"
     },
     {
      "name": "Tom Cotton",
      "party": "R",
      "role": "U.S. Senator, Arkansas",
-     "status": "potential"
+     "status": "potential",
+     "note": "Media speculation after 2026 reelection"
     },
     {
      "name": "Gregory Bovino",
      "party": "R",
      "role": "Former Border Patrol commander-at-large",
      "since": "2026-06-08",
-     "status": "potential"
+     "status": "potential",
+     "note": "Formed exploratory committee"
     },
     {
      "name": "Don Bacon",
@@ -764,33 +797,38 @@
      "role": "U.S. Rep. NE-02",
      "since": "2026-12-20",
      "source": "https://foxnews.com/politics/trump-gop-critic-eyes-2028-run-call-return-reagan-conservatism",
-     "status": "potential"
+     "status": "potential",
+     "note": "'Inclined' to run if no one else champions Reagan-era conservatism; plans visits to IA, NH, SC, NV (Fox News, Dec 20, 2026)"
     },
     {
      "name": "Shiva Ayyadurai",
      "party": "I",
      "role": "Perennial candidate",
      "since": "2026-01-30",
-     "status": "declared"
+     "status": "declared",
+     "note": "Independent"
     },
     {
      "name": "Randy Toler",
      "party": "G",
      "role": "Green Party founder (disputed)",
-     "status": "declared"
+     "status": "declared",
+     "note": "Declared for Green nomination; announcement date not given"
     },
     {
      "name": "Thomas Massie",
      "party": "L",
      "role": "U.S. Rep. KY-04 (lost 2026 renomination)",
      "since": "2026-12",
-     "status": "potential"
+     "status": "potential",
+     "note": "Would run as Republican or independent; media floats Libertarian"
     },
     {
      "name": "Andrew Yang",
      "party": "I",
      "role": "Entrepreneur; Forward Party",
-     "status": "potential"
+     "status": "potential",
+     "note": "Expressed interest in Forward nomination"
     }
    ],
    "out": [
@@ -798,7 +836,8 @@
      "name": "Alexandria Ocasio-Cortez",
      "party": "D",
      "reason": "declined",
-     "date": "2026-12-08"
+     "date": "2026-12-08",
+     "note": "Running for U.S. Senate (Schumer seat) instead"
     },
     {
      "name": "Gretchen Whitmer",
@@ -833,7 +872,8 @@
     {
      "name": "Mikie Sherrill",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "note": "Endorsed Mark Kelly"
     },
     {
      "name": "Elizabeth Warren",
@@ -843,7 +883,8 @@
     {
      "name": "Bernie Sanders",
      "party": "I",
-     "reason": "declined"
+     "reason": "declined",
+     "note": "Independent caucusing with Democrats"
     },
     {
      "name": "Chris Van Hollen",
@@ -878,14 +919,16 @@
     {
      "name": "Zohran Mamdani",
      "party": "D",
-     "reason": "declined"
+     "reason": "declined",
+     "note": "Constitutionally ineligible (not natural-born)"
     },
     {
      "name": "Jon Ossoff",
      "party": "D",
      "reason": "declined",
      "date": "2026-10",
-     "source": "https://ajc.com/politics/2026/12/will-jon-ossoff-run-for-president"
+     "source": "https://ajc.com/politics/2026/12/will-jon-ossoff-run-for-president",
+     "note": "Said 'I have zero interest in running for president' at an Oct 2026 debate; AJC (Dec 24) reports renewed 2028 talk and CNN reports he is weighing it"
     },
     {
      "name": "Nikki Haley",
@@ -895,12 +938,14 @@
     {
      "name": "Donald Trump Jr.",
      "party": "R",
-     "reason": "declined"
+     "reason": "declined",
+     "note": "Endorsed Vance"
     },
     {
      "name": "Byron Donalds",
      "party": "R",
-     "reason": "declined"
+     "reason": "declined",
+     "note": "Endorsed then rescinded Vance endorsement"
     },
     {
      "name": "Steve Bannon",
@@ -4411,7 +4456,8 @@
      "status": "declared"
     }
    ],
-   "out": []
+   "out": [],
+   "note": "Lauren Boebert (R), who lost the seat in 2026, said in Dec 2026: \"There is no intent to run for political office. I'm not running for the fourth congressional district again\" (Political.org, Dec 6, 2026)."
   },
   {
    "id": "H-CO-05",

@@ -46,12 +46,16 @@ nat = {"id": "P-US", "chamber": "president", "state": "US", "incumbent": "Donald
        "open": True, "status": "Primaries begin early 2028", "cands": [], "out": []}
 for party, grp in pres["parties"].items():
     keep_pot = grp.get("potential", []) if party != "other" else [p for p in grp.get("potential", []) if p["name"] in ("Thomas Massie", "Andrew Yang")]
+    def note(o, p):
+        # Visitor-facing note only; research remarks live in "researchNote" and stay off the site.
+        if p.get("note"): o["note"] = p["note"]
+        return o
     for p in grp.get("declared", []):
-        nat["cands"].append(person(p, "declared")); log(p.get("date"), "P-US", p, "in", "Declared")
-    for p in keep_pot: nat["cands"].append(person(p, "potential"))
+        nat["cands"].append(note(person(p, "declared"), p)); log(p.get("date"), "P-US", p, "in", "Declared")
+    for p in keep_pot: nat["cands"].append(note(person(p, "potential"), p))
     for key, why in (("withdrawn", "withdrew"), ("declined", "declined")):
         for p in grp.get(key, []):
-            nat["out"].append(outp(p, why)); log(p.get("date"), "P-US", p, "out", "Declined to run" if why == "declined" else "Withdrew")
+            nat["out"].append(note(outp(p, why), p)); log(p.get("date"), "P-US", p, "out", "Declined to run" if why == "declined" else "Withdrew")
 races.append(nat)
 for s, v in EV.items():
     prev, split = (SPLIT[s][0], SPLIT[s][1]) if s in SPLIT else ("D" if s in D24 else "R", None)

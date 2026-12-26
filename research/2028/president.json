@@ -64,7 +64,7 @@
      "party": "D",
      "role": "Governor of Maryland",
      "date": "",
-     "note": "Wikipedia lists as speculated; see conflicts"
+     "researchNote": "Wikipedia lists as speculated; see conflicts"
     },
     {
      "name": "Mark Kelly",
@@ -229,7 +229,7 @@
      "party": "D",
      "role": "Former Secretary of State; 2016 nominee",
      "date": "",
-     "note": "Wikipedia flags 'better source needed'"
+     "researchNote": "Wikipedia flags 'better source needed'"
     },
     {
      "name": "Zohran Mamdani",
@@ -430,7 +430,7 @@
      "party": "R",
      "role": "Speaker of the House",
      "date": "",
-     "note": "Wikipedia flags 'better source needed'"
+     "researchNote": "Wikipedia flags 'better source needed'"
     },
     {
      "name": "Scott Bessent",

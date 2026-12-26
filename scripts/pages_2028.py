@@ -59,12 +59,14 @@ def people(r):
         rows.append('<li><b>%s</b> <span class="p p%s">%s</span>%s<br><small>%s%s%s</small></li>' % (
             e(c["name"]), e(c["party"]), party(c["party"]), " · " + e(role) if role else "",
             st, " · " + when if when else "", src(c)))
+        if c.get("note"): rows[-1] = rows[-1][:-5] + '<br><small class="m">%s</small></li>' % e(c["note"])
     outs = []
     for o in r.get("out", []):
         when = fmt_date(o.get("date"))
         outs.append('<li><s>%s</s> <span class="p p%s">%s</span><br><small>%s%s%s</small></li>' % (
             e(o["name"]), e(o["party"]), party(o["party"]), e(OUT.get(o.get("reason"), (o.get("reason") or "Out").capitalize())),
             " · " + when if when else "", src(o)))
+        if o.get("note"): outs[-1] = outs[-1][:-5] + '<br><small class="m">%s</small></li>' % e(o["note"])
     h = '<ul class="pl">%s</ul>' % "".join(rows) if rows else '<p class="m">No candidates listed yet.</p>'
     if outs:
         h += '<p class="m">Not running</p><ul class="pl">%s</ul>' % "".join(outs)
