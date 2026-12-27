@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26",
+ "asOf": "2026-12-27",
  "senate": [
   {
    "state": "AL",
@@ -41,12 +41,14 @@
     {
      "name": "Mike Dunleavy",
      "party": "R",
-     "role": "Former Governor"
+     "role": "Former Governor",
+     "date": "2025-08-29",
+     "source": "https://www.alaskasnewssource.com/2025/08/29/report-gov-dunleavy-challenge-sen-murkowski-us-senate-race/"
     }
    ],
    "declined": [],
    "withdrawn": [],
-   "note": "Dunleavy seen as potential primary challenger. Grayson filed an FEC statement of candidacy for 2028 as a Democrat on Aug 22, 2026 and confirmed the run in a Dec 21 letter to the Anchorage Daily News. James Michael Ryan (R) is listed on Wikipedia as an FEC filer; not confirmed with the FEC."
+   "note": "A Fox News report (Aug 29, 2025) said Gov. Mike Dunleavy will challenge Murkowski in 2028; his office did not confirm it (Alaska's News Source). Grayson filed an FEC statement of candidacy for 2028 as a Democrat on Aug 22, 2026 and confirmed the run in a Dec 21 letter to the Anchorage Daily News. James Michael Ryan (R) is listed on Wikipedia as an FEC filer; not confirmed with the FEC."
   },
   {
    "state": "AZ",
@@ -786,7 +788,9 @@
     {
      "name": "Madeleine Dean",
      "party": "D",
-     "role": "U.S. Rep."
+     "role": "U.S. Rep.",
+     "date": "2026-12-21",
+     "source": "https://punchbowl.news/article/senate/madeleine-dean-senate"
     },
     {
      "name": "Chris Deluzio",
@@ -835,7 +839,7 @@
     }
    ],
    "withdrawn": [],
-   "note": "Fetterman intent unknown; threatened party switch."
+   "note": "Fetterman intent unknown; threatened party switch. Rep. Madeleine Dean (D) said Dec 21, 2026 she is \"very seriously considering\" a run; no final decision (Punchbowl News)."
   },
   {
    "state": "SC",
@@ -928,7 +932,9 @@
     {
      "name": "Glenn Jacobs",
      "party": "R",
-     "role": "Knox County Mayor"
+     "role": "Former Knox County Mayor",
+     "date": "2026-10-07",
+     "source": "https://newschannel9.com/news/nation-world/wwe-star-former-knox-county-mayor-glenn-jacobs-seriously-consider-tennessee-senate-seat-appointment-blackburn-governor"
     },
     {
      "name": "Marquita Bradshaw",

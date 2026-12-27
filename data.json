@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-26T15:54:33Z",
+  "updatedAt": "2026-12-27T02:36:11Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -1578,12 +1578,14 @@
      "name": "Mike Dunleavy",
      "party": "R",
      "role": "Former Governor",
+     "since": "2025-08-29",
+     "source": "https://www.alaskasnewssource.com/2025/08/29/report-gov-dunleavy-challenge-sen-murkowski-us-senate-race/",
      "status": "potential"
     }
    ],
    "out": [],
    "class": 3,
-   "note": "Dunleavy seen as potential primary challenger. Grayson filed an FEC statement of candidacy for 2028 as a Democrat on Aug 22, 2026 and confirmed the run in a Dec 21 letter to the Anchorage Daily News. James Michael Ryan (R) is listed on Wikipedia as an FEC filer; not confirmed with the FEC."
+   "note": "A Fox News report (Aug 29, 2025) said Gov. Mike Dunleavy will challenge Murkowski in 2028; his office did not confirm it (Alaska's News Source). Grayson filed an FEC statement of candidacy for 2028 as a Democrat on Aug 22, 2026 and confirmed the run in a Dec 21 letter to the Anchorage Daily News. James Michael Ryan (R) is listed on Wikipedia as an FEC filer; not confirmed with the FEC."
   },
   {
    "id": "S-AZ",
@@ -2404,6 +2406,8 @@
      "name": "Madeleine Dean",
      "party": "D",
      "role": "U.S. Rep.",
+     "since": "2026-12-21",
+     "source": "https://punchbowl.news/article/senate/madeleine-dean-senate",
      "status": "potential"
     },
     {
@@ -2456,7 +2460,7 @@
     }
    ],
    "class": 3,
-   "note": "Fetterman intent unknown; threatened party switch."
+   "note": "Fetterman intent unknown; threatened party switch. Rep. Madeleine Dean (D) said Dec 21, 2026 she is \"very seriously considering\" a run; no final decision (Punchbowl News)."
   },
   {
    "id": "S-SC",
@@ -2558,7 +2562,9 @@
     {
      "name": "Glenn Jacobs",
      "party": "R",
-     "role": "Knox County Mayor",
+     "role": "Former Knox County Mayor",
+     "since": "2026-10-07",
+     "source": "https://newschannel9.com/news/nation-world/wwe-star-former-knox-county-mayor-glenn-jacobs-seriously-consider-tennessee-senate-seat-appointment-blackburn-governor",
      "status": "potential"
     },
     {
@@ -4583,6 +4589,7 @@
      "party": "R",
      "role": "challenger (incumbent Eileen Laubacher, D); former CO-8 rep who lost in 2026",
      "since": "2026-11-16",
+     "source": "https://www.denver7.com/news/local-news/gabe-evans-announces-run-for-colorados-4th-congressional-district-in-2028",
      "status": "declared"
     }
    ],
@@ -7855,7 +7862,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "William Timmons (R) said early in 2026: \"I'm doing this one more term and then I'm coming home\" (Post and Courier, Nov 4, 2026)."
   },
   {
    "id": "H-SC-05",

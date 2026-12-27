@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-27",
   "retirements": [
     {"state": "NY", "district": 14, "name": "Alexandria Ocasio-Cortez", "party": "D", "reason": "running for U.S. Senate (NY, 2028)", "date": "2026-12-08"},
     {"state": "SC", "district": 2, "name": "Joe Wilson", "party": "R", "reason": "retiring (says 120th Congress term will be his last)", "date": "2026-12-18"},
@@ -9,9 +9,9 @@
   "declared": [
     {"state": "CA", "district": 23, "name": "Tessa Lynn Hodge", "party": "D", "role": "challenger (incumbent Jay Obernolte, R)", "date": "2026-11-17"},
     {"state": "CA", "district": 43, "name": "Maxine Waters", "party": "D", "role": "incumbent running", "date": "2026-12-01"},
-    {"state": "CO", "district": 4, "name": "Gabe Evans", "party": "R", "role": "challenger (incumbent Eileen Laubacher, D); former CO-8 rep who lost in 2026", "date": "2026-11-16"},
+    {"state": "CO", "district": 4, "name": "Gabe Evans", "party": "R", "role": "challenger (incumbent Eileen Laubacher, D); former CO-8 rep who lost in 2026", "date": "2026-11-16", "source": "https://www.denver7.com/news/local-news/gabe-evans-announces-run-for-colorados-4th-congressional-district-in-2028"},
     {"state": "MI", "district": 3, "name": "Ivan Diaz", "party": "D", "role": "primary challenger (incumbent Hillary Scholten, D)", "date": "2026-11-24"},
-    {"state": "NY", "district": 15, "name": "Ritchie Torres", "party": "D", "role": "incumbent running", "date": "2026-12-09"},
+    {"state": "NY", "district": 15, "name": "Ritchie Torres", "party": "D", "role": "incumbent running", "date": "2026-12-09", "source": "https://www.yahoo.com/news/politics/articles/torres-says-zero-interest-senate-214502582.html"},
     {"state": "NC", "district": 5, "name": "Virginia Foxx", "party": "R", "role": "challenger/comeback (incumbent Chuck Hubbard, D, who defeated her in 2026)", "date": "2026-11-16"},
     {"state": "NC", "district": 7, "name": "Kimberly Hardy", "party": "D", "role": "challenger (incumbent David Rouzer, R)", "date": "2026-11-16"},
     {"state": "NC", "district": 11, "name": "Jennifer Balkcom", "party": "R", "role": "challenger (incumbent Jamie Ager, D)", "date": "2026-11-04"},
@@ -34,7 +34,6 @@
   ],
   "notes": [
     "Wikipedia retirements section says 3 members (1 D, 2 R) have announced they won't seek re-election; 2 seeking other office.",
-    "William Timmons (SC-4) walked back an earlier pledge to retire in 2028; Wikipedia editors say not to list him as retiring.",
     "No vacancies, resignations, deaths, or pre-2028 House special elections are listed in the article. One web result claimed Kevin Hern (OK-1) resigned 2026-11-27, but it was a single unverifiable fragment and the article lists Mark Tedford (R, elected 2026) as OK-1 incumbent. Not included.",
     "Seat counts after 2026 per the article infobox: D 260, R 175. Hakeem Jeffries is the Democratic leader; Jim Jordan is the Republican leader from 2027-01-03.",
     "Article says 59 Trump-2024 districts are held by Democrats and no Harris-2024 districts are held by Republicans.",
@@ -72,6 +71,7 @@
     "NY-13": "Adriano Espaillat (D) has not said whether he will seek a comeback.",
     "NY-14": "Tiffany Cab\u00e1n (D) has said she is interested; Kristen Gonzalez (D) is reportedly weighing a run.",
     "SC-2": "Micah Caskey (R) has been mentioned as a possible candidate; no statement found.",
+    "SC-4": "William Timmons (R) said early in 2026: \"I'm doing this one more term and then I'm coming home\" (Post and Courier, Nov 4, 2026).",
     "CO-4": "Lauren Boebert (R), who lost the seat in 2026, said in Dec 2026: \"There is no intent to run for political office. I'm not running for the fourth congressional district again\" (Political.org, Dec 6, 2026).",
     "CT-2": "Jadon MacCormack (R) said he is running in an Aug 2026 Facebook post reported by the Hartford Courant, after losing a state House primary. The FEC had no candidate record for him as of Dec 25, 2026."
   }

@@ -39,6 +39,8 @@ def outp(p, reason):
     if p.get("source"): o["source"] = p["source"]
     return o
 def log(date, race, p, action, detail):
+    # "logMove": false keeps a person out of Candidate Moves (meta.changes): use it when a source is added to an entry that was already listed.
+    if p.get("logMove") is False: return
     if date: changes.append({"date": date, "race": race, "name": p["name"], "party": p.get("party") or "I", "action": action, "detail": detail})
 
 # --- President
@@ -56,7 +58,6 @@ for party, grp in pres["parties"].items():
     for key, why in (("withdrawn", "withdrew"), ("declined", "declined")):
         for p in grp.get(key, []):
             nat["out"].append(note(outp(p, why), p))
-            if p.get("logMove") is False: continue  # decision already listed before its source was added; keep it out of Candidate Moves
             log(p.get("date"), "P-US", p, "out", "Declined to run" if why == "declined" else "Withdrew")
 races.append(nat)
 for s, v in EV.items():
