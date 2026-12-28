@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-27",
+ "asOf": "2026-12-28",
  "senate": [
   {
    "state": "AL",
@@ -13,13 +13,14 @@
      "name": "Dale Deas Jr.",
      "party": "R",
      "role": "Cardiac surgeon; 2026 Senate candidate",
-     "date": "2026-06-23"
+     "date": "2026-06-23",
+     "source": "https://www.fec.gov/data/candidate/S8AL00514/"
     }
    ],
    "potential": [],
    "declined": [],
    "withdrawn": [],
-   "note": "Deas filed per prose; race table lists TBD."
+   "note": "Deas filed an FEC statement of candidacy for 2028 on June 23, 2026."
   },
   {
    "state": "AK",
@@ -35,6 +36,13 @@
      "role": "Arizona resident; 2026 Green Party Senate candidate in Alaska",
      "date": "2026-08-22",
      "source": "https://docquery.fec.gov/pdf/687/202608229903381687/202608229903381687.pdf"
+    },
+    {
+     "name": "James Michael Ryan",
+     "party": "R",
+     "role": "FEC filer",
+     "date": "2025-08-26",
+     "source": "https://www.fec.gov/data/candidate/S8AK00173/"
     }
    ],
    "potential": [
@@ -48,7 +56,7 @@
    ],
    "declined": [],
    "withdrawn": [],
-   "note": "A Fox News report (Aug 29, 2025) said Gov. Mike Dunleavy will challenge Murkowski in 2028; his office did not confirm it (Alaska's News Source). Grayson filed an FEC statement of candidacy for 2028 as a Democrat on Aug 22, 2026 and confirmed the run in a Dec 21 letter to the Anchorage Daily News. James Michael Ryan (R) is listed on Wikipedia as an FEC filer; not confirmed with the FEC."
+   "note": "A Fox News report (Aug 29, 2025) said Gov. Mike Dunleavy will challenge Murkowski in 2028; his office did not confirm it (Alaska's News Source). Grayson filed an FEC statement of candidacy for 2028 as a Democrat on Aug 22, 2026 and confirmed the run in a Dec 21 letter to the Anchorage Daily News. James Michael Ryan (R) filed an FEC statement of candidacy for 2028 on Aug 26, 2025."
   },
   {
    "state": "AZ",
@@ -958,24 +966,31 @@
     {
      "name": "Ben McAdams",
      "party": "D",
-     "role": "U.S. Rep.-elect"
+     "role": "U.S. Rep.-elect",
+     "date": "2026-11-29",
+     "source": "https://www.yahoo.com/news/politics/articles/search-mormon-talarico-utah-dems-140000386.html"
     },
     {
      "name": "Jenny Wilson",
      "party": "D",
-     "role": "Salt Lake County Mayor"
+     "role": "Salt Lake County Mayor",
+     "date": "2026-11-29",
+     "source": "https://www.yahoo.com/news/politics/articles/search-mormon-talarico-utah-dems-140000386.html"
     }
    ],
    "declined": [
     {
      "name": "Josh Romney",
-     "party": "D",
+     "party": "R",
      "role": "Realtor",
-     "date": "2026-12-02"
+     "date": "2026-12-01",
+     "source": "https://www.fox13now.com/news/politics/josh-romney-debunks-internet-rumors-of-a-senate-run-as-a-democrat",
+     "sourceAlso": "https://www.breitbart.com/politics/2026/12/01/mitt-romneys-son-on-democrat-senate-push-josh-is-not-running/",
+     "logMove": false
     }
    ],
    "withdrawn": [],
-   "note": ""
+   "note": "Josh Romney, a registered Republican, is not running (Fox 13; Breitbart, Dec 1, 2026). Ben McAdams and Jenny Wilson are weighing runs, according to a person with direct knowledge of their thinking (Politico, Nov 29, 2026). Dan Hauser, Lee's chief political strategist, said Lee is seeking a fourth term (Deseret News, Nov 11, 2026)."
   },
   {
    "state": "VT",
@@ -1431,6 +1446,10 @@
   {
    "title": "Kansas City mayor says he'll decide on Missouri statewide run in next few months (The Hill, 2026-12-24)",
    "url": "https://www.yahoo.com/news/politics/articles/kansas-city-mayor-says-ll-211841715.html"
+  },
+  {
+   "title": "Utah Democrats see a path to unseating Mike Lee (Deseret News, 2026-11-11)",
+   "url": "https://www.deseret.com/politics/2026/11/11/utah-democratic-party-says-midterm-wave-provides-path-to-unseat-mike-lee-in-2028/"
   }
  ]
 }

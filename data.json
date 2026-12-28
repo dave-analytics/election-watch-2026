@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-27T02:36:11Z",
+  "updatedAt": "2026-12-28T01:59:36Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -87,6 +87,14 @@
     "race": "S-AK",
     "name": "Richard Grayson",
     "party": "D",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
+    "date": "2025-08-26",
+    "race": "S-AK",
+    "name": "James Michael Ryan",
+    "party": "R",
     "action": "in",
     "detail": "Declared"
    },
@@ -193,14 +201,6 @@
     "party": "R",
     "action": "in",
     "detail": "Declared"
-   },
-   {
-    "date": "2026-12-02",
-    "race": "S-UT",
-    "name": "Josh Romney",
-    "party": "D",
-    "action": "out",
-    "detail": "Declined to run"
    },
    {
     "date": "2026-12-16",
@@ -486,6 +486,10 @@
    {
     "title": "Kansas City mayor says he'll decide on Missouri statewide run in next few months (The Hill, 2026-12-24)",
     "url": "https://www.yahoo.com/news/politics/articles/kansas-city-mayor-says-ll-211841715.html"
+   },
+   {
+    "title": "Utah Democrats see a path to unseating Mike Lee (Deseret News, 2026-11-11)",
+    "url": "https://www.deseret.com/politics/2026/11/11/utah-democratic-party-says-midterm-wave-provides-path-to-unseat-mike-lee-in-2028/"
    },
    {
     "title": "2028 United States House of Representatives elections (Wikipedia, wikitext downloaded 2026-12-20)",
@@ -1035,7 +1039,7 @@
      "reason": "declined",
      "date": "2026-10",
      "source": "https://ajc.com/politics/2026/12/will-jon-ossoff-run-for-president",
-     "note": "Said 'I have zero interest in running for president' at an Oct 2026 debate; AJC (Dec 24) reports renewed 2028 talk and CNN reports he is weighing it"
+     "note": "Said 'I have zero interest in running for president' at an Oct 2026 debate; AJC (Dec 24) reports renewed 2028 talk and CNN reports he is weighing it. On Dec 16 he said \"I don't have anything to add publicly on presidential politics\" (Newsweek, Dec 17, 2026)"
     },
     {
      "name": "Nikki Haley",
@@ -1549,12 +1553,13 @@
      "party": "R",
      "role": "Cardiac surgeon; 2026 Senate candidate",
      "since": "2026-06-23",
+     "source": "https://www.fec.gov/data/candidate/S8AL00514/",
      "status": "declared"
     }
    ],
    "out": [],
    "class": 3,
-   "note": "Deas filed per prose; race table lists TBD."
+   "note": "Deas filed an FEC statement of candidacy for 2028 on June 23, 2026."
   },
   {
    "id": "S-AK",
@@ -1575,6 +1580,14 @@
      "status": "declared"
     },
     {
+     "name": "James Michael Ryan",
+     "party": "R",
+     "role": "FEC filer",
+     "since": "2025-08-26",
+     "source": "https://www.fec.gov/data/candidate/S8AK00173/",
+     "status": "declared"
+    },
+    {
      "name": "Mike Dunleavy",
      "party": "R",
      "role": "Former Governor",
@@ -1585,7 +1598,7 @@
    ],
    "out": [],
    "class": 3,
-   "note": "A Fox News report (Aug 29, 2025) said Gov. Mike Dunleavy will challenge Murkowski in 2028; his office did not confirm it (Alaska's News Source). Grayson filed an FEC statement of candidacy for 2028 as a Democrat on Aug 22, 2026 and confirmed the run in a Dec 21 letter to the Anchorage Daily News. James Michael Ryan (R) is listed on Wikipedia as an FEC filer; not confirmed with the FEC."
+   "note": "A Fox News report (Aug 29, 2025) said Gov. Mike Dunleavy will challenge Murkowski in 2028; his office did not confirm it (Alaska's News Source). Grayson filed an FEC statement of candidacy for 2028 as a Democrat on Aug 22, 2026 and confirmed the run in a Dec 21 letter to the Anchorage Daily News. James Michael Ryan (R) filed an FEC statement of candidacy for 2028 on Aug 26, 2025."
   },
   {
    "id": "S-AZ",
@@ -2599,24 +2612,30 @@
      "name": "Ben McAdams",
      "party": "D",
      "role": "U.S. Rep.-elect",
+     "since": "2026-11-29",
+     "source": "https://www.yahoo.com/news/politics/articles/search-mormon-talarico-utah-dems-140000386.html",
      "status": "potential"
     },
     {
      "name": "Jenny Wilson",
      "party": "D",
      "role": "Salt Lake County Mayor",
+     "since": "2026-11-29",
+     "source": "https://www.yahoo.com/news/politics/articles/search-mormon-talarico-utah-dems-140000386.html",
      "status": "potential"
     }
    ],
    "out": [
     {
      "name": "Josh Romney",
-     "party": "D",
+     "party": "R",
      "reason": "declined",
-     "date": "2026-12-02"
+     "date": "2026-12-01",
+     "source": "https://www.fox13now.com/news/politics/josh-romney-debunks-internet-rumors-of-a-senate-run-as-a-democrat"
     }
    ],
-   "class": 3
+   "class": 3,
+   "note": "Josh Romney, a registered Republican, is not running (Fox 13; Breitbart, Dec 1, 2026). Ben McAdams and Jenny Wilson are weighing runs, according to a person with direct knowledge of their thinking (Politico, Nov 29, 2026). Dan Hauser, Lee's chief political strategist, said Lee is seeking a fourth term (Deseret News, Nov 11, 2026)."
   },
   {
    "id": "S-VT",
