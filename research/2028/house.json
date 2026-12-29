@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-29",
   "retirements": [
     {"state": "NY", "district": 14, "name": "Alexandria Ocasio-Cortez", "party": "D", "reason": "running for U.S. Senate (NY, 2028)", "date": "2026-12-08"},
     {"state": "SC", "district": 2, "name": "Joe Wilson", "party": "R", "reason": "retiring (says 120th Congress term will be his last)", "date": "2026-12-18"},
@@ -43,6 +43,8 @@
     "Every other district is listed as 'Incumbent's intent unknown' with candidates TBD."
   ],
   "sources": [
+    {"title": "Adelita Grijalva FEC Form 2, 2028 (2026-12-21)", "url": "https://docquery.fec.gov/pdf/836/202612219956640836/202612219956640836.pdf"},
+    {"title": "Speaker Johnson says he has no regrets (Deseret News, 2026-12-15)", "url": "https://www.deseret.com/politics/2026/12/15/speaker-johnson-gives-farewell-speech/"},
     {"title": "2028 United States House of Representatives elections (Wikipedia, wikitext downloaded 2026-12-20)", "url": "https://en.wikipedia.org/wiki/2028_United_States_House_of_Representatives_elections"},
     {"title": "AOC announces run for the Senate (Politico, 2026-12-08)", "url": "https://www.politico.com/news/2026/12/08/aoc-2028-senate-new-york-01197823"},
     {"title": "Rep. Joe Wilson says upcoming congressional term will be his last (WIS 10, 2026-12-18)", "url": "https://www.wistv.com/2026/12/18/live-rep-joe-wilson-announce-plans-future-public-service/"},
@@ -72,6 +74,8 @@
     "NY-14": "Tiffany Cab\u00e1n (D) has said she is interested; Kristen Gonzalez (D) is reportedly weighing a run.",
     "SC-2": "Micah Caskey (R) has been mentioned as a possible candidate; no statement found.",
     "SC-4": "William Timmons (R) said early in 2026: \"I'm doing this one more term and then I'm coming home\" (Post and Courier, Nov 4, 2026).",
+    "AZ-7": "Adelita Grijalva (D) filed an FEC statement of candidacy for the 2028 election on Dec 21, 2026; no announcement found.",
+    "LA-4": "Mike Johnson (R) told Fox News Sunday: \"We haven't made any big decisions about the future. I'm going to take the oath of office Jan. 3rd.\" (Deseret News, Dec 15, 2026).",
     "CO-4": "Lauren Boebert (R), who lost the seat in 2026, said in Dec 2026: \"There is no intent to run for political office. I'm not running for the fourth congressional district again\" (Political.org, Dec 6, 2026).",
     "CT-2": "Jadon MacCormack (R) said he is running in an Aug 2026 Facebook post reported by the Hartford Courant, after losing a state House primary. The FEC had no candidate record for him as of Dec 25, 2026."
   }

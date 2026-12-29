@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28",
+ "asOf": "2026-12-29",
  "senate": [
   {
    "state": "AL",
@@ -116,7 +116,7 @@
    ],
    "declined": [],
    "withdrawn": [],
-   "note": ""
+   "note": "Asked Nov 23, 2026 whether he will seek reelection, Boozman said \"I don't really know yet\" (KAIT)."
   },
   {
    "state": "CA",
@@ -624,7 +624,9 @@
     {
      "name": "Don Davis",
      "party": "D",
-     "role": "U.S. Rep."
+     "role": "U.S. Rep.",
+     "date": "2026-12-27",
+     "source": "https://www.yahoo.com/news/politics/articles/nc-democrats-could-run-senate-100000470.html"
     },
     {
      "name": "Jeff Jackson",
@@ -634,12 +636,14 @@
     {
      "name": "Wiley Nickel",
      "party": "D",
-     "role": "Wake County DA-elect"
+     "role": "Wake County DA-elect",
+     "date": "2026-12-27",
+     "source": "https://www.yahoo.com/news/politics/articles/nc-democrats-could-run-senate-100000470.html"
     }
    ],
    "declined": [],
    "withdrawn": [],
-   "note": "Walker filed paperwork for primary challenge."
+   "note": "Walker filed paperwork for primary challenge. Axios reported that Rep. Don Davis is \"taking a look at\" a run and that Wiley Nickel would consider one if Jeff Jackson doesn't run (cited in a Charlotte Observer opinion column, Dec 27, 2026)."
   },
   {
    "state": "ND",
@@ -1004,7 +1008,8 @@
      "name": "Peter Welch",
      "party": "D",
      "role": "U.S. Senator",
-     "date": "2026-12-16"
+     "date": "2026-12-17",
+     "source": "https://www.vermontpublic.org/local-news/2026-12-18/peter-welch-seeks-reelection-us-senate"
     }
    ],
    "potential": [],
@@ -1075,7 +1080,7 @@
     }
    ],
    "withdrawn": [],
-   "note": "Johnson officially undecided but signaled no fourth term."
+   "note": "Johnson is reported to be not ruling out a fourth term, a departure from his earlier promise to serve only two terms (WISN, Nov 23, 2026)."
   }
  ],
  "governor": [
@@ -1235,7 +1240,7 @@
    ],
    "declined": [],
    "withdrawn": [],
-   "note": "Burns announced per prose; race table still TBD."
+   "note": "Burns announced per prose; race table still TBD. Stein won't yet say whether he will seek reelection and will make an announcement in 2027 (News & Observer, Dec 1, 2026)."
   },
   {
    "state": "ND",
@@ -1450,6 +1455,18 @@
   {
    "title": "Utah Democrats see a path to unseating Mike Lee (Deseret News, 2026-11-11)",
    "url": "https://www.deseret.com/politics/2026/11/11/utah-democratic-party-says-midterm-wave-provides-path-to-unseat-mike-lee-in-2028/"
+  },
+  {
+   "title": "U.S. Senator visits Northeast Arkansas (KAIT, 2026-11-23)",
+   "url": "https://www.kait8.com/2026/11/24/us-senator-visits-areas-northeast-arkansas/"
+  },
+  {
+   "title": "Ron Johnson not ruling out seeking 4th term (WISN, 2026-11-23)",
+   "url": "https://www.wisn.com/article/wisconsin-republican-us-sen-ron-johnson-not-ruling-out-seeking-4th-term/74512882"
+  },
+  {
+   "title": "NC Gov. Josh Stein on Democrats' affordability plans (News & Observer, 2026-12-01)",
+   "url": "https://www.yahoo.com/news/politics/articles/wages-taxes-energy-bills-nc-210115181.html"
   }
  ]
 }

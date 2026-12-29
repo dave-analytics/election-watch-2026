@@ -1,23 +1,23 @@
 {
  "governor/": {
-  "hash": "b8dae1a57016e5e1",
-  "lastmod": "2026-12-26"
+  "hash": "1d26044582b7750d",
+  "lastmod": "2026-12-29"
  },
  "house/": {
-  "hash": "fb0dba32f751e174",
-  "lastmod": "2026-12-27"
+  "hash": "48e0a45b99cdf762",
+  "lastmod": "2026-12-29"
  },
  "how-we-track/": {
   "hash": "b639c29c505f7f89",
   "lastmod": "2026-12-25"
  },
  "president/": {
-  "hash": "1304ac3a04b3cb40",
-  "lastmod": "2026-12-28"
+  "hash": "baad9b12ead3011e",
+  "lastmod": "2026-12-29"
  },
  "senate/": {
-  "hash": "600f6ceeff1ae3fe",
-  "lastmod": "2026-12-28"
+  "hash": "7fc8d255e980063d",
+  "lastmod": "2026-12-29"
  },
  "states/": {
   "hash": "7e801c6369d61c03",
@@ -32,12 +32,12 @@
   "lastmod": "2026-12-28"
  },
  "states/arizona/": {
-  "hash": "5100fc422466182d",
-  "lastmod": "2026-12-25"
+  "hash": "cb67554c85f05a1b",
+  "lastmod": "2026-12-29"
  },
  "states/arkansas/": {
-  "hash": "15c3d05b9f5437c9",
-  "lastmod": "2026-12-25"
+  "hash": "70de025a3ed3fd2d",
+  "lastmod": "2026-12-29"
  },
  "states/california/": {
   "hash": "652ad6040b88f5ac",
@@ -96,8 +96,8 @@
   "lastmod": "2026-12-25"
  },
  "states/louisiana/": {
-  "hash": "ec7fe21599a89670",
-  "lastmod": "2026-12-25"
+  "hash": "d725025744c54938",
+  "lastmod": "2026-12-29"
  },
  "states/maine/": {
   "hash": "51f3c70e895c5c92",
@@ -156,8 +156,8 @@
   "lastmod": "2026-12-25"
  },
  "states/north-carolina/": {
-  "hash": "257fbb55ad44fc07",
-  "lastmod": "2026-12-25"
+  "hash": "ab1bfb11fb198b81",
+  "lastmod": "2026-12-29"
  },
  "states/north-dakota/": {
   "hash": "3824eed7c13c9a27",
@@ -204,8 +204,8 @@
   "lastmod": "2026-12-28"
  },
  "states/vermont/": {
-  "hash": "bf3bbe072d11bb50",
-  "lastmod": "2026-12-25"
+  "hash": "1ed65a084558506f",
+  "lastmod": "2026-12-29"
  },
  "states/virginia/": {
   "hash": "6166f5b1e60bf852",
@@ -220,8 +220,8 @@
   "lastmod": "2026-12-25"
  },
  "states/wisconsin/": {
-  "hash": "2a1b9781782b3790",
-  "lastmod": "2026-12-25"
+  "hash": "41b8023faf8b8f71",
+  "lastmod": "2026-12-29"
  },
  "states/wyoming/": {
   "hash": "f836d0d4ee44d4b0",
