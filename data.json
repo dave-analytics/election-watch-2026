@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-29T14:34:23Z",
+  "updatedAt": "2026-12-29T18:01:44Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -286,6 +286,14 @@
     "date": "2026-12-01",
     "race": "H-CA-43",
     "name": "Maxine Waters",
+    "party": "D",
+    "action": "in",
+    "detail": "Running for re-election"
+   },
+   {
+    "date": "2026-11-17",
+    "race": "H-CA-48",
+    "name": "Marni von Wilpert",
     "party": "D",
     "action": "in",
     "detail": "Running for re-election"
@@ -2633,6 +2641,8 @@
      "name": "Chuck Fleischmann",
      "party": "R",
      "role": "U.S. Rep.",
+     "since": "2026-11-09",
+     "source": "https://tennesseestar.com/politics/blackburn-reportedly-narrows-potential-senate-successor-to-four-names/tpappert/2026/11/09/",
      "status": "potential"
     },
     {
@@ -4573,7 +4583,7 @@
    "district": 48,
    "incumbent": "Marni von Wilpert",
    "incParty": "D",
-   "incStatus": "undeclared",
+   "incStatus": "running",
    "open": false,
    "status": "Not yet voted",
    "cands": [],

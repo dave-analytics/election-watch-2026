@@ -941,7 +941,11 @@
     {
      "name": "Chuck Fleischmann",
      "party": "R",
-     "role": "U.S. Rep."
+     "role": "U.S. Rep.",
+     "date": "2026-11-09",
+     "source": "https://tennesseestar.com/politics/blackburn-reportedly-narrows-potential-senate-successor-to-four-names/tpappert/2026/11/09/",
+     "note": "Told The Sun \"that he would seek reelection to the Senate if tapped for the position by Blackburn\" (Tennessee Star, Nov 9, 2026).",
+     "logMove": false
     },
     {
      "name": "Glenn Jacobs",
