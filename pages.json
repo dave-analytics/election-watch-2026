@@ -4,7 +4,7 @@
   "lastmod": "2026-12-29"
  },
  "house/": {
-  "hash": "48e0a45b99cdf762",
+  "hash": "4050ea2e17db766f",
   "lastmod": "2026-12-29"
  },
  "how-we-track/": {
@@ -12,11 +12,11 @@
   "lastmod": "2026-12-25"
  },
  "president/": {
-  "hash": "baad9b12ead3011e",
+  "hash": "00cc2618e5ac6536",
   "lastmod": "2026-12-29"
  },
  "senate/": {
-  "hash": "7fc8d255e980063d",
+  "hash": "9438612dfac7d64d",
   "lastmod": "2026-12-29"
  },
  "states/": {
@@ -40,12 +40,12 @@
   "lastmod": "2026-12-29"
  },
  "states/california/": {
-  "hash": "652ad6040b88f5ac",
-  "lastmod": "2026-12-25"
+  "hash": "f12cfcaee562c376",
+  "lastmod": "2026-12-29"
  },
  "states/colorado/": {
-  "hash": "3b16c881980a928d",
-  "lastmod": "2026-12-27"
+  "hash": "2b78eaa09fd6e55e",
+  "lastmod": "2026-12-29"
  },
  "states/connecticut/": {
   "hash": "61ce3c62fa02bd19",
@@ -92,8 +92,8 @@
   "lastmod": "2026-12-25"
  },
  "states/kentucky/": {
-  "hash": "b1ca16611853c6d9",
-  "lastmod": "2026-12-25"
+  "hash": "d604d623deb3b87e",
+  "lastmod": "2026-12-29"
  },
  "states/louisiana/": {
   "hash": "d725025744c54938",
@@ -192,8 +192,8 @@
   "lastmod": "2026-12-26"
  },
  "states/tennessee/": {
-  "hash": "251664007684b176",
-  "lastmod": "2026-12-27"
+  "hash": "c4509dec3529f63e",
+  "lastmod": "2026-12-29"
  },
  "states/texas/": {
   "hash": "923a94d6afbaa164",
