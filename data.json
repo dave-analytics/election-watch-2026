@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-30T13:20:28Z",
+  "updatedAt": "2026-12-30T13:38:16Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -562,6 +562,18 @@
    {
     "title": "IN FOCUS - Dec. 18, 2026 (Veridus)",
     "url": "https://www.veridus.com/post/in-focus-dec-18-2026"
+   },
+   {
+    "title": "Robert Burns announces 2028 run for NC governor (WBTV, 2026-11-19)",
+    "url": "https://www.wbtv.com/2026/11/19/monroe-mayor-robert-burns-announces-2028-run-north-carolina-governor/"
+   },
+   {
+    "title": "Quinton Lucas says he'll decide on governor or Senate run within months (KSHB, 2026-12-23)",
+    "url": "https://kshb.com/news/local-news/kansas-city-mayor-quinton-lucas-says-hell-decide-on-governor-or-senate-run-within-months"
+   },
+   {
+    "title": "After a midterm drubbing, who can save Nevada Republicans in 2028? (The Nevada Independent, 2026-11-10)",
+    "url": "https://thenevadaindependent.com/article/after-a-midterm-drubbing-who-can-save-nevada-republicans-in-2028"
    },
    {
     "title": "Laubacher's 2028 reelection fight begins now (Axios, 2026-11-17)",
@@ -2225,29 +2237,11 @@
      "party": "R",
      "role": "Former Lt. Governor",
      "status": "potential"
-    },
-    {
-     "name": "Caleb Cage",
-     "party": "R",
-     "role": "Former state Homeland Security Advisor",
-     "status": "potential"
-    },
-    {
-     "name": "Peter Guzman",
-     "party": "R",
-     "role": "State Chamber of Commerce President",
-     "status": "potential"
-    },
-    {
-     "name": "Ben Kieckhefer",
-     "party": "R",
-     "role": "Former state Senator",
-     "status": "potential"
     }
    ],
    "out": [],
    "class": 3,
-   "note": "Cage/Guzman/Kieckhefer party not stated explicitly in file."
+   "note": "The Nevada Independent reported Nov 10, 2026 that Mark Hutchison (R) has been highlighted as a possible Senate candidate."
   },
   {
    "id": "S-NH",
@@ -2990,14 +2984,8 @@
      "status": "potential"
     }
    ],
-   "out": [
-    {
-     "name": "Bill Eigel",
-     "party": "R",
-     "reason": "declined"
-    }
-   ],
-   "note": "Eigel 'no' is from a hidden wiki comment only. Lucas: Community Voice (Dec 21, 2026) reported he confirmed a decision to run, without a direct quote; on Dec 24 he told KSHB he expects to decide \"in the next two or three months\" (The Hill). Kept as potential."
+   "out": [],
+   "note": "The Community Voice reported Dec 21, 2026 that Quinton Lucas (D) confirmed a decision to run. KSHB reported Dec 23 that Lucas will choose between governor and U.S. Senate \"in the next two or three months,\" so Lucas stays listed as considering."
   },
   {
    "id": "G-MT",
@@ -3093,7 +3081,7 @@
     }
    ],
    "out": [],
-   "note": "Burns announced per prose; race table still TBD. Stein won't yet say whether he will seek reelection and will make an announcement in 2027 (News & Observer, Dec 1, 2026)."
+   "note": "Monroe Mayor Robert Burns (R) announced a 2028 run on Nov 18, 2026 (WBTV). Gov. Josh Stein (D) hasn't said whether he will seek reelection and plans to announce in 2027 (News & Observer, Dec 1, 2026)."
   },
   {
    "id": "G-ND",

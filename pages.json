@@ -1,6 +1,6 @@
 {
  "governor/": {
-  "hash": "32c818a0ba365c1b",
+  "hash": "c4ac279f01bf5761",
   "lastmod": "2026-12-30"
  },
  "house/": {
@@ -16,7 +16,7 @@
   "lastmod": "2026-12-29"
  },
  "senate/": {
-  "hash": "bad79669f765b782",
+  "hash": "a618020d3006f011",
   "lastmod": "2026-12-30"
  },
  "states/": {
@@ -124,8 +124,8 @@
   "lastmod": "2026-12-25"
  },
  "states/missouri/": {
-  "hash": "47f8db4f4cd1da6f",
-  "lastmod": "2026-12-26"
+  "hash": "18cc901a593425e1",
+  "lastmod": "2026-12-30"
  },
  "states/montana/": {
   "hash": "17f7b94b94eedbaf",
@@ -136,8 +136,8 @@
   "lastmod": "2026-12-25"
  },
  "states/nevada/": {
-  "hash": "07d2a544b0d9ae72",
-  "lastmod": "2026-12-25"
+  "hash": "799565048efb7cf1",
+  "lastmod": "2026-12-30"
  },
  "states/new-hampshire/": {
   "hash": "66952c271a83b67b",
@@ -156,8 +156,8 @@
   "lastmod": "2026-12-30"
  },
  "states/north-carolina/": {
-  "hash": "ab1bfb11fb198b81",
-  "lastmod": "2026-12-29"
+  "hash": "df255cfbaf713218",
+  "lastmod": "2026-12-30"
  },
  "states/north-dakota/": {
   "hash": "3824eed7c13c9a27",
