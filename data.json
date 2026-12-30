@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-29T18:01:44Z",
+  "updatedAt": "2026-12-30T04:03:06Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -115,6 +115,22 @@
     "detail": "Declared"
    },
    {
+    "date": "2025-05-05",
+    "race": "S-AZ",
+    "name": "Lonnie Wills",
+    "party": "R",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
+    "date": "2026-12-25",
+    "race": "S-AZ",
+    "name": "Doug Ducey",
+    "party": "R",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
     "date": "2026-11-04",
     "race": "S-CT",
     "name": "Richard Blumenthal",
@@ -158,6 +174,14 @@
     "date": "2026-12-09",
     "race": "S-NY",
     "name": "Ritchie Torres",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-12-08",
+    "race": "S-NY",
+    "name": "Pat Ryan",
     "party": "D",
     "action": "out",
     "detail": "Declined to run"
@@ -219,6 +243,14 @@
     "detail": "Running for re-election"
    },
    {
+    "date": "2025-02-23",
+    "race": "S-WA",
+    "name": "Isaac Holyk",
+    "party": "R",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
     "date": "2026-11-16",
     "race": "G-IN",
     "name": "Mike Braun",
@@ -257,6 +289,14 @@
     "party": "R",
     "action": "out",
     "detail": "Running for U.S. Senate (TN 2028 special election, Blackburn seat)"
+   },
+   {
+    "date": "2026-11-13",
+    "race": "H-NJ-07",
+    "name": "Dana DiRisio",
+    "party": "R",
+    "action": "in",
+    "detail": "Declared"
    },
    {
     "date": "2026-11-24",
@@ -518,6 +558,10 @@
    {
     "title": "NC Gov. Josh Stein on Democrats' affordability plans (News & Observer, 2026-12-01)",
     "url": "https://www.yahoo.com/news/politics/articles/wages-taxes-energy-bills-nc-210115181.html"
+   },
+   {
+    "title": "IN FOCUS - Dec. 18, 2026 (Veridus)",
+    "url": "https://www.veridus.com/post/in-focus-dec-18-2026"
    },
    {
     "title": "Laubacher's 2028 reelection fight begins now (Axios, 2026-11-17)",
@@ -1680,34 +1724,51 @@
      "party": "R",
      "role": "State Senator",
      "since": "2026-12-12",
+     "source": "https://ktar.com/arizona-politics-news/wendy-rogers-us-senate-mark-kelly",
+     "status": "declared"
+    },
+    {
+     "name": "Lonnie Wills",
+     "party": "R",
+     "role": "FEC filer",
+     "since": "2025-05-05",
+     "source": "https://www.fec.gov/data/candidate/S8AZ00379/",
      "status": "declared"
     },
     {
      "name": "Juan Ciscomani",
      "party": "R",
      "role": "Outgoing U.S. Rep.",
+     "since": "2026-12-18",
+     "source": "https://azfreenews.com/2026/12/arizona-gop-poll-rubio-leads-vance-by-29-points-in-presidential-race-senate-field-remains-wide-open/",
      "status": "potential"
     },
     {
      "name": "Mark Lamb",
      "party": "R",
      "role": "U.S. Rep.-elect",
+     "since": "2026-12-18",
+     "source": "https://azfreenews.com/2026/12/arizona-gop-poll-rubio-leads-vance-by-29-points-in-presidential-race-senate-field-remains-wide-open/",
      "status": "potential"
     },
     {
      "name": "Andy Biggs",
      "party": "R",
      "role": "Former U.S. Rep.",
-     "status": "potential"
-    },
-    {
-     "name": "Doug Ducey",
-     "party": "R",
-     "role": "Former Governor",
+     "since": "2026-12-18",
+     "source": "https://azfreenews.com/2026/12/arizona-gop-poll-rubio-leads-vance-by-29-points-in-presidential-race-senate-field-remains-wide-open/",
      "status": "potential"
     }
    ],
-   "out": [],
+   "out": [
+    {
+     "name": "Doug Ducey",
+     "party": "R",
+     "reason": "declined",
+     "date": "2026-12-25",
+     "source": "https://www.kjzz.org/politics/2026-12-25/former-arizona-gov-ducey-says-gops-midterm-losses-were-self-inflicted"
+    }
+   ],
    "class": 3,
    "note": "Kelly weighing 2028 presidential run; AZ allows running for both."
   },
@@ -1795,18 +1856,24 @@
      "name": "Angie Nixon",
      "party": "D",
      "role": "State Rep.; 2026 special nominee",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
      "name": "Jared Moskowitz",
      "party": "D",
      "role": "U.S. Rep.",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
      "name": "Kathy Castor",
      "party": "D",
      "role": "U.S. Rep.",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     }
    ],
@@ -1828,12 +1895,16 @@
      "name": "Rich McCormick",
      "party": "R",
      "role": "U.S. Rep.",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
      "name": "Buddy Carter",
      "party": "R",
      "role": "U.S. Rep.",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
@@ -1846,6 +1917,8 @@
      "name": "Brian Kemp",
      "party": "R",
      "role": "Outgoing Governor",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
@@ -1990,24 +2063,32 @@
      "name": "Pat Grassley",
      "party": "R",
      "role": "Iowa House Speaker",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
      "name": "Ashley Hinson",
      "party": "R",
      "role": "Outgoing U.S. Rep.",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
      "name": "Kari Lake",
      "party": "R",
      "role": "USAGM senior advisor",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
      "name": "David Young",
      "party": "R",
      "role": "Former U.S. Rep.",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     }
    ],
@@ -2029,6 +2110,8 @@
      "name": "Sharice Davids",
      "party": "D",
      "role": "U.S. Rep.",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     }
    ],
@@ -2227,6 +2310,8 @@
      "name": "Mike Lawler",
      "party": "R",
      "role": "Outgoing U.S. Rep.",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
@@ -2263,6 +2348,13 @@
      "reason": "declined",
      "date": "2026-12-09",
      "source": "https://www.yahoo.com/news/politics/articles/torres-says-zero-interest-senate-214502582.html"
+    },
+    {
+     "name": "Pat Ryan",
+     "party": "D",
+     "reason": "declined",
+     "date": "2026-12-08",
+     "source": "https://www.thedailycatch.org/articles/hudson-valley-congressman-pat-ryan-bows-out-of-possible-senate-run-throws-support-behind-aoc/"
     }
    ],
    "class": 3,
@@ -2357,12 +2449,16 @@
      "name": "Mike Turner",
      "party": "R",
      "role": "Outgoing U.S. Rep.",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
      "name": "Frank LaRose",
      "party": "R",
      "role": "Outgoing Secretary of State",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
@@ -2746,6 +2842,16 @@
      "name": "Patty Murray",
      "party": "D",
      "role": "U.S. Senator",
+     "since": "2025-08-03",
+     "source": "https://www.spokesman.com/stories/2025/aug/03/us-leaders-are-older-than-ever-could-a-wa-lawmaker/",
+     "status": "declared"
+    },
+    {
+     "name": "Isaac Holyk",
+     "party": "R",
+     "role": "FEC filer",
+     "since": "2025-02-23",
+     "source": "https://www.fec.gov/data/candidate/S2WA00460/",
      "status": "declared"
     },
     {
@@ -2778,6 +2884,8 @@
      "name": "Bryan Steil",
      "party": "R",
      "role": "Outgoing U.S. Rep.",
+     "since": "2026-12-02",
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
      "status": "potential"
     },
     {
@@ -3071,18 +3179,24 @@
      "name": "Bob Ferguson",
      "party": "D",
      "role": "Governor",
+     "since": "2026-12-11",
+     "source": "https://mynorthwest.com/kiro-opinion/bob-ferguson-senate-election/4310909",
      "status": "declared"
     },
     {
      "name": "Jim Walsh",
      "party": "R",
      "role": "State Rep.; state GOP chair",
+     "since": "2026-06-03",
+     "source": "https://chinookobserver.com/2026/06/03/of-course-im-looking-at-it-walsh-eyes-a-run-for-governor/",
      "status": "potential"
     },
     {
      "name": "Chris Reykdal",
      "party": "D",
      "role": "Supt. of Public Instruction",
+     "since": "2026-11-13",
+     "source": "https://www.spokesman.com/stories/2026/nov/13/gov-ferguson-state-schools-chief-reykdal-feud-as-s/",
      "status": "potential"
     }
    ],
@@ -3439,7 +3553,16 @@
    "incStatus": "undeclared",
    "open": false,
    "status": "Not yet voted",
-   "cands": [],
+   "cands": [
+    {
+     "name": "Dana DiRisio",
+     "party": "R",
+     "role": "challenger (incumbent Rebecca Bennett, D)",
+     "since": "2026-11-13",
+     "source": "https://newjerseyglobe.com/congress/former-garrett-aide-files-to-challenge-gottheimer-in-2028/",
+     "status": "declared"
+    }
+   ],
    "out": []
   },
   {

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "retirements": [
     {"state": "NY", "district": 14, "name": "Alexandria Ocasio-Cortez", "party": "D", "reason": "running for U.S. Senate (NY, 2028)", "date": "2026-12-08"},
     {"state": "SC", "district": 2, "name": "Joe Wilson", "party": "R", "reason": "retiring (says 120th Congress term will be his last)", "date": "2026-12-18"},
@@ -20,6 +20,7 @@
     {"state": "SC", "district": 2, "name": "Zyon Khalifa", "party": "D", "role": "candidate for open seat (Joe Wilson retiring)", "date": "2026-11-11"},
     {"state": "CA", "district": 20, "name": "Sandra Van Scotter", "party": "D", "role": "challenger (incumbent Vince Fong, R)", "date": "2026-12-11", "source": "https://www.yahoo.com/news/politics/articles/sandra-van-scotter-run-congressional-235732548.html"},
     {"state": "WA", "district": 9, "name": "Benjamin Kincaid", "party": "D", "role": "challenger (incumbent Adam Smith, D)", "date": "2026-08-10", "source": "https://docquery.fec.gov/pdf/198/202608119899462198/202608119899462198.pdf"},
+    {"state": "NJ", "district": 7, "name": "Dana DiRisio", "party": "R", "role": "challenger (incumbent Rebecca Bennett, D)", "date": "2026-11-13", "source": "https://newjerseyglobe.com/congress/former-garrett-aide-files-to-challenge-gottheimer-in-2028/"},
     {"state": "NJ", "district": 4, "name": "Rob Canfield", "party": "R", "role": "primary challenger (incumbent Chris Smith, R)", "date": "2026-03-24", "source": "https://newjerseyglobe.com/congress/eight-n-j-incumbents-face-no-primary-opponents-for-re-election/"},
     {"state": "CT", "district": 2, "name": "Jadon MacCormack", "party": "R", "role": "challenger (incumbent Joe Courtney, D)", "date": "2026-08-13", "source": "https://www.yahoo.com/news/politics/articles/controversial-gop-candidate-loses-primary-092000166.html"}
   ],
