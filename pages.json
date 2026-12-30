@@ -1,6 +1,6 @@
 {
  "governor/": {
-  "hash": "3c49936dcdf37b1b",
+  "hash": "32c818a0ba365c1b",
   "lastmod": "2026-12-30"
  },
  "house/": {
@@ -16,7 +16,7 @@
   "lastmod": "2026-12-29"
  },
  "senate/": {
-  "hash": "c557042daaf15aeb",
+  "hash": "bad79669f765b782",
   "lastmod": "2026-12-30"
  },
  "states/": {
@@ -32,7 +32,7 @@
   "lastmod": "2026-12-28"
  },
  "states/arizona/": {
-  "hash": "49ac5c4c8fefbf79",
+  "hash": "68a3479c6873f29a",
   "lastmod": "2026-12-30"
  },
  "states/arkansas/": {
@@ -192,8 +192,8 @@
   "lastmod": "2026-12-26"
  },
  "states/tennessee/": {
-  "hash": "62158df0a831efb4",
-  "lastmod": "2026-12-29"
+  "hash": "5d91388bd343243b",
+  "lastmod": "2026-12-30"
  },
  "states/texas/": {
   "hash": "923a94d6afbaa164",
@@ -212,7 +212,7 @@
   "lastmod": "2026-12-25"
  },
  "states/washington/": {
-  "hash": "1667ba03eb8b7142",
+  "hash": "f2abe800a995716c",
   "lastmod": "2026-12-30"
  },
  "states/west-virginia/": {

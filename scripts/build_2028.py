@@ -79,12 +79,12 @@ def sg_race(x, chamber):
     if x.get("note"): r["note"] = x["note"]
     inc = x.get("incumbent") or ""
     for p in x.get("declared", []):
-        r["cands"].append(person(p, "declared"))
+        r["cands"].append(note(person(p, "declared"), p))
         log(p.get("date"), rid, p, "in", "Running for re-election" if p["name"] == inc else "Declared")
-    for p in x.get("potential", []): r["cands"].append(person(p, "potential"))
+    for p in x.get("potential", []): r["cands"].append(note(person(p, "potential"), p))
     for key, why in (("withdrawn", "withdrew"), ("declined", "declined")):
         for p in x.get(key, []):
-            r["out"].append(outp(p, why)); log(p.get("date"), rid, p, "out", "Declined to run" if why == "declined" else "Withdrew")
+            r["out"].append(note(outp(p, why), p)); log(p.get("date"), rid, p, "out", "Declined to run" if why == "declined" else "Withdrew")
     if r["open"] and inc:
         ip = {"name": inc, "party": x.get("incParty"), "date": x.get("incStatusDate")}
         why = "became governor" if r.get("special") and st == "TN" else status

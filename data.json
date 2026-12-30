@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-30T04:03:06Z",
+  "updatedAt": "2026-12-30T13:20:28Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -1749,7 +1749,8 @@
      "role": "U.S. Rep.-elect",
      "since": "2026-12-18",
      "source": "https://azfreenews.com/2026/12/arizona-gop-poll-rubio-leads-vance-by-29-points-in-presidential-race-senate-field-remains-wide-open/",
-     "status": "potential"
+     "status": "potential",
+     "note": "Named in a \"wide open GOP field of potential Senate candidates\" whose leading names have not \"publicly expressed interest in the race\" (Veridus, Dec 18, 2026)."
     },
     {
      "name": "Andy Biggs",
@@ -1757,7 +1758,8 @@
      "role": "Former U.S. Rep.",
      "since": "2026-12-18",
      "source": "https://azfreenews.com/2026/12/arizona-gop-poll-rubio-leads-vance-by-29-points-in-presidential-race-senate-field-remains-wide-open/",
-     "status": "potential"
+     "status": "potential",
+     "note": "Named in a \"wide open GOP field of potential Senate candidates\" whose leading names have not \"publicly expressed interest in the race\" (Veridus, Dec 18, 2026)."
     }
    ],
    "out": [
@@ -1766,7 +1768,8 @@
      "party": "R",
      "reason": "declined",
      "date": "2026-12-25",
-     "source": "https://www.kjzz.org/politics/2026-12-25/former-arizona-gov-ducey-says-gops-midterm-losses-were-self-inflicted"
+     "source": "https://www.kjzz.org/politics/2026-12-25/former-arizona-gov-ducey-says-gops-midterm-losses-were-self-inflicted",
+     "note": "Said he has no interest in running for office again; the remark covers any office and does not name the Senate race (KJZZ, Dec 25, 2026)."
     }
    ],
    "class": 3,
@@ -2731,7 +2734,8 @@
      "role": "U.S. Rep.",
      "since": "2026-10-29",
      "source": "https://tennesseestar.com/politics/blackburn-reportedly-narrows-potential-senate-successor-to-four-names/tpappert/2026/11/09/",
-     "status": "declared"
+     "status": "declared",
+     "note": "On not being appointed: \"And if not, I would absolutely run for it in two years\" (Tennessee Star, Nov 9, 2026)."
     },
     {
      "name": "Chuck Fleischmann",
@@ -2739,7 +2743,8 @@
      "role": "U.S. Rep.",
      "since": "2026-11-09",
      "source": "https://tennesseestar.com/politics/blackburn-reportedly-narrows-potential-senate-successor-to-four-names/tpappert/2026/11/09/",
-     "status": "potential"
+     "status": "potential",
+     "note": "Told The Sun \"that he would seek reelection to the Senate if tapped for the position by Blackburn\" (Tennessee Star, Nov 9, 2026)."
     },
     {
      "name": "Glenn Jacobs",
@@ -3189,7 +3194,8 @@
      "role": "State Rep.; state GOP chair",
      "since": "2026-06-03",
      "source": "https://chinookobserver.com/2026/06/03/of-course-im-looking-at-it-walsh-eyes-a-run-for-governor/",
-     "status": "potential"
+     "status": "potential",
+     "note": "\"Of course I'm looking at it\" (The Daily World via Chinook Observer, June 3, 2026)."
     },
     {
      "name": "Chris Reykdal",
@@ -3197,7 +3203,8 @@
      "role": "Supt. of Public Instruction",
      "since": "2026-11-13",
      "source": "https://www.spokesman.com/stories/2026/nov/13/gov-ferguson-state-schools-chief-reykdal-feud-as-s/",
-     "status": "potential"
+     "status": "potential",
+     "note": "\"In the coming months, I will ultimately decide whether to run for a different statewide office in 2028\" (Spokesman-Review, Nov 13, 2026)."
     }
    ],
    "out": []

@@ -77,7 +77,7 @@ research/2028/house.json      ┤
   - People sit in `declared` / `potential` / `declined` / `withdrawn` (plus `retirements` in house.json).
   - house.json `raceNotes` (keyed like `CA-7`) adds a note to a House race, for unconfirmed filings and the like.
   - Each person has a name, party, role, date and, where available, a source.
-  - president.json people may also have a `note`, which is published under their name on /president/ and in data.json. Write it for visitors. Remarks for ourselves (e.g. "Wikipedia flags 'better source needed'") go in `researchNote`, which the build never publishes.
+  - People in president.json and senate_gov.json (Senate and governor) may also have a `note`, which is published under their name on /president/, /senate/, /governor/ and the state pages, and in data.json. Write it for visitors. Remarks for ourselves (e.g. "Wikipedia flags 'better source needed'") go in `researchNote`, which the build never publishes.
   - `"logMove": false` on any person (president.json, senate_gov.json or house.json) keeps that entry out of `meta.changes` (the home page's Candidate Moves list). The person, date, source and note still show on /president/. Set on 26 declined people on 2026-12-26, whose dates are when a source story ran, not when they first ruled out a run.
 - **build_2028.py**:
   - Generates every race.
