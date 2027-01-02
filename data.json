@@ -3,7 +3,7 @@
   "cycle": 2028,
   "phase": "pre",
   "electionDate": "2028-11-07",
-  "updatedAt": "2026-12-30T13:38:16Z",
+  "updatedAt": "2027-01-02T05:14:28Z",
   "president": {
    "ev2024": {
     "D": 226,
@@ -46,6 +46,14 @@
     "date": "2026-12-01",
     "race": "P-US",
     "name": "Josh Stein",
+    "party": "D",
+    "action": "out",
+    "detail": "Declined to run"
+   },
+   {
+    "date": "2026-12-08",
+    "race": "P-US",
+    "name": "Abdul El-Sayed",
     "party": "D",
     "action": "out",
     "detail": "Declined to run"
@@ -129,6 +137,30 @@
     "party": "R",
     "action": "out",
     "detail": "Declined to run"
+   },
+   {
+    "date": "2026-07-29",
+    "race": "S-CA",
+    "name": "Akinyemi Agbede",
+    "party": "D",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
+    "date": "2025-01-23",
+    "race": "S-CA",
+    "name": "Gabriel Juarez",
+    "party": "D",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
+    "date": "2026-11-27",
+    "race": "S-CO",
+    "name": "Jacqueline Howard",
+    "party": "D",
+    "action": "in",
+    "detail": "Declared"
    },
    {
     "date": "2026-11-04",
@@ -251,6 +283,14 @@
     "detail": "Declared"
    },
    {
+    "date": "2026-08-13",
+    "race": "S-WI",
+    "name": "Katrina DeVille",
+    "party": "D",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
     "date": "2026-11-16",
     "race": "G-IN",
     "name": "Mike Braun",
@@ -350,6 +390,14 @@
     "date": "2026-08-13",
     "race": "H-CT-02",
     "name": "Jadon MacCormack",
+    "party": "R",
+    "action": "in",
+    "detail": "Declared"
+   },
+   {
+    "date": "2027-01-01",
+    "race": "H-NC-03",
+    "name": "Greg Murphy",
     "party": "R",
     "action": "in",
     "detail": "Declared"
@@ -576,6 +624,58 @@
     "url": "https://thenevadaindependent.com/article/after-a-midterm-drubbing-who-can-save-nevada-republicans-in-2028"
    },
    {
+    "title": "After heading home to Missouri, Andrew Bailey isn't ruling out another run for office (St. Louis Public Radio, 2026-10-06)",
+    "url": "https://www.stlpr.org/government-politics-issues/2026-10-06/after-heading-home-to-missouri-andrew-bailey-isnt-ruling-out-another-run-for-office"
+   },
+   {
+    "title": "Republicans Who Lost Their House Seats Are Already Eyeing a Comeback (Washington Sun, 2027-01-01)",
+    "url": "https://www.washingtonsun.com/congress/ousted-republicans-already-eyeing-comebacks"
+   },
+   {
+    "title": "Phil Arballo FEC candidate page",
+    "url": "https://www.fec.gov/data/candidate/H0CA22102/"
+   },
+   {
+    "title": "Ed Gallrein wins Kentucky's 4th District race (WLKY)",
+    "url": "https://www.wlky.com/article/kentuckys-4th-congressional-district-ed-gallrein-wins/74327688"
+   },
+   {
+    "title": "Who's running for Rep. Kelly Morrison's CD-3 seat? (FOX 9, 2026-12-22)",
+    "url": "https://www.fox9.com/news/whos-running-rep-kelly-morrison-cd-3-special-election"
+   },
+   {
+    "title": "Who's in and who's out in Chicago's mayoral race (NBC Chicago, 2026-12-23)",
+    "url": "https://www.nbcchicago.com/news/local/whos-in-and-whos-out-in-chicagos-mayoral-race-here-are-the-latest-rulings/4032551/"
+   },
+   {
+    "title": "David Rothchild FEC candidate page",
+    "url": "https://www.fec.gov/data/candidate/H8IL05149/"
+   },
+   {
+    "title": "Jeremy Petersen FEC candidate page",
+    "url": "https://www.fec.gov/data/candidate/H8CO04158/"
+   },
+   {
+    "title": "Dan Green announces 2028 bid in FL-9 (Florida's Voice, 2026-11-24)",
+    "url": "https://flvoicenews.com/republican-dan-green-announces-2028-congressional-bid-in-floridas-9th-district-following-razor-thin-2026-loss/"
+   },
+   {
+    "title": "Joy says GOP chairs seeking candidate to primary Constantino in 2028 (Daily Gazette, 2026-12-04)",
+    "url": "https://www.dailygazette.com/cjfund/political/joy-constantino-gop-seeking-candidates-2028-primary-congress/article_6341971a-420c-4ebd-8ec9-dd1b8e01660b.html"
+   },
+   {
+    "title": "Ashley Carolyn Foster FEC candidate page",
+    "url": "https://www.fec.gov/data/candidate/H8TX23188/"
+   },
+   {
+    "title": "Liza Pena FEC candidate page",
+    "url": "https://www.fec.gov/data/candidate/H8TX23196/"
+   },
+   {
+    "title": "Steven Sams II FEC candidate page",
+    "url": "https://www.fec.gov/data/candidate/H8TN02283/"
+   },
+   {
     "title": "Laubacher's 2028 reelection fight begins now (Axios, 2026-11-17)",
     "url": "https://www.axios.com/local/douglas/2026/11/17/eileen-laubacher-gabe-evans-2028-election"
    },
@@ -709,7 +809,7 @@
      "since": "2026-12-21",
      "source": "https://spectrumlocalnews.com/louisville/in-focus-shows/2026/12/21/andy-beshear-in-focus",
      "status": "potential",
-     "note": "Says he hasn't \"come to a final decision\" (Spectrum News, Dec. 21, 2026). Axios reported Dec. 13 that he has begun hiring staff for an expected campaign."
+     "note": "Says he hasn't \"come to a final decision\" (Spectrum News, Dec. 21, 2026). Axios reported Dec. 13 that he has begun hiring staff for an expected campaign. Politico reported Dec 30 that he plans to announce a presidential run in January; his team \"declined to comment.\""
     },
     {
      "name": "Ro Khanna",
@@ -718,7 +818,7 @@
      "since": "2026-12-14",
      "source": "https://www.inquirer.com/politics/pennsylvania/ro-khanna-presidential-campaign-bucks-rally-20261214.html",
      "status": "potential",
-     "note": "Told CBS News he is \"leaning towards\" running, will decide over the Christmas holiday and announce in January (Philadelphia Inquirer, Dec. 14, 2026)."
+     "note": "Told CBS News he is \"leaning towards\" running, will decide over the Christmas holiday and announce in January (Philadelphia Inquirer, Dec. 14, 2026). Politico reported Dec 30 that he plans to announce a presidential run in January; a spokesperson said \"he will make a final decision in January.\""
     },
     {
      "name": "Josh Shapiro",
@@ -1161,6 +1261,14 @@
      "date": "2026-12-01",
      "source": "https://www.yahoo.com/news/politics/articles/wages-taxes-energy-bills-nc-210115181.html",
      "note": "Said \"I will not be running for president\"; asked whether that meant never, he added \"In 2028\" (News & Observer, Dec 1, 2026)."
+    },
+    {
+     "name": "Abdul El-Sayed",
+     "party": "D",
+     "reason": "declined",
+     "date": "2026-12-08",
+     "source": "https://www.yahoo.com/news/politics/articles/abdul-el-sayed-says-again-024541528.html",
+     "note": "Asked again about running for president, said \"No, I don't want that\" (Detroit Free Press, Dec 9, 2026)."
     },
     {
      "name": "Nikki Haley",
@@ -1817,7 +1925,24 @@
    "incStatus": "undeclared",
    "open": false,
    "status": "Not yet voted",
-   "cands": [],
+   "cands": [
+    {
+     "name": "Akinyemi Agbede",
+     "party": "D",
+     "role": "FEC filer",
+     "since": "2026-07-29",
+     "source": "https://www.fec.gov/data/candidate/S6CA00634/",
+     "status": "declared"
+    },
+    {
+     "name": "Gabriel Juarez",
+     "party": "D",
+     "role": "FEC filer",
+     "since": "2025-01-23",
+     "source": "https://www.fec.gov/data/candidate/S8CA00689/",
+     "status": "declared"
+    }
+   ],
    "out": [],
    "class": 3
   },
@@ -1830,7 +1955,16 @@
    "incStatus": "undeclared",
    "open": false,
    "status": "Not yet voted",
-   "cands": [],
+   "cands": [
+    {
+     "name": "Jacqueline Howard",
+     "party": "D",
+     "role": "FEC filer",
+     "since": "2026-11-27",
+     "source": "https://www.fec.gov/data/candidate/S8CO00271/",
+     "status": "declared"
+    }
+   ],
    "out": [],
    "class": 3,
    "note": "Bennet lost 2026 gubernatorial primary to Phil Weiser. Joe Neguse, Jason Crow and Brittany Pettersen (all D) were named as possible candidates in a Dec 14 opinion column; no statement found from any of them."
@@ -1850,12 +1984,22 @@
      "party": "D",
      "role": "U.S. Senator",
      "since": "2026-11-04",
+     "source": "https://ctmirror.org/2027/01/01/william-tong-makes-move-to-unseat-richard-blumenthal-in-senate/",
      "status": "declared"
+    },
+    {
+     "name": "William Tong",
+     "party": "D",
+     "role": "Attorney General",
+     "since": "2026-12-31",
+     "source": "https://www.yahoo.com/news/politics/articles/tong-takes-first-steps-toward-201441345.html",
+     "status": "potential",
+     "note": "Has taken first steps toward a Senate campaign; sources \"stressed that Tong has not reached a final decision\" (WTNH, Dec 31, 2026)."
     }
    ],
    "out": [],
    "class": 3,
-   "note": "Announced re-election bid after 2026 midterms."
+   "note": "Blumenthal said in a text on Jan 1, 2027: \"I will be on the ballot in 2028\" (CT Mirror). No formal announcement found."
   },
   {
    "id": "S-FL",
@@ -1881,7 +2025,8 @@
      "role": "U.S. Rep.",
      "since": "2026-12-02",
      "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
-     "status": "potential"
+     "status": "potential",
+     "note": "Said he will \"take a look\" at the race: \"I'm focused on delivering for my residents, but look, I wouldn't rule anything out\" (Political.org, Dec 12, 2026)."
     },
     {
      "name": "Kathy Castor",
@@ -2034,7 +2179,10 @@
      "name": "Victoria Spartz",
      "party": "R",
      "role": "U.S. Rep.",
-     "status": "potential"
+     "since": "2026-12-18",
+     "source": "https://www.yahoo.com/news/politics/articles/everything-table-rep-spartz-challenge-200117020.html",
+     "status": "potential",
+     "note": "Said \"I haven't made any decisions about future races\" (IndyStar, Dec 18, 2026)."
     },
     {
      "name": "Carlin Yoder",
@@ -2215,7 +2363,10 @@
      "name": "Quinton Lucas",
      "party": "D",
      "role": "Kansas City Mayor",
-     "status": "potential"
+     "since": "2026-11-19",
+     "source": "https://www.yahoo.com/news/politics/articles/kc-mayor-quinton-lucas-forms-194315635.html",
+     "status": "potential",
+     "note": "Formed an exploratory committee for governor but said \"I'm still exploring the Senate\" (Kansas City Star, Nov 19, 2026)."
     }
    ],
    "out": [],
@@ -2592,7 +2743,8 @@
      "role": "U.S. Rep.; weighing a primary challenge",
      "since": "2026-12-10",
      "source": "https://www.yahoo.com/news/politics/articles/rep-chris-deluzio-privately-says-213009222.html",
-     "status": "potential"
+     "status": "potential",
+     "note": "Said \"I'm giving serious thought to running for our Senate seat in '28\" (The Hill, Dec 17, 2026)."
     },
     {
      "name": "Erica Deuso",
@@ -2874,10 +3026,21 @@
    "status": "Not yet voted",
    "cands": [
     {
+     "name": "Katrina DeVille",
+     "party": "D",
+     "role": "FEC filer",
+     "since": "2026-08-13",
+     "source": "https://www.fec.gov/data/candidate/S8WI00257/",
+     "status": "declared"
+    },
+    {
      "name": "Eric Hovde",
      "party": "R",
      "role": "Businessman; 2024 nominee",
-     "status": "potential"
+     "since": "2026-11-10",
+     "source": "https://www.wispolitics.com/2026/hovde-says-hed-consider-senate-bid-if-johnson-opts-against-another-term/",
+     "status": "potential",
+     "note": "Would consider a run if Ron Johnson doesn't seek another term; said a new run \"isn't on my radar screen right now\" (WisPolitics, Nov 10, 2026)."
     },
     {
      "name": "Bryan Steil",
@@ -2891,7 +3054,10 @@
      "name": "Ben Wikler",
      "party": "D",
      "role": "Former state party chair",
-     "status": "potential"
+     "since": "2026-12-16",
+     "source": "https://www.wsaw.com/2026/12/17/former-wisconsin-democratic-party-chair-doesnt-rule-out-2028-senate-run/",
+     "status": "potential",
+     "note": "Not ruling out a run; said \"Wisconsin needs a senator upgrade\" (WSAW, Dec 16, 2026)."
     },
     {
      "name": "Alex Lasry",
@@ -2937,18 +3103,24 @@
      "party": "R",
      "role": "Governor",
      "since": "2026-11-16",
+     "source": "https://www.wndu.com/2026/11/16/indiana-gov-mike-braun-announces-2028-reelection-bid/",
      "status": "declared"
     },
     {
      "name": "Todd Rokita",
      "party": "R",
      "role": "Attorney General",
-     "status": "potential"
+     "since": "2026-12-22",
+     "source": "https://www.ipm.org/news/2026-12-22/braun-keeps-building-2028-campaign-cash-advantage-without-challengers-yet-in-the-race",
+     "status": "potential",
+     "note": "Has \"made the most noise about a potential Republican primary challenge\" to Braun (Indiana Public Media, Dec 22, 2026)."
     },
     {
      "name": "Micah Beckwith",
      "party": "R",
      "role": "Lt. Governor",
+     "since": "2026-11-16",
+     "source": "https://www.wndu.com/2026/11/16/indiana-gov-mike-braun-announces-2028-reelection-bid/",
      "status": "potential"
     }
    ],
@@ -2969,18 +3141,24 @@
      "party": "R",
      "role": "Governor",
      "since": "2026-06-24",
+     "source": "https://missouriindependent.com/2026/11/30/quinton-lucas-josh-hawley-and-andrew-bailey-look-toward-2028-with-political-baggage-in-tow/",
      "status": "declared"
     },
     {
      "name": "Andrew Bailey",
      "party": "R",
      "role": "Former FBI co-deputy director; ex-AG",
-     "status": "potential"
+     "since": "2026-11-30",
+     "source": "https://missouriindependent.com/2026/11/30/quinton-lucas-josh-hawley-and-andrew-bailey-look-toward-2028-with-political-baggage-in-tow/",
+     "status": "potential",
+     "note": "\"Bailey's eye seems to be on the governor's office\" (Missouri Independent, Nov 30, 2026). On Oct 6 he said \"I'm not a candidate for public office,\" without naming a race (St. Louis Public Radio)."
     },
     {
      "name": "Quinton Lucas",
      "party": "D",
      "role": "Kansas City Mayor (exploratory, 2026-11-19)",
+     "since": "2026-11-19",
+     "source": "https://www.yahoo.com/news/politics/articles/kc-mayor-quinton-lucas-forms-194315635.html",
      "status": "potential"
     }
    ],
@@ -3272,7 +3450,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Zach Nunn (R), who lost in 2026, has filed a statement of candidacy but has \"not publicly announced any plans\" (Washington Sun, Jan 1, 2027)."
   },
   {
    "id": "H-MI-04",
@@ -3311,7 +3490,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Max Miller (R), who lost in 2026, \"is considering a 2028 bid,\" according to an unnamed source (Washington Sun, Jan 1, 2027)."
   },
   {
    "id": "H-PA-01",
@@ -3445,7 +3625,7 @@
      "date": "2026-10-29"
     }
    ],
-   "note": "running for U.S. Senate (TN 2028 special election, Blackburn seat)"
+   "note": "running for U.S. Senate (TN 2028 special election, Blackburn seat) Steven Sams II (R) filed with the FEC for 2028 on Dec 13, 2026; no announcement found."
   },
   {
    "id": "H-TN-03",
@@ -3589,6 +3769,7 @@
      "party": "D",
      "role": "primary challenger (incumbent Hillary Scholten, D)",
      "since": "2026-11-24",
+     "source": "https://www.themidwesterner.news/2026/11/former-kent-county-commissioner-launches-campaign-to-challenge-hillary-scholten-from-the-left/",
      "status": "declared"
     }
    ],
@@ -4371,7 +4552,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Phil Arballo (D) filed with the FEC for the 2028 election on Nov 9, 2026; no announcement found."
   },
   {
    "id": "H-CA-23",
@@ -4807,7 +4989,7 @@
     }
    ],
    "out": [],
-   "note": "Lauren Boebert (R), who lost the seat in 2026, said in Dec 2026: \"There is no intent to run for political office. I'm not running for the fourth congressional district again\" (Political.org, Dec 6, 2026). Incumbent Eileen Laubacher (D) filed for reelection Nov 13, 2026; no announcement found (Axios, Nov 17, 2026)."
+   "note": "Lauren Boebert (R), who lost the seat in 2026, said in Dec 2026: \"There is no intent to run for political office. I'm not running for the fourth congressional district again\" (Political.org, Dec 6, 2026). Incumbent Eileen Laubacher (D) filed for reelection Nov 13, 2026; no announcement found (Axios, Nov 17, 2026). Jeremy Petersen (R) filed with the FEC for the 2028 election on Nov 21, 2026; no announcement found."
   },
   {
    "id": "H-CO-05",
@@ -4820,7 +5002,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Jeff Crank (R), who lost in 2026, said: \"I am considering running again and will make a decision over the next several months\" (Washington Sun, Jan 1, 2027)."
   },
   {
    "id": "H-CO-06",
@@ -5051,7 +5234,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Dan Green (R), who narrowly lost in 2026, said: \"I intend to announce my candidacy for the Republican nomination for Congressional District Nine in January 2027\" (Florida's Voice, Nov 24, 2026)."
   },
   {
    "id": "H-FL-10",
@@ -5610,7 +5794,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Mike Quigley (D) is on the ballot for Chicago mayor after a challenge to his candidacy was overruled; the first round is Feb 23, 2027 (NBC Chicago, Dec 23, 2026). David Rothchild (D) filed with the FEC for the 2028 election on Dec 29, 2026; no announcement found."
   },
   {
    "id": "H-IL-06",
@@ -5988,7 +6173,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Thomas Massie (R), who lost the 2026 primary, \"has said he intends to run for his U.S. House seat again in 2028\" and filed a statement of candidacy (WLKY)."
   },
   {
    "id": "H-KY-05",
@@ -6483,7 +6669,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Gov.-elect Amy Klobuchar announced she will appoint Rep. Kelly Morrison to her U.S. Senate seat; the special election for the 3rd District \"will likely take place sometime in spring 2027\" (FOX 9, Dec 22, 2026)."
   },
   {
    "id": "H-MN-04",
@@ -6574,7 +6761,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Ann Wagner (R), who lost in 2026, has filed a statement of candidacy but has \"not publicly announced any plans\" (Washington Sun, Jan 1, 2027)."
   },
   {
    "id": "H-MO-03",
@@ -6755,7 +6943,16 @@
    "incStatus": "undeclared",
    "open": false,
    "status": "Not yet voted",
-   "cands": [],
+   "cands": [
+    {
+     "name": "Greg Murphy",
+     "party": "R",
+     "role": "challenger/comeback (incumbent Raymond Smith, D)",
+     "since": "2027-01-01",
+     "source": "https://www.washingtonsun.com/congress/ousted-republicans-already-eyeing-comebacks",
+     "status": "declared"
+    }
+   ],
    "out": []
   },
   {
@@ -6787,6 +6984,7 @@
      "party": "R",
      "role": "challenger/comeback (incumbent Chuck Hubbard, D, who defeated her in 2026)",
      "since": "2026-11-16",
+     "source": "https://newsweek.com/virginia-foxx-among-republicans-plotting-2028-comebacks-12756172",
      "status": "declared"
     }
    ],
@@ -6803,7 +7001,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Addison McDowell (R), who lost in 2026, \"has also filed paperwork that could pave the way for a 2028 bid\" but \"has not given any indication of his future plans\" (Washington Sun, Jan 1, 2027)."
   },
   {
    "id": "H-NC-07",
@@ -6850,7 +7049,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Richard Hudson (R), who lost in 2026, \"is thinking about it,\" according to two unnamed sources (Washington Sun, Jan 1, 2027)."
   },
   {
    "id": "H-NC-10",
@@ -6889,7 +7089,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Brad Knott (R), who lost in 2026, \"was still considering whether to run,\" according to an unnamed source (Washington Sun, Jan 1, 2027)."
   },
   {
    "id": "H-NC-14",
@@ -6907,6 +7108,7 @@
      "party": "R",
      "role": "challenger/comeback (incumbent LaKesha Womack, D)",
      "since": "2026-11-18",
+     "source": "https://newsweek.com/virginia-foxx-among-republicans-plotting-2028-comebacks-12756172",
      "status": "declared"
     }
    ],
@@ -7015,7 +7217,7 @@
    "status": "Not yet voted",
    "cands": [],
    "out": [],
-   "note": "Jeff Van Drew (R) says he is very interested in a rematch; not committed."
+   "note": "Jeff Van Drew (R) says he is very interested in a rematch; not committed. He has filed a statement of candidacy but has \"not publicly announced any plans\" (Washington Sun, Jan 1, 2027)."
   },
   {
    "id": "H-NJ-03",
@@ -7449,7 +7651,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Schenectady County GOP chair Liz Joy said \"an informal group of county Republican chairs have begun discussions on finding a candidate\" to challenge Rep. Anthony Constantino in the 2028 primary; nobody has been named (Daily Gazette, Dec 4, 2026)."
   },
   {
    "id": "H-NY-23",
@@ -8325,7 +8528,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Monica De La Cruz (R), who lost in 2026, has filed a statement of candidacy but has \"not publicly announced any plans\" (Washington Sun, Jan 1, 2027)."
   },
   {
    "id": "H-TX-16",
@@ -8429,7 +8633,8 @@
    "open": false,
    "status": "Not yet voted",
    "cands": [],
-   "out": []
+   "out": [],
+   "note": "Ashley Carolyn Foster (R) filed with the FEC for 2028 on Nov 10, 2026, and Liza Pena (R) on Dec 28, 2026; no announcements found."
   },
   {
    "id": "H-TX-24",

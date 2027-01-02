@@ -41,18 +41,24 @@
      "party": "D",
      "role": "Governor of Kentucky (term ends Dec 2027)",
      "date": "2026-12-21",
-     "note": "Says he hasn't \"come to a final decision\" (Spectrum News, Dec. 21, 2026). Axios reported Dec. 13 that he has begun hiring staff for an expected campaign.",
+     "note": "Says he hasn't \"come to a final decision\" (Spectrum News, Dec. 21, 2026). Axios reported Dec. 13 that he has begun hiring staff for an expected campaign. Politico reported Dec 30 that he plans to announce a presidential run in January; his team \"declined to comment.\"",
      "source": "https://spectrumlocalnews.com/louisville/in-focus-shows/2026/12/21/andy-beshear-in-focus",
-     "sourceAlso": "https://axios.com/2026/12/13/beshear-hiring-staff-2028-campaign"
+     "sourceAlso": [
+      "https://axios.com/2026/12/13/beshear-hiring-staff-2028-campaign",
+      "https://www.yahoo.com/news/politics/articles/ro-khanna-andy-beshear-plan-195416708.html"
+     ]
     },
     {
      "name": "Ro Khanna",
      "party": "D",
      "role": "U.S. Rep. CA-17",
      "date": "2026-12-14",
-     "note": "Told CBS News he is \"leaning towards\" running, will decide over the Christmas holiday and announce in January (Philadelphia Inquirer, Dec. 14, 2026).",
+     "note": "Told CBS News he is \"leaning towards\" running, will decide over the Christmas holiday and announce in January (Philadelphia Inquirer, Dec. 14, 2026). Politico reported Dec 30 that he plans to announce a presidential run in January; a spokesperson said \"he will make a final decision in January.\"",
      "source": "https://www.inquirer.com/politics/pennsylvania/ro-khanna-presidential-campaign-bucks-rally-20261214.html",
-     "sourceAlso": "https://www.foxnews.com/politics/khanna-teases-presidential-run-open-amending-presidential-birth-requirement"
+     "sourceAlso": [
+      "https://www.foxnews.com/politics/khanna-teases-presidential-run-open-amending-presidential-birth-requirement",
+      "https://www.yahoo.com/news/politics/articles/ro-khanna-andy-beshear-plan-195416708.html"
+     ]
     },
     {
      "name": "Josh Shapiro",
@@ -322,6 +328,14 @@
      "date": "2026-12-01",
      "note": "Said \"I will not be running for president\"; asked whether that meant never, he added \"In 2028\" (News & Observer, Dec 1, 2026).",
      "source": "https://www.yahoo.com/news/politics/articles/wages-taxes-energy-bills-nc-210115181.html"
+    },
+    {
+     "name": "Abdul El-Sayed",
+     "party": "D",
+     "role": "Public health official; 2026 Michigan Senate candidate",
+     "date": "2026-12-08",
+     "note": "Asked again about running for president, said \"No, I don't want that\" (Detroit Free Press, Dec 9, 2026).",
+     "source": "https://www.yahoo.com/news/politics/articles/abdul-el-sayed-says-again-024541528.html"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30",
+ "asOf": "2027-01-02",
  "senate": [
   {
    "state": "AL",
@@ -145,7 +145,22 @@
    "incumbent": "Alex Padilla",
    "incParty": "D",
    "incStatus": "undeclared",
-   "declared": [],
+   "declared": [
+    {
+     "name": "Akinyemi Agbede",
+     "party": "D",
+     "role": "FEC filer",
+     "date": "2026-07-29",
+     "source": "https://www.fec.gov/data/candidate/S6CA00634/"
+    },
+    {
+     "name": "Gabriel Juarez",
+     "party": "D",
+     "role": "FEC filer",
+     "date": "2025-01-23",
+     "source": "https://www.fec.gov/data/candidate/S8CA00689/"
+    }
+   ],
    "potential": [],
    "declined": [],
    "withdrawn": [],
@@ -158,7 +173,15 @@
    "incumbent": "Michael Bennet",
    "incParty": "D",
    "incStatus": "undeclared",
-   "declared": [],
+   "declared": [
+    {
+     "name": "Jacqueline Howard",
+     "party": "D",
+     "role": "FEC filer",
+     "date": "2026-11-27",
+     "source": "https://www.fec.gov/data/candidate/S8CO00271/"
+    }
+   ],
    "potential": [],
    "declined": [],
    "withdrawn": [],
@@ -176,13 +199,23 @@
      "name": "Richard Blumenthal",
      "party": "D",
      "role": "U.S. Senator",
-     "date": "2026-11-04"
+     "date": "2026-11-04",
+     "source": "https://ctmirror.org/2027/01/01/william-tong-makes-move-to-unseat-richard-blumenthal-in-senate/"
     }
    ],
-   "potential": [],
+   "potential": [
+    {
+     "name": "William Tong",
+     "party": "D",
+     "role": "Attorney General",
+     "date": "2026-12-31",
+     "source": "https://www.yahoo.com/news/politics/articles/tong-takes-first-steps-toward-201441345.html",
+     "note": "Has taken first steps toward a Senate campaign; sources \"stressed that Tong has not reached a final decision\" (WTNH, Dec 31, 2026)."
+    }
+   ],
    "declined": [],
    "withdrawn": [],
-   "note": "Announced re-election bid after 2026 midterms."
+   "note": "Blumenthal said in a text on Jan 1, 2027: \"I will be on the ballot in 2028\" (CT Mirror). No formal announcement found."
   },
   {
    "state": "FL",
@@ -205,7 +238,9 @@
      "party": "D",
      "role": "U.S. Rep.",
      "date": "2026-12-02",
-     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+     "source": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
+     "note": "Said he will \"take a look\" at the race: \"I'm focused on delivering for my residents, but look, I wouldn't rule anything out\" (Political.org, Dec 12, 2026).",
+     "sourceAlso": "https://political.org/2026/12/12/rep-jared-moskowitz-says-he-will-take-a-look-at-2028-senate-run-against-sen-ashley-moody/"
     },
     {
      "name": "Kathy Castor",
@@ -345,7 +380,10 @@
     {
      "name": "Victoria Spartz",
      "party": "R",
-     "role": "U.S. Rep."
+     "role": "U.S. Rep.",
+     "date": "2026-12-18",
+     "source": "https://www.yahoo.com/news/politics/articles/everything-table-rep-spartz-challenge-200117020.html",
+     "note": "Said \"I haven't made any decisions about future races\" (IndyStar, Dec 18, 2026)."
     },
     {
      "name": "Carlin Yoder",
@@ -510,7 +548,10 @@
     {
      "name": "Quinton Lucas",
      "party": "D",
-     "role": "Kansas City Mayor"
+     "role": "Kansas City Mayor",
+     "date": "2026-11-19",
+     "source": "https://www.yahoo.com/news/politics/articles/kc-mayor-quinton-lucas-forms-194315635.html",
+     "note": "Formed an exploratory committee for governor but said \"I'm still exploring the Senate\" (Kansas City Star, Nov 19, 2026)."
     }
    ],
    "declined": [],
@@ -849,7 +890,9 @@
      "party": "D",
      "role": "U.S. Rep.; weighing a primary challenge",
      "date": "2026-12-10",
-     "source": "https://www.yahoo.com/news/politics/articles/rep-chris-deluzio-privately-says-213009222.html"
+     "source": "https://www.yahoo.com/news/politics/articles/rep-chris-deluzio-privately-says-213009222.html",
+     "note": "Said \"I'm giving serious thought to running for our Senate seat in '28\" (The Hill, Dec 17, 2026).",
+     "sourceAlso": "https://www.yahoo.com/news/politics/articles/deluzio-hires-former-fetterman-finance-153438143.html"
     },
     {
      "name": "Erica Deuso",
@@ -1105,12 +1148,23 @@
    "incumbent": "Ron Johnson",
    "incParty": "R",
    "incStatus": "undeclared",
-   "declared": [],
+   "declared": [
+    {
+     "name": "Katrina DeVille",
+     "party": "D",
+     "role": "FEC filer",
+     "date": "2026-08-13",
+     "source": "https://www.fec.gov/data/candidate/S8WI00257/"
+    }
+   ],
    "potential": [
     {
      "name": "Eric Hovde",
      "party": "R",
-     "role": "Businessman; 2024 nominee"
+     "role": "Businessman; 2024 nominee",
+     "date": "2026-11-10",
+     "source": "https://www.wispolitics.com/2026/hovde-says-hed-consider-senate-bid-if-johnson-opts-against-another-term/",
+     "note": "Would consider a run if Ron Johnson doesn't seek another term; said a new run \"isn't on my radar screen right now\" (WisPolitics, Nov 10, 2026)."
     },
     {
      "name": "Bryan Steil",
@@ -1122,7 +1176,10 @@
     {
      "name": "Ben Wikler",
      "party": "D",
-     "role": "Former state party chair"
+     "role": "Former state party chair",
+     "date": "2026-12-16",
+     "source": "https://www.wsaw.com/2026/12/17/former-wisconsin-democratic-party-chair-doesnt-rule-out-2028-senate-run/",
+     "note": "Not ruling out a run; said \"Wisconsin needs a senator upgrade\" (WSAW, Dec 16, 2026)."
     },
     {
      "name": "Alex Lasry",
@@ -1165,19 +1222,25 @@
      "name": "Mike Braun",
      "party": "R",
      "role": "Governor",
-     "date": "2026-11-16"
+     "date": "2026-11-16",
+     "source": "https://www.wndu.com/2026/11/16/indiana-gov-mike-braun-announces-2028-reelection-bid/"
     }
    ],
    "potential": [
     {
      "name": "Todd Rokita",
      "party": "R",
-     "role": "Attorney General"
+     "role": "Attorney General",
+     "date": "2026-12-22",
+     "source": "https://www.ipm.org/news/2026-12-22/braun-keeps-building-2028-campaign-cash-advantage-without-challengers-yet-in-the-race",
+     "note": "Has \"made the most noise about a potential Republican primary challenge\" to Braun (Indiana Public Media, Dec 22, 2026)."
     },
     {
      "name": "Micah Beckwith",
      "party": "R",
-     "role": "Lt. Governor"
+     "role": "Lt. Governor",
+     "date": "2026-11-16",
+     "source": "https://www.wndu.com/2026/11/16/indiana-gov-mike-braun-announces-2028-reelection-bid/"
     }
    ],
    "declined": [],
@@ -1195,19 +1258,25 @@
      "name": "Mike Kehoe",
      "party": "R",
      "role": "Governor",
-     "date": "2026-06-24"
+     "date": "2026-06-24",
+     "source": "https://missouriindependent.com/2026/11/30/quinton-lucas-josh-hawley-and-andrew-bailey-look-toward-2028-with-political-baggage-in-tow/"
     }
    ],
    "potential": [
     {
      "name": "Andrew Bailey",
      "party": "R",
-     "role": "Former FBI co-deputy director; ex-AG"
+     "role": "Former FBI co-deputy director; ex-AG",
+     "date": "2026-11-30",
+     "source": "https://missouriindependent.com/2026/11/30/quinton-lucas-josh-hawley-and-andrew-bailey-look-toward-2028-with-political-baggage-in-tow/",
+     "note": "\"Bailey's eye seems to be on the governor's office\" (Missouri Independent, Nov 30, 2026). On Oct 6 he said \"I'm not a candidate for public office,\" without naming a race (St. Louis Public Radio)."
     },
     {
      "name": "Quinton Lucas",
      "party": "D",
-     "role": "Kansas City Mayor (exploratory, 2026-11-19)"
+     "role": "Kansas City Mayor (exploratory, 2026-11-19)",
+     "date": "2026-11-19",
+     "source": "https://www.yahoo.com/news/politics/articles/kc-mayor-quinton-lucas-forms-194315635.html"
     }
    ],
    "declined": [],
@@ -1544,6 +1613,10 @@
   {
    "title": "After a midterm drubbing, who can save Nevada Republicans in 2028? (The Nevada Independent, 2026-11-10)",
    "url": "https://thenevadaindependent.com/article/after-a-midterm-drubbing-who-can-save-nevada-republicans-in-2028"
+  },
+  {
+   "title": "After heading home to Missouri, Andrew Bailey isn't ruling out another run for office (St. Louis Public Radio, 2026-10-06)",
+   "url": "https://www.stlpr.org/government-politics-issues/2026-10-06/after-heading-home-to-missouri-andrew-bailey-isnt-ruling-out-another-run-for-office"
   }
  ]
 }
